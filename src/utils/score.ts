@@ -40,11 +40,11 @@ export function score(result: ReturnType<typeof analyze>, chosen: Perk[], gear?:
         : same ? { kind: 'flow' as const, why: `Sama-sama memperkuat ${label(same)}.` }
         : { kind: 'complement' as const, why: `${gear.name} dan ${p.name} mengerjakan hal yang berbeda.` }) })
   }
-  if (!links.length) return { links, total: undefined, coverage: 0, fit: 0 }
+  if (!links.length) return { links, total: undefined, coverage: 0, fit: 0, missing: [] as string[] }
   const covered = new Set([...chosen.flatMap(roles), ...(gear?.functions ?? [])].filter(r => result.core.includes(r)))
   const coverage = Math.round(covered.size / (result.core.length || 1) * 100)
   const fit = Math.round(links.reduce((s, l) => s + KIND[l.kind][1], 0) / links.length * 100)
-  return { links, total: Math.round((coverage + fit) / 2), coverage, fit }
+  return { links, total: Math.round((coverage + fit) / 2), coverage, fit, missing: result.core.filter(r => !covered.has(r)) as string[] }
 }
 
 /** Dua penyumbang nilai untuk bar terpotong; masing-masing setengah dari total. */
@@ -54,4 +54,14 @@ export const scoreParts = ({ fit, coverage, total }: { fit: number; coverage: nu
     { name: `Kecocokan ${total === undefined ? '' : fit}`.trim(), value: first, color: '#4fb3ec' },
     { name: `Cakupan fungsi ${total === undefined ? '' : coverage}`.trim(), value: total === undefined ? 0 : total - first, color: '#8b86f7' },
   ]
+}
+
+/** Satu kalimat kesimpulan: seberapa nyambung, lalu satu hal terpenting. */
+export function summary({ total, links, missing }: { total?: number; links: Link[]; missing: string[] }) {
+  if (total === undefined) return ''
+  const head = total >= 60 ? 'Build ini kompak' : total >= 40 ? 'Build ini cukup nyambung' : 'Build ini kurang nyambung'
+  const clash = links.find(l => l.kind === 'conflict')
+  if (clash) return `${head}, tetapi ${clash.a} dan ${clash.b} saling bertabrakan.`
+  if (missing.length) return `${head}, tetapi belum punya fungsi ${missing.slice(0, 2).map(label).join(' dan ')}.`
+  return `${head} dan semua fungsi intinya terisi.`
 }

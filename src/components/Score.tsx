@@ -1,6 +1,5 @@
-import { KIND, scoreParts, type Kind, type score } from '../utils/score'
+import { scoreParts, summary, type Kind, type score } from '../utils/score'
 import { COLOR, Gauge, ScoreCard, StatRow } from './ScoreCard'
-import { Tag } from './ui'
 
 const GROUPS: [string, Kind[], string][] = [
   ['Cocok', ['synergy', 'flow', 'complement'], COLOR.green], ['Bersyarat', ['conditional'], COLOR.yellow],
@@ -12,6 +11,7 @@ export function Score({ data }: { data: ReturnType<typeof score> }) {
   const written = data.links.filter(l => l.written).length
   return (
     <section className="mb-3">
+      <p className="mb-2 text-base font-semibold">{summary(data)}</p>
       <div className="space-y-2">
         <ScoreCard title="Nilai build" label="Nilai build" total={data.total} parts={scoreParts(data)} />
         <Gauge title="Jenis hubungan" unit="hubungan" parts={GROUPS.map(([name, kinds, color]) => ({ name, color, value: data.links.filter(l => kinds.includes(l.kind)).length }))} />
@@ -22,12 +22,6 @@ export function Score({ data }: { data: ReturnType<typeof score> }) {
           <p className="text-xs text-neutral-400">{written} dari {data.links.length} hubungan tercatat di data, sisanya dihitung dari mekanik.</p>
         </div>
       </div>
-      <ul className="mt-2 space-y-2">
-        {data.links.map(l => <li key={l.a + l.b} className="rounded-xl border border-line bg-raised p-2 text-sm">
-          <Tag bg={KIND[l.kind][2]}>{KIND[l.kind][0]}</Tag> <b className="break-words">{l.a} + {l.b}</b>
-          <p className="mt-1">{l.why} <span className="text-xs text-neutral-400">({l.written ? 'tercatat' : 'dihitung'})</span></p>
-        </li>)}
-      </ul>
     </section>
   )
 }

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Dices, ImageDown, Info, Link2, Search, Trash2, X } from 'lucide-react'
 import type { Interaction, Item, Killer, Perk, Rule, Side, Sources } from '../types'
@@ -29,6 +29,7 @@ export function BuildLab() {
   const [picked, setPicked] = useState<Side>('Survivor')
   const [filter, setFilter] = useState('all'), [q, setQ] = useState('')
   const [info, setInfo] = useState<Perk>(), [why, setWhy] = useState(false), [msg, setMsg] = useState('')
+  const grid = useRef<HTMLDivElement>(null)
   const index = useMemo(() => indexRules(rules.data ?? []), [rules.data])
   // [nilai sebelumnya, nilai sekarang] untuk lencana naik/turun.
   const [history, setHistory] = useState<(number | undefined)[]>([])
@@ -60,13 +61,27 @@ export function BuildLab() {
   const needle = q.trim().toLowerCase()
   const pool = all.filter(p => (active === 'all' || (active === 'good' ? mark(p) === 'good' : p.category === active)) &&
     (!needle || `${p.name} ${p.description} ${label(p.category)}`.toLowerCase().includes(needle)))
-    .sort((a, b) => a.name.localeCompare(b.name)) // urutan tetap, agar kartu tidak berpindah saat diketuk
+    
+  // Rekomendasi: perkiraan nilai jika perk itu ditambahkan. Jika slot penuh, yang dihitung adalah pengganti slot 3.
+  const base = chosen.length === 3 ? chosen.slice(0, 2) : chosen
+  const forecast = new Map(some ? pool.map(p => {
+    if (chosen.some(c => c.id === p.id)) return [p.id, 0]
+    const next = [...base, p]
+    const clash = base.some(c => index.get(pairKey(c.id, p.id))?.relationship_type === 'CONFLICT') || linksOf(p).some(l => !l.good)
+    return [p.id, (score(analyze(next, index), next, gear).total ?? 0) - (clash ? 100 : 0)]
+  }) : [])
+  // Urutan: yang sudah dipilih, lalu nilai perkiraan tertinggi, lalu nama.
+  const place = (p: Perk) => { const i = slots.findIndex(s => s?.id === p.id); return i < 0 ? 3 : i }
+  pool.sort((a, b) => place(a) - place(b) || (forecast.get(b.id) ?? 0) - (forecast.get(a.id) ?? 0) || a.name.localeCompare(b.name))
+  const top = new Set(some ? pool.filter(p => place(p) === 3 && (forecast.get(p.id) ?? 0) > 0).slice(0, 3).map(p => p.id) : [])
   const presets = (sources.data?.builds ?? []).map(b => ({ name: b.name, list: b.perks.map(n => all.find(p => p.name === n)) }))
     .filter(b => b.list.every(Boolean)) as { name: string; list: Perk[] }[]
 
   // Ketuk sekali: masuk ke slot kosong pertama. Jika penuh, ganti slot terakhir.
   const pick = (p: Perk) => {
     setMsg('')
+    // Bawa daftar kembali ke atas supaya rekomendasi baru langsung terlihat.
+    if ((grid.current?.getBoundingClientRect().top ?? 0) < 0) grid.current!.scrollIntoView({ behavior: 'smooth' })
     const at = slots.findIndex(s => s?.id === p.id)
     if (at >= 0) return set(at, null)
     const free = slots.findIndex(s => !s)
@@ -113,16 +128,18 @@ export function BuildLab() {
             <button key={id} className={`chip ${active === id ? 'chip-on' : ''}`} aria-pressed={active === id} onClick={() => setFilter(id)}>{name}</button>)}
         </div>
 
+        {!!top.size && <p className="mt-2 text-xs text-neutral-400">★ = disarankan. Urutan menyesuaikan pilihanmu.</p>}
         {!pool.length && <p className="mt-4 rounded-xl border border-line p-4">Tidak ada perk yang sesuai. Hapus kata pencarian atau pilih “Semua”.</p>}
-        <div className="mt-2 grid grid-cols-4 gap-1 sm:grid-cols-[repeat(auto-fill,minmax(6rem,1fr))]">
+        <div ref={grid} className="mt-2 grid scroll-mt-16 grid-cols-4 gap-1 sm:grid-cols-[repeat(auto-fill,minmax(6rem,1fr))]">
           {pool.map(p => {
-            const slot = slots.findIndex(x => x?.id === p.id), on = slot >= 0, m = on ? undefined : mark(p)
+            const slot = slots.findIndex(x => x?.id === p.id), on = slot >= 0, m = on ? undefined : mark(p), star = top.has(p.id)
             return (
-              <button key={p.id} className={`tile ${on ? 'tile-on' : ''} ${m === 'bad' ? 'tile-dim' : ''}`} aria-pressed={on} aria-label={m ? `${p.name}, ${MARK[m][2]}` : p.name} onClick={() => pick(p)}>
+              <button key={p.id} className={`tile ${on ? 'tile-on' : ''} ${m === 'bad' ? 'tile-dim' : ''}`} aria-pressed={on} aria-label={[p.name, star && 'disarankan', m && MARK[m][2]].filter(Boolean).join(', ')} onClick={() => pick(p)}>
                 <Art image={p.image} category={p.category} size={56} red={p.side === 'Survivor'} />
                 <span className="line-clamp-2 break-words text-[11px] font-semibold leading-tight">{p.name}</span>
                 {on && <span className="tile-mark bg-accent" aria-hidden>{slot + 1}</span>}
-                {m && <span className="tile-mark" style={{ background: MARK[m][1] }} aria-hidden>{MARK[m][0]}</span>}
+                {star ? <span className="tile-mark bg-[#ffd23d] !text-black" aria-hidden>★</span>
+                  : m && <span className="tile-mark" style={{ background: MARK[m][1] }} aria-hidden>{MARK[m][0]}</span>}
               </button>
             )
           })}
