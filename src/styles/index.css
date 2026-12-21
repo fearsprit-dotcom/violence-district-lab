@@ -31,7 +31,7 @@ input, select, button { letter-spacing: inherit; }
   .tile-on { @apply border-accent bg-[#3a0d12]; }
   .tile-dim { @apply opacity-35; }
   .tile-mark { @apply absolute right-1 top-1 flex size-5 items-center justify-center rounded-full text-xs font-bold text-white; }
-  .tray { @apply fixed shadow-[0_-8px_24px_#000a] inset-x-0 bottom-[calc(3.5rem+env(safe-area-inset-bottom))] z-10 border-t border-line bg-[#120f11] p-2 lg:sticky lg:inset-auto lg:top-6 lg:rounded-2xl lg:border lg:p-3; }
+  .tray { @apply fixed shadow-[0_-8px_24px_#000a] inset-x-0 bottom-[calc(3.5rem+env(safe-area-inset-bottom))] z-10 border-t border-line bg-[#120f11] p-2 lg:sticky lg:inset-auto lg:top-6 lg:max-h-[calc(100dvh-3rem)] lg:overflow-y-auto lg:rounded-2xl lg:border lg:p-3; }
   .slot { @apply relative min-w-0 rounded-xl border border-dashed border-neutral-600 text-center; }
   .slot-full { @apply border-solid border-line bg-raised; }
   .slot-on { @apply border-solid border-accent; }

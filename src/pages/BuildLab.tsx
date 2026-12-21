@@ -12,7 +12,8 @@ import { shareCard } from '../services/card'
 import { PerkDetail } from '../components/PerkDetail'
 import { Result } from '../components/Result'
 import { Art } from '../components/Art'
-import { Meter, Sheet, State } from '../components/ui'
+import { Radar, Stats } from '../components/Radar'
+import { Sheet, State } from '../components/ui'
 
 const VERDICT: Record<string, string> = {
   BERKONFLIK: 'Berkonflik', 'BELUM DIKETAHUI': 'Belum diketahui', BERSYARAT: 'Bersyarat',
@@ -60,6 +61,13 @@ export function BuildLab() {
   const roll = () => { setMsg(''); setAll(fill(full ? [] : chosen, all, index)) }
   const changeSide = (s: Side) => { if (s === side) return; clear(); setPicked(s); setFilter('all'); setMsg('') }
   const next = slots.findIndex(s => !s)
+
+  const stats = <Stats items={[
+    ['Cocok', result.count('SYNERGY') + result.count('COMPLEMENT'), 3, '#3fbf6a'],
+    ['Konflik', result.count('CONFLICT'), 3, '#ff5a63'],
+    ['Bersyarat', result.count('CONDITIONAL'), 3, '#ffc53d'],
+    ['Fungsi inti', result.core.length - result.weaknesses.length, result.core.length || 5, '#8ab4ff'],
+  ]} />
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-6">
@@ -118,15 +126,14 @@ export function BuildLab() {
           ))}
         </div>
 
-        <div className="mt-3 hidden grid-cols-2 gap-x-4 gap-y-2 lg:grid">
-          <Meter name="Sinergi" value={result.count('SYNERGY') + result.count('COMPLEMENT')} max={3} />
-          <Meter name="Konflik" value={result.count('CONFLICT')} max={3} />
-          <Meter name="Bersyarat" value={result.count('CONDITIONAL')} max={3} />
-          <Meter name="Fungsi inti" value={result.core.length - result.weaknesses.length} max={result.core.length || 5} />
+        <div className="mt-3 hidden lg:block">
+          {stats}
+          <Radar perks={chosen} side={side} />
+          <p className="-mt-1 text-center text-xs text-neutral-400">Tiap lingkar segi enam = 1 perk pada fungsi itu.</p>
         </div>
 
-        {chosen.length >= 2 && <button className="mt-1 flex min-h-9 w-full cursor-pointer items-center justify-between gap-2 text-left text-sm lg:mt-3" onClick={() => setWhy(true)}>
-          <b className="text-accent-soft">{VERDICT[result.label]}</b><span className="underline underline-offset-4">Lihat alasan</span>
+        {!!chosen.length && <button className="mt-1 flex min-h-9 w-full cursor-pointer items-center justify-between gap-2 text-left text-sm lg:mt-2" onClick={() => setWhy(true)}>
+          <b className="text-accent-soft">{chosen.length >= 2 ? VERDICT[result.label] : 'Pilih 1 perk lagi'}</b><span className="underline underline-offset-4">Lihat grafik & alasan</span>
         </button>}
 
         <div className="mt-2 flex gap-2">
@@ -138,9 +145,12 @@ export function BuildLab() {
         <p className="mt-1 text-xs empty:hidden" role="status">{msg}</p>
       </aside>
 
-      {why && chosen.length >= 2 && <Sheet title="Alasan penilaian" onClose={() => setWhy(false)}>
-        <Result result={result} />
-        <Link className="btn btn-red mt-3 w-full" to={`/check?${query}`}>Build Check lengkap</Link>
+      {why && !!chosen.length && <Sheet title="Grafik & alasan" onClose={() => setWhy(false)}>
+        {stats}
+        <Radar perks={chosen} side={side} />
+        <p className="mb-3 text-center text-xs text-neutral-400">Tiap lingkar segi enam = 1 perk pada fungsi itu.</p>
+        {chosen.length >= 2 && <><Result result={result} />
+        <Link className="btn btn-red mt-3 w-full" to={`/check?${query}`}>Build Check lengkap</Link></>}
       </Sheet>}
       {info && <PerkDetail perk={info} onClose={() => setInfo(undefined)} />}
     </div>
