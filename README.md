@@ -1,8 +1,8 @@
-<p align="center"><a href="https://fearsprit-dotcom.github.io/violence-district-lab/"><img src="public/og.jpg" alt="VD Lab, racik build dan perk Violence District" width="100%"></a></p>
+<p align="center"><a href="https://violence-district-lab.vercel.app/"><img src="public/og.jpg" alt="VD Lab, racik build dan perk Violence District" width="100%"></a></p>
 
 <h1 align="center">Violence District Lab (VD Lab): Racik Build & Perk</h1>
 
-<p align="center"><b><a href="https://fearsprit-dotcom.github.io/violence-district-lab/">▶ Buka VD Lab (gratis, langsung di browser)</a></b></p>
+<p align="center"><b><a href="https://violence-district-lab.vercel.app/">▶ Buka VD Lab (gratis, langsung di browser)</a></b></p>
 
 Bingung pilih perk di **Violence District** (Roblox)? Pilih satu, VD Lab menaikkan perk yang cocok ke urutan atas dan memberi nilai untuk build kamu. Tidak perlu akun, tidak perlu paham GitHub: cukup buka link di atas.
 
