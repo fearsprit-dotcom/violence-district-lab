@@ -48,7 +48,7 @@ input, select, button { letter-spacing: inherit; }
   .facts dd { @apply min-w-0 break-words sm:mt-2; }
   .side { @apply flex min-h-12 items-center gap-3 rounded-xl px-3 font-semibold text-neutral-300 hover:bg-raised; }
   .side.active { @apply bg-raised text-white; }
-  .bottom { @apply fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 border-t border-line bg-[#0d0b0c] pb-[env(safe-area-inset-bottom)] lg:hidden; }
+  .bottom { @apply fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-line bg-[#0d0b0c] pb-[env(safe-area-inset-bottom)] lg:hidden; }
   .tab { @apply flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-neutral-400; }
   .tab.active { @apply text-accent-soft; }
   .sheet { @apply m-0 mt-auto w-full max-w-none max-h-[88dvh] overflow-hidden rounded-t-2xl border border-line bg-panel p-0 text-neutral-100 backdrop:bg-black/80 sm:m-auto sm:max-w-2xl sm:rounded-2xl; }

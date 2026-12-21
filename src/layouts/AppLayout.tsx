@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
-import { Home, Layers, FlaskConical, ClipboardCheck, Skull, Cog, BookOpen, Menu } from 'lucide-react'
+import { Home, Users, Layers, FlaskConical, ClipboardCheck, Skull, Cog, BookOpen, Menu } from 'lucide-react'
 import { Sheet } from '../components/ui'
 const NAV = [
-  { to: '/', name: 'Racik', icon: FlaskConical }, { to: '/perks', name: 'Perk', icon: Layers }, { to: '/killers', name: 'Killer', icon: Skull },
+  { to: '/', name: 'Racik', icon: FlaskConical }, { to: '/team', name: 'Tim', icon: Users }, { to: '/perks', name: 'Perk', icon: Layers }, { to: '/killers', name: 'Killer', icon: Skull },
   { to: '/check', name: 'Build Check', icon: ClipboardCheck }, { to: '/dashboard', name: 'Dashboard', icon: Home },
   { to: '/mechanics', name: 'Mekanik', icon: Cog }, { to: '/sources', name: 'Sumber Data', icon: BookOpen },
 ]
@@ -25,11 +25,11 @@ export function AppLayout() {
         </footer>
       </main>
       <nav className="bottom" aria-label="Navigasi utama">
-        {NAV.slice(0, 3).map(n => link(n, 'tab'))}
+        {NAV.slice(0, 4).map(n => link(n, 'tab'))}
         <button className="tab" onClick={() => setMore(true)}><Menu size={22} aria-hidden /><span>Lainnya</span></button>
       </nav>
       {more && <Sheet title="Menu" onClose={() => setMore(false)}>
-        <nav className="flex flex-col gap-2">{NAV.slice(3).map(n => link(n, 'btn !justify-start'))}</nav>
+        <nav className="flex flex-col gap-2">{NAV.slice(4).map(n => link(n, 'btn !justify-start'))}</nav>
         <p className="mt-4 text-sm"><b>Pasang di iPhone:</b> buka situs ini di Safari, tekan Share, lalu pilih “Add to Home Screen”.</p>
       </Sheet>}
     </div>

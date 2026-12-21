@@ -8,6 +8,7 @@ import { useBuild } from '../hooks/useBuild'
 import { analyze, indexRules, pairKey } from '../utils/analyze'
 import { fill } from '../utils/suggest'
 import { score } from '../utils/score'
+import { ROLES, roleBuild, roleOf } from '../utils/roles'
 import { Score } from '../components/Score'
 import { label } from '../utils/ui'
 import { share } from '../services/share'
@@ -102,6 +103,11 @@ export function BuildLab() {
           </button>)}
         </div>}
 
+        {side === 'Survivor' && <div className="rail mt-3" role="group" aria-label="Buat build sesuai peran">
+          <span className="shrink-0 self-center text-sm text-neutral-400">Aku mau jadi</span>
+          {ROLES.map(r => <button key={r.id} className={`chip ${roleOf(chosen) === r ? 'chip-on' : ''}`} aria-pressed={roleOf(chosen) === r}
+            onClick={() => { const b = roleBuild(r, perks.data!, index); setMsg(''); setAll(b.perks, b.gear) }}>{r.name}</button>)}
+        </div>}
         <label className="relative mt-3 block"><Search className="absolute left-3 top-3 text-neutral-400" size={20} aria-hidden />
           <input className="field w-full !pl-10" type="search" enterKeyHint="search" placeholder="Cari nama atau efek perk" aria-label="Cari perk" value={q} onChange={e => setQ(e.target.value)} /></label>
         <div className="rail mt-2">
@@ -146,13 +152,11 @@ export function BuildLab() {
           ))}
         </div>
 
-        <div className="mt-3 hidden lg:order-last lg:block">
-          {stats}
-          {radar}
-        </div>
-
-        {some && <button className="mt-1 flex min-h-9 w-full cursor-pointer items-center justify-between gap-2 text-left text-sm lg:mt-2" onClick={() => setWhy(true)}>
-          <b className="text-accent-soft">{verdict || 'Pilih 1 perk lagi'}</b><span className="underline underline-offset-4">Lihat nilai & alasan</span>
+        {some && <button className="mt-2 block w-full cursor-pointer text-left text-sm lg:mt-3" onClick={() => setWhy(true)} aria-label={`${verdict || 'Belum ada nilai'}. Lihat alasan`}>
+          <span className="flex items-baseline justify-between gap-2"><b className="text-accent-soft">{verdict || 'Pilih 1 perk lagi'}{side === 'Survivor' && roleOf(chosen) ? ` · ${roleOf(chosen)!.name}` : ''}</b><span className="text-xs underline underline-offset-4">Lihat alasan</span></span>
+          <span className="mt-1 block h-2 overflow-hidden rounded-full bg-line" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={rating.total ?? 0}>
+            <span className="block h-full rounded-full bg-accent" style={{ width: `${rating.total === undefined ? 0 : Math.max(4, rating.total)}%` }} /></span>
+          <span className="mt-1 flex justify-between text-[11px] text-neutral-400"><span>Kurang bersinergi</span><span>Sangat bersinergi</span></span>
         </button>}
 
         <div className="mt-2 flex gap-2">
