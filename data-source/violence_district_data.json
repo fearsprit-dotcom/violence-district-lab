@@ -1,0 +1,5675 @@
+{
+ "meta": {
+  "source": "https://violencedistrict.fandom.com/wiki/",
+  "checked": "2026-12-21",
+  "license": "Konten wiki berlisensi CC BY-SA (cantumkan atribusi)",
+  "max_perks_per_build": 3,
+  "rules": [
+   "level_1/2/3 = kuning/hijau/merah",
+   "Perk Killer hasil unlock bisa dipakai dan dicampur antar-Killer (halaman Updates 15 Mei 2025; halaman itu tidak aktif lagi)"
+  ],
+  "not_found": [
+   "Tidak ada halaman karakter Survivor",
+   "Tidak ada halaman Maps",
+   "Tidak ada halaman Game Mechanics"
+  ]
+ },
+ "perks": [
+  {
+   "perk_id": "S_time_to_grow_up",
+   "name": "Time To Grow Up",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "speed",
+    "on_hit"
+   ],
+   "activation_condition": "Terkena hit Killer",
+   "effect": "Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded.",
+   "effect_values": {
+    "tambahan_speed_%": [
+     1,
+     2,
+     5
+    ],
+    "tambahan_durasi_s": [
+     2,
+     3,
+     4
+    ],
+    "winded_s": 50
+   },
+   "level_1": {
+    "tambahan_speed_%": 1,
+    "tambahan_durasi_s": 2
+   },
+   "level_2": {
+    "tambahan_speed_%": 2,
+    "tambahan_durasi_s": 3
+   },
+   "level_3": {
+    "tambahan_speed_%": 5,
+    "tambahan_durasi_s": 4
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak.",
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "Timetoglowup.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_great_collapse",
+   "name": "Great Collapse",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Speed boost setelah men-stun Killer dengan pallet.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "speed",
+    "pallet",
+    "stun"
+   ],
+   "activation_condition": "Stun Killer dengan pallet",
+   "effect": "Speed boost setelah men-stun Killer dengan pallet.",
+   "effect_values": {
+    "speed_%": [
+     30,
+     40,
+     50
+    ],
+    "winded_s": 30
+   },
+   "level_1": {
+    "speed_%": 30
+   },
+   "level_2": {
+    "speed_%": 40
+   },
+   "level_3": {
+    "speed_%": 50
+   },
+   "cooldown": null,
+   "duration": 3,
+   "range": null,
+   "limitations": "Tidak aktif saat Winded.",
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "GreatCollapse.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_intense_workout",
+   "name": "Intense Workout",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Melepas survivor dari spike lebih cepat dan memberinya speed.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "unspike",
+    "speed",
+    "support"
+   ],
+   "activation_condition": "Unspike survivor",
+   "effect": "Melepas survivor dari spike lebih cepat dan memberinya speed.",
+   "effect_values": {
+    "kecepatan_unspike_%": [
+     40,
+     45,
+     50
+    ],
+    "speed_target_%": 10
+   },
+   "level_1": {
+    "kecepatan_unspike_%": 40
+   },
+   "level_2": {
+    "kecepatan_unspike_%": 45
+   },
+   "level_3": {
+    "kecepatan_unspike_%": 50
+   },
+   "cooldown": null,
+   "duration": 8,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "IntenseWorkout.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_break_free",
+   "name": "Break Free",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "vault",
+    "pallet",
+    "window",
+    "stealth",
+    "aura",
+    "speed"
+   ],
+   "activation_condition": "Fast vault saat injured; lolos chase",
+   "effect": "Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed.",
+   "effect_values": {
+    "sembunyi_darah_s": [
+     3,
+     4,
+     5
+    ],
+    "durasi_aura_speed_s": 6,
+    "speed_%": 10,
+    "winded_s": 30
+   },
+   "level_1": {
+    "sembunyi_darah_s": 3
+   },
+   "level_2": {
+    "sembunyi_darah_s": 4
+   },
+   "level_3": {
+    "sembunyi_darah_s": 5
+   },
+   "cooldown": 40,
+   "duration": null,
+   "range": null,
+   "limitations": "Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "break free.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_evasive_manoeuvre",
+   "name": "Evasive Manoeuvre",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "vault",
+    "pallet",
+    "window",
+    "speed"
+   ],
+   "activation_condition": "Vault window/pallet dua kali dalam 15 s",
+   "effect": "Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "effect_values": {
+    "kecepatan_vault_%": [
+     5,
+     10,
+     15
+    ],
+    "speed_%": 15,
+    "durasi_speed_s": [
+     4,
+     5,
+     6
+    ],
+    "winded_s": 40
+   },
+   "level_1": {
+    "kecepatan_vault_%": 5,
+    "durasi_speed_s": 4
+   },
+   "level_2": {
+    "kecepatan_vault_%": 10,
+    "durasi_speed_s": 5
+   },
+   "level_3": {
+    "kecepatan_vault_%": 15,
+    "durasi_speed_s": 6
+   },
+   "cooldown": null,
+   "duration": 15,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "Evasive Maniouvre.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_no_way_back",
+   "name": "No Way Back",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Speed dan aura Killer saat ada window terblokir di dekatmu.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "window",
+    "aura",
+    "speed"
+   ],
+   "activation_condition": "Window diblokir dalam radius",
+   "effect": "Speed dan aura Killer saat ada window terblokir di dekatmu.",
+   "effect_values": {
+    "speed_%": 7
+   },
+   "level_1": {
+    "range_studs": 40
+   },
+   "level_2": {
+    "range_studs": 50
+   },
+   "level_3": {
+    "range_studs": 60
+   },
+   "cooldown": 60,
+   "duration": 4,
+   "range": [
+    40,
+    50,
+    60
+   ],
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "No way back).png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_left_behind",
+   "name": "Left Behind",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Speed permanen sampai ronde selesai setelah gate bertenaga.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "endgame",
+    "speed"
+   ],
+   "activation_condition": "Escape gate powered",
+   "effect": "Speed permanen sampai ronde selesai setelah gate bertenaga.",
+   "effect_values": {
+    "speed_%": [
+     5,
+     6,
+     7
+    ]
+   },
+   "level_1": {
+    "speed_%": 5
+   },
+   "level_2": {
+    "speed_%": 6
+   },
+   "level_3": {
+    "speed_%": 7
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "LeftBehind.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_heads_up",
+   "name": "Heads Up",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Bunyi peringatan, aura Killer, dan speed saat Killer mendekat.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "speed",
+    "early_warning"
+   ],
+   "activation_condition": "Killer dalam 50 studs",
+   "effect": "Bunyi peringatan, aura Killer, dan speed saat Killer mendekat.",
+   "effect_values": {
+    "speed_%": [
+     10,
+     15,
+     20
+    ],
+    "winded_s": 50
+   },
+   "level_1": {
+    "speed_%": 10
+   },
+   "level_2": {
+    "speed_%": 15
+   },
+   "level_3": {
+    "speed_%": 20
+   },
+   "cooldown": null,
+   "duration": 3,
+   "range": 50,
+   "limitations": "Sekali per chase; tidak aktif saat Winded.",
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [
+    "Desperate",
+    "High Karma"
+   ],
+   "icon_file": "HeadsUp.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "konflik",
+   "source_note": "Halaman BUILDS SURV menyebut Winded 40 s; halaman Perks 50 s.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_hyperactive",
+   "name": "Hyperactive",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Jalan lebih cepat dan pulih lebih cepat dari status negatif.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "passive",
+    "speed",
+    "status_recovery"
+   ],
+   "activation_condition": "Pasif",
+   "effect": "Jalan lebih cepat dan pulih lebih cepat dari status negatif.",
+   "effect_values": {
+    "speed_jalan_%": [
+     10,
+     15,
+     20
+    ],
+    "pulih_winded_%": [
+     5,
+     10,
+     15
+    ],
+    "pulih_status_lain_%": [
+     10,
+     15,
+     20
+    ]
+   },
+   "level_1": {
+    "speed_jalan_%": 10,
+    "pulih_winded_%": 5,
+    "pulih_status_lain_%": 10
+   },
+   "level_2": {
+    "speed_jalan_%": 15,
+    "pulih_winded_%": 10,
+    "pulih_status_lain_%": 15
+   },
+   "level_3": {
+    "speed_jalan_%": 20,
+    "pulih_winded_%": 15,
+    "pulih_status_lain_%": 20
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat.",
+   "related_status_effects": [
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "Hiperactive.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_perfect_landing",
+   "name": "Perfect Landing",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "fall",
+    "speed"
+   ],
+   "activation_condition": "Jatuh dari ketinggian",
+   "effect": "Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed.",
+   "effect_values": {
+    "pemulihan_%": 75,
+    "speed_%": 40,
+    "winded_s": [
+     60,
+     55,
+     50
+    ]
+   },
+   "level_1": {
+    "winded_s": 60
+   },
+   "level_2": {
+    "winded_s": 55
+   },
+   "level_3": {
+    "winded_s": 50
+   },
+   "cooldown": null,
+   "duration": 3,
+   "range": null,
+   "limitations": "Tidak aktif saat Winded.",
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "Perfect Landing.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_quick_recovery",
+   "name": "Quick Recovery",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Speed besar setelah fast/medium vault window.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "vault",
+    "window",
+    "speed"
+   ],
+   "activation_condition": "Fast/medium vault window",
+   "effect": "Speed besar setelah fast/medium vault window.",
+   "effect_values": {
+    "speed_%": 30,
+    "winded_s": [
+     70,
+     65,
+     60
+    ]
+   },
+   "level_1": {
+    "winded_s": 70
+   },
+   "level_2": {
+    "winded_s": 65
+   },
+   "level_3": {
+    "winded_s": 60
+   },
+   "cooldown": null,
+   "duration": 3,
+   "range": null,
+   "limitations": "Tidak aktif saat Winded.",
+   "related_status_effects": [
+    "Haste",
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "QuickRecovery.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_were_stronger_together",
+   "name": "We're Stronger Together",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Semua survivor di radius dapat speed.",
+   "category": "Speed",
+   "subcategory": null,
+   "mechanic_tags": [
+    "team",
+    "speed"
+   ],
+   "activation_condition": "Ada survivor dalam 30 studs",
+   "effect": "Semua survivor di radius dapat speed.",
+   "effect_values": {
+    "speed_%": [
+     4,
+     5,
+     6
+    ]
+   },
+   "level_1": {
+    "speed_%": 4
+   },
+   "level_2": {
+    "speed_%": 5
+   },
+   "level_3": {
+    "speed_%": 6
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": 30,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "We'reStrongerTogether.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_against_all_odds",
+   "name": "Against All Odds",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Heal survivor downed jauh lebih cepat dan melihat aura Killer; bonus heal per survivor injured.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "heal",
+    "aura",
+    "support"
+   ],
+   "activation_condition": "Sedang heal survivor downed",
+   "effect": "Heal survivor downed jauh lebih cepat dan melihat aura Killer; bonus heal per survivor injured.",
+   "effect_values": {
+    "heal_downed_%": [
+     50,
+     60,
+     70
+    ],
+    "heal_per_injured_%": [
+     5,
+     10,
+     15
+    ]
+   },
+   "level_1": {
+    "heal_downed_%": 50,
+    "heal_per_injured_%": 5
+   },
+   "level_2": {
+    "heal_downed_%": 60,
+    "heal_per_injured_%": 10
+   },
+   "level_3": {
+    "heal_downed_%": 70,
+    "heal_per_injured_%": 15
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Screenshot 2026-08-30 153114.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_call_me_back",
+   "name": "Call Me Back",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Melihat aura survivor injured. Jika survivor yang kamu heal kena hit, kalian saling melihat aura dan heal lebih cepat.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "heal",
+    "aura",
+    "team"
+   ],
+   "activation_condition": "Survivor yang di-heal terkena hit",
+   "effect": "Melihat aura survivor injured. Jika survivor yang kamu heal kena hit, kalian saling melihat aura dan heal lebih cepat.",
+   "effect_values": {
+    "durasi_aura_s": [
+     40,
+     50,
+     60
+    ],
+    "heal_%": [
+     30,
+     40,
+     50
+    ]
+   },
+   "level_1": {
+    "durasi_aura_s": 40,
+    "heal_%": 30
+   },
+   "level_2": {
+    "durasi_aura_s": 50,
+    "heal_%": 40
+   },
+   "level_3": {
+    "durasi_aura_s": 60,
+    "heal_%": 50
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "CallMeBack.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_ambitious_medic",
+   "name": "Ambitious Medic",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saat injured, great skill check memulihkan progres self-heal; skill check lebih sering muncul.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "self_heal",
+    "skillcheck"
+   ],
+   "activation_condition": "Injured + great skill check",
+   "effect": "Saat injured, great skill check memulihkan progres self-heal; skill check lebih sering muncul.",
+   "effect_values": {
+    "charge_per_great": 2,
+    "peluang_skillcheck_%": 40,
+    "skillcheck_lebih_lambat_%": 40
+   },
+   "level_1": null,
+   "level_2": null,
+   "level_3": null,
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Perlambatan hanya jika kedua survivor memakai perk ini. Sekitar 9-10 great check untuk full.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "AmbitiousMedic.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_born_in_blood",
+   "name": "Born In Blood",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Selesai heal survivor lain: kalian berdua dapat speed.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "heal",
+    "speed",
+    "team"
+   ],
+   "activation_condition": "Heal yang kamu mulai selesai",
+   "effect": "Selesai heal survivor lain: kalian berdua dapat speed.",
+   "effect_values": {
+    "speed_%": [
+     10,
+     20,
+     30
+    ]
+   },
+   "level_1": {
+    "speed_%": 10
+   },
+   "level_2": {
+    "speed_%": 20
+   },
+   "level_3": {
+    "speed_%": 30
+   },
+   "cooldown": null,
+   "duration": 6,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "Born In Blood.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "konflik",
+   "source_note": "Halaman Updates (lama) menyebut 30/40/50%.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_enhanced_touch",
+   "name": "Enhanced Touch",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Survivor yang selesai kamu heal mendapat boost heal, repair, dan gerak.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "heal",
+    "repair",
+    "speed",
+    "support"
+   ],
+   "activation_condition": "Heal yang kamu mulai selesai",
+   "effect": "Survivor yang selesai kamu heal mendapat boost heal, repair, dan gerak.",
+   "effect_values": {
+    "heal_repair_%": 10,
+    "gerak_%": 5
+   },
+   "level_1": {
+    "duration_s": 20
+   },
+   "level_2": {
+    "duration_s": 25
+   },
+   "level_3": {
+    "duration_s": 30
+   },
+   "cooldown": null,
+   "duration": [
+    20,
+    25,
+    30
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "EnchancedTouch.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_second_wind",
+   "name": "Second Wind",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Setelah di-unspike, Endurance lebih lama dan Fatigue lebih cepat hilang.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "anti_tunnel",
+    "unspike"
+   ],
+   "activation_condition": "Di-unspike",
+   "effect": "Setelah di-unspike, Endurance lebih lama dan Fatigue lebih cepat hilang.",
+   "effect_values": {
+    "tambahan_endurance_s": [
+     15,
+     20,
+     25
+    ],
+    "fatigue_lebih_cepat_%": [
+     5,
+     10,
+     15
+    ]
+   },
+   "level_1": {
+    "tambahan_endurance_s": 15,
+    "fatigue_lebih_cepat_%": 5
+   },
+   "level_2": {
+    "tambahan_endurance_s": 20,
+    "fatigue_lebih_cepat_%": 10
+   },
+   "level_3": {
+    "tambahan_endurance_s": 25,
+    "fatigue_lebih_cepat_%": 15
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Endurance",
+    "Fatigue"
+   ],
+   "related_perks": [],
+   "icon_file": "SecondWind.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_expensive_decor",
+   "name": "Expensive Decor",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Heal dari survivor lain lebih cepat; tiap kali kena spike, separuh bonus diganti bonus heal 10% yang menumpuk.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "heal",
+    "passive"
+   ],
+   "activation_condition": "Pasif; berubah saat kena spike",
+   "effect": "Heal dari survivor lain lebih cepat; tiap kali kena spike, separuh bonus diganti bonus heal 10% yang menumpuk.",
+   "effect_values": {
+    "diheal_lebih_cepat_%": [
+     30,
+     40,
+     50
+    ],
+    "bonus_stack_%": 10
+   },
+   "level_1": {
+    "diheal_lebih_cepat_%": 30
+   },
+   "level_2": {
+    "diheal_lebih_cepat_%": 40
+   },
+   "level_3": {
+    "diheal_lebih_cepat_%": 50
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Kalimat wiki ambigu; perlu cek in-game.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "ExpansiveDecor.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_high_karma",
+   "name": "High Karma",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "unspike",
+    "self_rescue"
+   ],
+   "activation_condition": "Sudah unspike survivor, lalu kamu di-spike",
+   "effect": "Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal.",
+   "effect_values": {
+    "antiheal_s": [
+     110,
+     95,
+     80
+    ]
+   },
+   "level_1": {
+    "antiheal_s": 110
+   },
+   "level_2": {
+    "antiheal_s": 95
+   },
+   "level_3": {
+    "antiheal_s": 80
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Anti-Heal"
+   ],
+   "related_perks": [
+    "Desperate",
+    "Heads Up"
+   ],
+   "icon_file": "HighKarma.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "konflik",
+   "source_note": "Halaman BUILDS SURV menyebut Anti-Heal 90/75/60 s.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_last_stand",
+   "name": "Last Stand",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saat gate bertenaga, pulih satu health state dan melihat aura Killer.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "endgame",
+    "heal",
+    "aura"
+   ],
+   "activation_condition": "Escape gate powered",
+   "effect": "Saat gate bertenaga, pulih satu health state dan melihat aura Killer.",
+   "effect_values": {
+    "aura_killer_s": [
+     5,
+     7,
+     10
+    ]
+   },
+   "level_1": {
+    "aura_killer_s": 5
+   },
+   "level_2": {
+    "aura_killer_s": 7
+   },
+   "level_3": {
+    "aura_killer_s": 10
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded.",
+   "related_status_effects": [
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "LastStandUpdated.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "konflik",
+   "source_note": "Halaman Updates (lama): syaratnya survivor terakhir, aura 10/15/20 s.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_grab_my_hand",
+   "name": "Grab My Hand",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Boost heal setelah unspike.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "heal",
+    "unspike"
+   ],
+   "activation_condition": "Unspike survivor",
+   "effect": "Boost heal setelah unspike.",
+   "effect_values": {
+    "heal_%": 75
+   },
+   "level_1": {
+    "duration_s": 45
+   },
+   "level_2": {
+    "duration_s": 60
+   },
+   "level_3": {
+    "duration_s": 75
+   },
+   "cooldown": null,
+   "duration": [
+    45,
+    60,
+    75
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "GrabMyhand.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_nobody_left_behind",
+   "name": "Nobody Left Behind",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saat gate bertenaga, melihat aura semua survivor; heal dan unspike lebih cepat.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "endgame",
+    "aura",
+    "heal",
+    "unspike"
+   ],
+   "activation_condition": "Escape gate powered",
+   "effect": "Saat gate bertenaga, melihat aura semua survivor; heal dan unspike lebih cepat.",
+   "effect_values": {
+    "heal_unspike_%": [
+     55,
+     65,
+     75
+    ]
+   },
+   "level_1": {
+    "heal_unspike_%": 55
+   },
+   "level_2": {
+    "heal_unspike_%": 65
+   },
+   "level_3": {
+    "heal_unspike_%": 75
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Nobodyleftbehind.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_built_different",
+   "name": "Built Different",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Bangkit dari downed memberi Endurance; sekali per ronde bisa bangkit sendiri.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "self_recovery"
+   ],
+   "activation_condition": "Pulih dari downed",
+   "effect": "Bangkit dari downed memberi Endurance; sekali per ronde bisa bangkit sendiri.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 6
+   },
+   "level_2": {
+    "duration_s": 7
+   },
+   "level_3": {
+    "duration_s": 8
+   },
+   "cooldown": null,
+   "duration": [
+    6,
+    7,
+    8
+   ],
+   "range": null,
+   "limitations": "Bangkit sendiri hanya sekali per ronde.",
+   "related_status_effects": [
+    "Endurance"
+   ],
+   "related_perks": [],
+   "icon_file": "BuiltDifferent.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_desperate",
+   "name": "Desperate",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Jika Killer menjatuhkanmu, dapat progres wiggle; setelah lama downed bisa pulih sendiri.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "wiggle",
+    "self_recovery"
+   ],
+   "activation_condition": "Dijatuhkan Killer / downed lama",
+   "effect": "Jika Killer menjatuhkanmu, dapat progres wiggle; setelah lama downed bisa pulih sendiri.",
+   "effect_values": {
+    "wiggle_%": [
+     20,
+     25,
+     30
+    ],
+    "waktu_downed_s": [
+     75,
+     60,
+     45
+    ]
+   },
+   "level_1": {
+    "wiggle_%": 20,
+    "waktu_downed_s": 75
+   },
+   "level_2": {
+    "wiggle_%": 25,
+    "waktu_downed_s": 60
+   },
+   "level_3": {
+    "wiggle_%": 30,
+    "waktu_downed_s": 45
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [
+    "Heads Up",
+    "High Karma"
+   ],
+   "icon_file": "DesperateUpdated.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "konflik",
+   "source_note": "Halaman Updates (lama) menyebut wiggle 10/15/20%.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_pacifist",
+   "name": "Pacifist",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Heal permanen lebih cepat, bertambah per survivor yang hilang.",
+   "category": "Recovery",
+   "subcategory": null,
+   "mechanic_tags": [
+    "passive",
+    "heal"
+   ],
+   "activation_condition": "Pasif",
+   "effect": "Heal permanen lebih cepat, bertambah per survivor yang hilang.",
+   "effect_values": {
+    "heal_dasar_%": 20,
+    "tambahan_per_survivor_hilang_%": [
+     5,
+     7,
+     10
+    ]
+   },
+   "level_1": {
+    "tambahan_per_survivor_hilang_%": 5
+   },
+   "level_2": {
+    "tambahan_per_survivor_hilang_%": 7
+   },
+   "level_3": {
+    "tambahan_per_survivor_hilang_%": 10
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Pacifist.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_debut_showcase",
+   "name": "Debut Showcase",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Parry, stun, atau blind membuka aura Killer ke semua survivor.",
+   "category": "Aura Revealing",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "stun",
+    "blind",
+    "parry",
+    "team"
+   ],
+   "activation_condition": "Parry/stun/blind Killer",
+   "effect": "Parry, stun, atau blind membuka aura Killer ke semua survivor.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 3
+   },
+   "level_2": {
+    "duration_s": 4
+   },
+   "level_3": {
+    "duration_s": 5
+   },
+   "cooldown": null,
+   "duration": [
+    3,
+    4,
+    5
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "DebutShowcase.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_eyes_of_heaven",
+   "name": "Eyes of Heaven",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Melihat aura semua pallet dan window di radius.",
+   "category": "Aura Revealing",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "pallet",
+    "window",
+    "passive"
+   ],
+   "activation_condition": "Pasif",
+   "effect": "Melihat aura semua pallet dan window di radius.",
+   "effect_values": {},
+   "level_1": {
+    "range_studs": 100
+   },
+   "level_2": {
+    "range_studs": 115
+   },
+   "level_3": {
+    "range_studs": 130
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": [
+    100,
+    115,
+    130
+   ],
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "EyesOfHeaven.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_hearing_aid",
+   "name": "Hearing Aid",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Aura Killer terlihat saat ia menghancurkan pallet atau merusak generator.",
+   "category": "Aura Revealing",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "pallet",
+    "generator"
+   ],
+   "activation_condition": "Killer break pallet / damage generator",
+   "effect": "Aura Killer terlihat saat ia menghancurkan pallet atau merusak generator.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 4
+   },
+   "level_2": {
+    "duration_s": 5
+   },
+   "level_3": {
+    "duration_s": 6
+   },
+   "cooldown": null,
+   "duration": [
+    4,
+    5,
+    6
+   ],
+   "range": 240,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "HearingAid.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_on_my_own",
+   "name": "On My Own",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Sebagai survivor terakhir: aura Killer dan speed awal.",
+   "category": "Aura Revealing",
+   "subcategory": null,
+   "mechanic_tags": [
+    "endgame",
+    "aura",
+    "speed"
+   ],
+   "activation_condition": "Survivor terakhir hidup",
+   "effect": "Sebagai survivor terakhir: aura Killer dan speed awal.",
+   "effect_values": {
+    "speed_%": [
+     40,
+     50,
+     60
+    ],
+    "aura_s": 10
+   },
+   "level_1": {
+    "speed_%": 40
+   },
+   "level_2": {
+    "speed_%": 50
+   },
+   "level_3": {
+    "speed_%": 60
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "OnMyOwn.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_visual_learner",
+   "name": "Visual Learner",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer.",
+   "category": "Aura Revealing",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "token",
+    "vault",
+    "window"
+   ],
+   "activation_condition": "Generator selesai (token) + fast vault window",
+   "effect": "Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer.",
+   "effect_values": {
+    "tambahan_durasi_aura_s": 3
+   },
+   "level_1": null,
+   "level_2": null,
+   "level_3": null,
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Wiki tidak memberi nilai per level.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "VisualLearner.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_familiar_soul",
+   "name": "Familiar Soul",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saling melihat aura survivor di radius.",
+   "category": "Aura Revealing",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "team",
+    "passive"
+   ],
+   "activation_condition": "Pasif",
+   "effect": "Saling melihat aura survivor di radius.",
+   "effect_values": {},
+   "level_1": {
+    "range_studs": 80
+   },
+   "level_2": {
+    "range_studs": 100
+   },
+   "level_3": {
+    "range_studs": 120
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": [
+    80,
+    100,
+    120
+   ],
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Familiar Soul.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_group_project",
+   "name": "Group Project",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Bonus repair per survivor di generator yang sama, dibagi ke semua yang repair.",
+   "category": "Repair",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair",
+    "team"
+   ],
+   "activation_condition": "Repair bersama",
+   "effect": "Bonus repair per survivor di generator yang sama, dibagi ke semua yang repair.",
+   "effect_values": {
+    "repair_per_survivor_%": [
+     3,
+     5,
+     7
+    ]
+   },
+   "level_1": {
+    "repair_per_survivor_%": 3
+   },
+   "level_2": {
+    "repair_per_survivor_%": 5
+   },
+   "level_3": {
+    "repair_per_survivor_%": 7
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Tidak stack jika dipakai dua orang atau lebih.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "GroupProject.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_perfectionist_planning",
+   "name": "Perfectionist Planning",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Melihat 3 generator terdekat yang belum selesai, repair-nya lebih cepat, dan auranya dibagikan.",
+   "category": "Repair",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair",
+    "aura",
+    "team"
+   ],
+   "activation_condition": "Pasif + repair generator itu",
+   "effect": "Melihat 3 generator terdekat yang belum selesai, repair-nya lebih cepat, dan auranya dibagikan.",
+   "effect_values": {
+    "repair_%": 5,
+    "aura_untuk_tim_s": [
+     35,
+     45,
+     55
+    ]
+   },
+   "level_1": {
+    "aura_untuk_tim_s": 35
+   },
+   "level_2": {
+    "aura_untuk_tim_s": 45
+   },
+   "level_3": {
+    "aura_untuk_tim_s": 55
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "PerfectionistPlanning.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_on_screen_fear",
+   "name": "On Screen Fear",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Di dalam terror radius tanpa chase: boost gerak, heal, dan repair.",
+   "category": "Repair",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair",
+    "heal",
+    "speed",
+    "terror_radius"
+   ],
+   "activation_condition": "Di terror radius, tidak di-chase",
+   "effect": "Di dalam terror radius tanpa chase: boost gerak, heal, dan repair.",
+   "effect_values": {
+    "gerak_%": [
+     1,
+     2,
+     3
+    ],
+    "heal_repair_%": [
+     5,
+     8,
+     10
+    ]
+   },
+   "level_1": {
+    "gerak_%": 1,
+    "heal_repair_%": 5
+   },
+   "level_2": {
+    "gerak_%": 2,
+    "heal_repair_%": 8
+   },
+   "level_3": {
+    "gerak_%": 3,
+    "heal_repair_%": 10
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "OnScreenFear.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_partners_in_crime",
+   "name": "Partners In Crime",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Kerja bareng menjadikan seseorang partner: heal timbal balik lebih cepat dan saling lihat aura; partner di-spike memberi buff repair.",
+   "category": "Repair",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair",
+    "heal",
+    "aura",
+    "team"
+   ],
+   "activation_condition": "Repair bareng selama sekian detik",
+   "effect": "Kerja bareng menjadikan seseorang partner: heal timbal balik lebih cepat dan saling lihat aura; partner di-spike memberi buff repair.",
+   "effect_values": {
+    "syarat_s": [
+     15,
+     10,
+     5
+    ],
+    "heal_%": [
+     30,
+     40,
+     50
+    ],
+    "buff_repair_s": [
+     15,
+     20,
+     25
+    ],
+    "repair_%": 10
+   },
+   "level_1": {
+    "syarat_s": 15,
+    "heal_%": 30,
+    "buff_repair_s": 15
+   },
+   "level_2": {
+    "syarat_s": 10,
+    "heal_%": 40,
+    "buff_repair_s": 20
+   },
+   "level_3": {
+    "syarat_s": 5,
+    "heal_%": 50,
+    "buff_repair_s": 25
+   },
+   "cooldown": 45,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "PartnersInCrime.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_flawless_execution",
+   "name": "Flawless Execution",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Great skill check beruntun saat repair sendirian menumpuk bonus, tapi skill check makin cepat.",
+   "category": "Repair",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair",
+    "skillcheck",
+    "solo"
+   ],
+   "activation_condition": "Repair sendirian + great check beruntun",
+   "effect": "Great skill check beruntun saat repair sendirian menumpuk bonus, tapi skill check makin cepat.",
+   "effect_values": {
+    "repair_%": [
+     3,
+     4,
+     5
+    ],
+    "bonus_setelah_3_%": [
+     1,
+     2,
+     3
+    ],
+    "pengurangan_durasi_check_s": [
+     0.05,
+     0.075,
+     0.1
+    ],
+    "jendela_kembali_s": [
+     8,
+     10,
+     12
+    ]
+   },
+   "level_1": {
+    "repair_%": 3,
+    "bonus_setelah_3_%": 1,
+    "pengurangan_durasi_check_s": 0.05,
+    "jendela_kembali_s": 8
+   },
+   "level_2": {
+    "repair_%": 4,
+    "bonus_setelah_3_%": 2,
+    "pengurangan_durasi_check_s": 0.075,
+    "jendela_kembali_s": 10
+   },
+   "level_3": {
+    "repair_%": 5,
+    "bonus_setelah_3_%": 3,
+    "pengurangan_durasi_check_s": 0.1,
+    "jendela_kembali_s": 12
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Hilang jika miss.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "FlawlessExecution.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_snake_step",
+   "name": "Snake Step",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saat crouch aura tidak bisa dibuka Killer; crouch lebih cepat.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "stealth",
+    "anti_aura",
+    "crouch"
+   ],
+   "activation_condition": "Crouch",
+   "effect": "Saat crouch aura tidak bisa dibuka Killer; crouch lebih cepat.",
+   "effect_values": {
+    "speed_crouch_%": [
+     80,
+     90,
+     100
+    ]
+   },
+   "level_1": {
+    "speed_crouch_%": 80
+   },
+   "level_2": {
+    "speed_crouch_%": 90
+   },
+   "level_3": {
+    "speed_crouch_%": 100
+   },
+   "cooldown": 60,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "SnakeStep.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_no_pain_no_gain",
+   "name": "No Pain No Gain",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "self_recovery",
+    "stealth",
+    "passive"
+   ],
+   "activation_condition": "Pasif",
+   "effect": "Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah.",
+   "effect_values": {
+    "self_recovery_%": [
+     20,
+     25,
+     30
+    ]
+   },
+   "level_1": {
+    "self_recovery_%": 20
+   },
+   "level_2": {
+    "self_recovery_%": 25
+   },
+   "level_3": {
+    "self_recovery_%": 30
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Selalu injured.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "NoPainNoGain.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_iron_tranquility",
+   "name": "Iron Tranquility",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Aura tersembunyi saat di spike; genangan darah lebih cepat hilang.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "anti_aura",
+    "stealth",
+    "spike"
+   ],
+   "activation_condition": "Di spike / pasif",
+   "effect": "Aura tersembunyi saat di spike; genangan darah lebih cepat hilang.",
+   "effect_values": {
+    "umur_darah_berkurang_s": [
+     3,
+     4,
+     5
+    ]
+   },
+   "level_1": {
+    "umur_darah_berkurang_s": 3
+   },
+   "level_2": {
+    "umur_darah_berkurang_s": 4
+   },
+   "level_3": {
+    "umur_darah_berkurang_s": 5
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "IronTranquilityRed2.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_flowstate",
+   "name": "Flowstate",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Fast vault window lebih cepat.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "vault",
+    "window"
+   ],
+   "activation_condition": "Fast vault window saat perk siap",
+   "effect": "Fast vault window lebih cepat.",
+   "effect_values": {
+    "vault_%": 20
+   },
+   "level_1": {
+    "cooldown_s": 70
+   },
+   "level_2": {
+    "cooldown_s": 60
+   },
+   "level_3": {
+    "cooldown_s": 50
+   },
+   "cooldown": [
+    70,
+    60,
+    50
+   ],
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Flowstate.png.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_absolute_confidence",
+   "name": "Absolute Confidence",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Selama kamu di-chase, survivor dekat dapat boost aksi dan auranya terlihat olehmu.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "chase",
+    "team",
+    "aura"
+   ],
+   "activation_condition": "Sedang di-chase",
+   "effect": "Selama kamu di-chase, survivor dekat dapat boost aksi dan auranya terlihat olehmu.",
+   "effect_values": {
+    "aksi_%": [
+     3,
+     5,
+     7
+    ]
+   },
+   "level_1": {
+    "aksi_%": 3
+   },
+   "level_2": {
+    "aksi_%": 5
+   },
+   "level_3": {
+    "aksi_%": 7
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": 180,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "AbsoluteConfidence.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_abrasive",
+   "name": "Abrasive",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "slow_killer",
+    "on_hit"
+   ],
+   "activation_condition": "Terkena hit Killer",
+   "effect": "Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat.",
+   "effect_values": {
+    "aura_s": [
+     6,
+     8,
+     10
+    ],
+    "slow_killer_%": [
+     20,
+     30,
+     40
+    ],
+    "durasi_slow_s": 2.5
+   },
+   "level_1": {
+    "aura_s": 6,
+    "slow_killer_%": 20
+   },
+   "level_2": {
+    "aura_s": 8,
+    "slow_killer_%": 30
+   },
+   "level_3": {
+    "aura_s": 10,
+    "slow_killer_%": 40
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "related_status_effects": [
+    "Hindered",
+    "Winded",
+    "Endurance"
+   ],
+   "related_perks": [],
+   "icon_file": "Abrasive.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_bounce_back",
+   "name": "Bounce Back",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Setelah bebas dari Chain: aura generator, Killer, survivor, dan speed.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "speed",
+    "unspike"
+   ],
+   "activation_condition": "Dibebaskan dari Chain",
+   "effect": "Setelah bebas dari Chain: aura generator, Killer, survivor, dan speed.",
+   "effect_values": {
+    "speed_%": 7
+   },
+   "level_1": {
+    "duration_s": 20
+   },
+   "level_2": {
+    "duration_s": 25
+   },
+   "level_3": {
+    "duration_s": 30
+   },
+   "cooldown": null,
+   "duration": [
+    20,
+    25,
+    30
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "Bounce Back.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_carpenter",
+   "name": "Carpenter",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Melihat Killer saat pallet dijatuhkan; bisa menegakkan lagi pallet yang jatuh.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "pallet",
+    "aura"
+   ],
+   "activation_condition": "Pallet dijatuhkan / crouch dekat pallet",
+   "effect": "Melihat Killer saat pallet dijatuhkan; bisa menegakkan lagi pallet yang jatuh.",
+   "effect_values": {
+    "aura_killer_s": 2,
+    "waktu_pasang_ulang_s": [
+     5,
+     4,
+     3
+    ]
+   },
+   "level_1": {
+    "waktu_pasang_ulang_s": 5
+   },
+   "level_2": {
+    "waktu_pasang_ulang_s": 4
+   },
+   "level_3": {
+    "waktu_pasang_ulang_s": 3
+   },
+   "cooldown": 20,
+   "duration": null,
+   "range": null,
+   "limitations": "Cooldown berlaku untuk efek aura.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Carpenter.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "S_perseverance",
+   "name": "Perseverance",
+   "side": "Survivor",
+   "character_requirement": null,
+   "group": "Survivor Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saat injured repair dan aksi lain lebih cepat; mengangkat survivor memberi Invulnerability.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair",
+    "injured",
+    "support"
+   ],
+   "activation_condition": "Injured",
+   "effect": "Saat injured repair dan aksi lain lebih cepat; mengangkat survivor memberi Invulnerability.",
+   "effect_values": {
+    "repair_%": 5,
+    "aksi_%": 10,
+    "invulnerable_s": [
+     6,
+     8,
+     10
+    ]
+   },
+   "level_1": {
+    "invulnerable_s": 6
+   },
+   "level_2": {
+    "invulnerable_s": 8
+   },
+   "level_3": {
+    "invulnerable_s": 10
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Endurance"
+   ],
+   "related_perks": [],
+   "icon_file": "Perserverance.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_diminishing_returns",
+   "name": "Diminishing Returns",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Kumpulkan token saat survivor terluka; chaining menghabiskan token untuk memperlambat repair semua.",
+   "category": "Slowdown",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair_slow",
+    "token",
+    "hook"
+   ],
+   "activation_condition": "Damage (token), lalu chain",
+   "effect": "Kumpulkan token saat survivor terluka; chaining menghabiskan token untuk memperlambat repair semua.",
+   "effect_values": {
+    "slow_repair_per_token_%": 4,
+    "token_awal_maks": 2
+   },
+   "level_1": {
+    "duration_s": 60
+   },
+   "level_2": {
+    "duration_s": 70
+   },
+   "level_3": {
+    "duration_s": 80
+   },
+   "cooldown": null,
+   "duration": [
+    60,
+    70,
+    80
+   ],
+   "range": null,
+   "limitations": "Batas token naik 1 tiap terpicu; pertama kali terpicu menggandakan semua valve (maksud wiki tidak jelas).",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Diminishing Returns.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_kings_scourge",
+   "name": "King's Scourge",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Generator 90% terbuka auranya dan memicu Special Skill Check; gagal membuat survivor Vulnerable dan generator mundur.",
+   "category": "Slowdown",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "regression",
+    "skillcheck",
+    "aura"
+   ],
+   "activation_condition": "Generator mencapai 90% (sekali per generator)",
+   "effect": "Generator 90% terbuka auranya dan memicu Special Skill Check; gagal membuat survivor Vulnerable dan generator mundur.",
+   "effect_values": {
+    "jumlah_special_check": [
+     9,
+     12,
+     15
+    ],
+    "slow_repair_%": 10,
+    "durasi_hukuman_s": [
+     5,
+     10,
+     15
+    ],
+    "charge_hilang": 15
+   },
+   "level_1": {
+    "jumlah_special_check": 9,
+    "durasi_hukuman_s": 5
+   },
+   "level_2": {
+    "jumlah_special_check": 12,
+    "durasi_hukuman_s": 10
+   },
+   "level_3": {
+    "jumlah_special_check": 15,
+    "durasi_hukuman_s": 15
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Vulnerable"
+   ],
+   "related_perks": [],
+   "icon_file": "King's Scourge.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_trade_off",
+   "name": "Trade Off",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "2 Cursed Chain; trap di Cursed Chain membuka generator tertinggi dan memperlambat repair-nya.",
+   "category": "Slowdown",
+   "subcategory": null,
+   "mechanic_tags": [
+    "cursed_chain",
+    "generator",
+    "aura",
+    "repair_slow"
+   ],
+   "activation_condition": "Chain survivor di Cursed Chain",
+   "effect": "2 Cursed Chain; trap di Cursed Chain membuka generator tertinggi dan memperlambat repair-nya.",
+   "effect_values": {
+    "slow_repair_%": 15
+   },
+   "level_1": {
+    "duration_s": 10
+   },
+   "level_2": {
+    "duration_s": 15
+   },
+   "level_3": {
+    "duration_s": 20
+   },
+   "cooldown": null,
+   "duration": [
+    10,
+    15,
+    20
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [
+    "Brutal Strength",
+    "Dread Harvest"
+   ],
+   "icon_file": "Trade off.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_veiled_corruption",
+   "name": "Veiled Corruption",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "3 generator terjauh dibekukan di awal match; generator yang regresi disorot.",
+   "category": "Slowdown",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "early_game",
+    "regression"
+   ],
+   "activation_condition": "Awal match",
+   "effect": "3 generator terjauh dibekukan di awal match; generator yang regresi disorot.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 45
+   },
+   "level_2": {
+    "duration_s": 60
+   },
+   "level_3": {
+    "duration_s": 75
+   },
+   "cooldown": null,
+   "duration": [
+    45,
+    60,
+    75
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Veiled Corruption.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_visceral_drive",
+   "name": "Visceral Drive",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured.",
+   "category": "Slowdown",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "kick",
+    "regression",
+    "aura",
+    "hook"
+   ],
+   "activation_condition": "Chain survivor",
+   "effect": "Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured.",
+   "effect_values": {
+    "regresi_%": [
+     10,
+     13,
+     16
+    ],
+    "aura_s": 5
+   },
+   "level_1": {
+    "regresi_%": 10
+   },
+   "level_2": {
+    "regresi_%": 13
+   },
+   "level_3": {
+    "regresi_%": 16
+   },
+   "cooldown": null,
+   "duration": 45,
+   "range": 120,
+   "limitations": "Damage tendangan tidak bisa melebihi nilai regresi itu.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Visceral Drive.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_cold_blooded",
+   "name": "Cold Blooded",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Menjatuhkan survivor memperlambat dan membuka aura survivor sehat di sekitar.",
+   "category": "Chase",
+   "subcategory": null,
+   "mechanic_tags": [
+    "on_down",
+    "slow",
+    "aura"
+   ],
+   "activation_condition": "Down survivor oleh kamu",
+   "effect": "Menjatuhkan survivor memperlambat dan membuka aura survivor sehat di sekitar.",
+   "effect_values": {
+    "slow_%": [
+     9,
+     12,
+     15
+    ],
+    "aura_s": 4
+   },
+   "level_1": {
+    "slow_%": 9
+   },
+   "level_2": {
+    "slow_%": 12
+   },
+   "level_3": {
+    "slow_%": 15
+   },
+   "cooldown": 60,
+   "duration": 10,
+   "range": 60,
+   "limitations": "Tidak aktif di AntiCamp range.",
+   "related_status_effects": [
+    "Hindered"
+   ],
+   "related_perks": [
+    "Excitement",
+    "Surge of Power"
+   ],
+   "icon_file": "Cold Blooded.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_containment",
+   "name": "Containment",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Vault window lebih cepat lalu window diblokir (kamu tetap bisa lewat).",
+   "category": "Chase",
+   "subcategory": null,
+   "mechanic_tags": [
+    "vault",
+    "window",
+    "block"
+   ],
+   "activation_condition": "Killer vault window",
+   "effect": "Vault window lebih cepat lalu window diblokir (kamu tetap bisa lewat).",
+   "effect_values": {
+    "vault_%": [
+     5,
+     7.5,
+     10
+    ],
+    "blokir_s": [
+     12,
+     14,
+     16
+    ]
+   },
+   "level_1": {
+    "vault_%": 5,
+    "blokir_s": 12
+   },
+   "level_2": {
+    "vault_%": 7.5,
+    "blokir_s": 14
+   },
+   "level_3": {
+    "vault_%": 10,
+    "blokir_s": 16
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Containment.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_touch_of_death",
+   "name": "Touch Of Death",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Window yang kamu lewati ditandai; survivor yang melewatinya jadi Vulnerable.",
+   "category": "Chase",
+   "subcategory": null,
+   "mechanic_tags": [
+    "window",
+    "vault",
+    "one_shot",
+    "aura"
+   ],
+   "activation_condition": "Vault window lalu survivor vault window itu",
+   "effect": "Window yang kamu lewati ditandai; survivor yang melewatinya jadi Vulnerable.",
+   "effect_values": {
+    "vault_%": 20,
+    "vulnerable_s": [
+     10,
+     15,
+     20
+    ],
+    "aura_s": 2
+   },
+   "level_1": {
+    "vulnerable_s": 10
+   },
+   "level_2": {
+    "vulnerable_s": 15
+   },
+   "level_3": {
+    "vulnerable_s": 20
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Maksimal 2 window.",
+   "related_status_effects": [
+    "Vulnerable"
+   ],
+   "related_perks": [],
+   "icon_file": "Touch of Death.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_murderous_acrobatics",
+   "name": "Murderous Acrobatics",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Vault window lebih cepat saat chase lalu dapat Haste.",
+   "category": "Chase",
+   "subcategory": null,
+   "mechanic_tags": [
+    "window",
+    "vault",
+    "chase",
+    "speed"
+   ],
+   "activation_condition": "Vault window saat chase",
+   "effect": "Vault window lebih cepat saat chase lalu dapat Haste.",
+   "effect_values": {
+    "vault_%": 20,
+    "haste_%": [
+     3,
+     5,
+     7
+    ]
+   },
+   "level_1": {
+    "haste_%": 3
+   },
+   "level_2": {
+    "haste_%": 5
+   },
+   "level_3": {
+    "haste_%": 7
+   },
+   "cooldown": 45,
+   "duration": 4,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "Murderous Acrobatics.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_stage_fright",
+   "name": "Stage Fright",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Speed saat auramu terlihat survivor; aura dibuka ke survivor terdekat di awal game.",
+   "category": "Chase",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "speed",
+    "early_game"
+   ],
+   "activation_condition": "Aura Killer terlihat",
+   "effect": "Speed saat auramu terlihat survivor; aura dibuka ke survivor terdekat di awal game.",
+   "effect_values": {
+    "speed_%": [
+     5,
+     6,
+     7
+    ],
+    "reveal_awal_s": [
+     20,
+     30,
+     40
+    ]
+   },
+   "level_1": {
+    "speed_%": 5,
+    "reveal_awal_s": 20
+   },
+   "level_2": {
+    "speed_%": 6,
+    "reveal_awal_s": 30
+   },
+   "level_3": {
+    "speed_%": 7,
+    "reveal_awal_s": 40
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [
+    "Offscreen Scare",
+    "Silent Shadow"
+   ],
+   "icon_file": "Stage Fright.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_surge_of_power",
+   "name": "Surge of Power",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Speed dekat generator selesai; setengahnya dekat generator regresi.",
+   "category": "Chase",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "speed",
+    "regression"
+   ],
+   "activation_condition": "Dalam radius generator",
+   "effect": "Speed dekat generator selesai; setengahnya dekat generator regresi.",
+   "effect_values": {
+    "speed_%": 6
+   },
+   "level_1": {
+    "range_studs": 50
+   },
+   "level_2": {
+    "range_studs": 60
+   },
+   "level_3": {
+    "range_studs": 70
+   },
+   "cooldown": null,
+   "duration": 3,
+   "range": [
+    50,
+    60,
+    70
+   ],
+   "limitations": "Tidak stack. Durasi = sisa efek setelah keluar radius.",
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [
+    "Cold Blooded",
+    "Excitement"
+   ],
+   "icon_file": "Surge Of Power.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_deep_wound",
+   "name": "Deep Wound",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "3 Cursed spike muncul; di-unspike dari sana memberi Anti-Heal dan darah lebih banyak.",
+   "category": "Anti-Heal",
+   "subcategory": null,
+   "mechanic_tags": [
+    "antiheal",
+    "spike",
+    "blood"
+   ],
+   "activation_condition": "Unspike dari cursed spike",
+   "effect": "3 Cursed spike muncul; di-unspike dari sana memberi Anti-Heal dan darah lebih banyak.",
+   "effect_values": {
+    "antiheal_s": [
+     20,
+     30,
+     40
+    ],
+    "darah_lebih_sering_%": 100
+   },
+   "level_1": {
+    "antiheal_s": 20
+   },
+   "level_2": {
+    "antiheal_s": 30
+   },
+   "level_3": {
+    "antiheal_s": 40
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Anti-Heal"
+   ],
+   "related_perks": [],
+   "icon_file": "Deep Wound.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_exposure_therapy",
+   "name": "Exposure Therapy",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable.",
+   "category": "Anti-Heal",
+   "subcategory": null,
+   "mechanic_tags": [
+    "token",
+    "antiheal",
+    "one_shot",
+    "terror_radius",
+    "aura"
+   ],
+   "activation_condition": "Survivor selesai heal di terror radius",
+   "effect": "Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable.",
+   "effect_values": {
+    "token_maks": 8,
+    "token_dikonsumsi_maks": 4,
+    "vulnerable_dasar_s": 10,
+    "vulnerable_per_token_s": [
+     3,
+     4,
+     5
+    ],
+    "aura_per_token_s": 1
+   },
+   "level_1": {
+    "vulnerable_per_token_s": 3
+   },
+   "level_2": {
+    "vulnerable_per_token_s": 4
+   },
+   "level_3": {
+    "vulnerable_per_token_s": 5
+   },
+   "cooldown": 30,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Vulnerable"
+   ],
+   "related_perks": [],
+   "icon_file": "Exposure Therapy.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_all_seeing_eye",
+   "name": "All Seeing Eye",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Generator yang dikerjakan lebih dari satu survivor bersuara, terbuka, dan melambat.",
+   "category": "Info",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "aura",
+    "repair_slow"
+   ],
+   "activation_condition": "2+ survivor repair generator sama",
+   "effect": "Generator yang dikerjakan lebih dari satu survivor bersuara, terbuka, dan melambat.",
+   "effect_values": {
+    "slow_repair_%": [
+     6,
+     8,
+     10
+    ]
+   },
+   "level_1": {
+    "slow_repair_%": 6
+   },
+   "level_2": {
+    "slow_repair_%": 8
+   },
+   "level_3": {
+    "slow_repair_%": 10
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "All seeing eye.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_eyes_of_hell",
+   "name": "Eyes of Hell",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Melihat pallet dan lokasi vault; survivor yang vault diperlambat.",
+   "category": "Info",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "pallet",
+    "window",
+    "slow"
+   ],
+   "activation_condition": "Pasif / survivor vault",
+   "effect": "Melihat pallet dan lokasi vault; survivor yang vault diperlambat.",
+   "effect_values": {
+    "slow_%": 5,
+    "durasi_slow_s": 8
+   },
+   "level_1": {
+    "cooldown_s": 60,
+    "range_studs": 80
+   },
+   "level_2": {
+    "cooldown_s": 50,
+    "range_studs": 90
+   },
+   "level_3": {
+    "cooldown_s": 40,
+    "range_studs": 100
+   },
+   "cooldown": [
+    60,
+    50,
+    40
+   ],
+   "duration": null,
+   "range": [
+    80,
+    90,
+    100
+   ],
+   "limitations": null,
+   "related_status_effects": [
+    "Hindered"
+   ],
+   "related_perks": [],
+   "icon_file": "Eyes of Hell.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_dread_harvest",
+   "name": "Dread Harvest",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Selama ada survivor di Chain: speed per survivor yang repair; generator kosong regresi.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "hook",
+    "speed",
+    "generator",
+    "regression"
+   ],
+   "activation_condition": "Survivor di Chain",
+   "effect": "Selama ada survivor di Chain: speed per survivor yang repair; generator kosong regresi.",
+   "effect_values": {
+    "speed_per_repairer_%": [
+     2,
+     3,
+     4
+    ],
+    "regresi_kecepatan_%": [
+     100,
+     130,
+     160
+    ]
+   },
+   "level_1": {
+    "speed_per_repairer_%": 2,
+    "regresi_kecepatan_%": 100
+   },
+   "level_2": {
+    "speed_per_repairer_%": 3,
+    "regresi_kecepatan_%": 130
+   },
+   "level_3": {
+    "speed_per_repairer_%": 4,
+    "regresi_kecepatan_%": 160
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": "Tidak aktif dalam AntiCamp range.",
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [
+    "Brutal Strength",
+    "Trade Off"
+   ],
+   "icon_file": "Dread Harvest.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_silent_shadow",
+   "name": "Silent Shadow",
+   "side": "Killer",
+   "character_requirement": null,
+   "group": "Killer Perk (umum)",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Keluar chase tanpa down menyiapkan Undetectable; intent radius mengecil permanen.",
+   "category": "Utility",
+   "subcategory": null,
+   "mechanic_tags": [
+    "stealth",
+    "chase"
+   ],
+   "activation_condition": "Keluar chase tanpa down (dua kali)",
+   "effect": "Keluar chase tanpa down menyiapkan Undetectable; intent radius mengecil permanen.",
+   "effect_values": {
+    "intent_radius_berkurang_%": [
+     15,
+     20,
+     25
+    ]
+   },
+   "level_1": {
+    "intent_radius_berkurang_%": 15,
+    "duration_s": 20
+   },
+   "level_2": {
+    "intent_radius_berkurang_%": 20,
+    "duration_s": 30
+   },
+   "level_3": {
+    "intent_radius_berkurang_%": 25,
+    "duration_s": 40
+   },
+   "cooldown": 45,
+   "duration": [
+    20,
+    30,
+    40
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Stealth"
+   ],
+   "related_perks": [
+    "Offscreen Scare",
+    "Stage Fright"
+   ],
+   "icon_file": "Silent_Shadow.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_excitement",
+   "name": "Excitement",
+   "side": "Killer",
+   "character_requirement": "The Slasher",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Haste saat menggendong dan setelah chaining; angkat survivor lebih cepat; intent radius membesar.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "carry",
+    "speed",
+    "hook"
+   ],
+   "activation_condition": "Angkat survivor downed",
+   "effect": "Haste saat menggendong dan setelah chaining; angkat survivor lebih cepat; intent radius membesar.",
+   "effect_values": {
+    "haste_%": [
+     10,
+     15,
+     20
+    ],
+    "haste_setelah_chain_s": [
+     3,
+     7,
+     10
+    ],
+    "angkat_%": [
+     25,
+     33,
+     50
+    ],
+    "intent_radius_tambah_studs": 36
+   },
+   "level_1": {
+    "haste_%": 10,
+    "haste_setelah_chain_s": 3,
+    "angkat_%": 25
+   },
+   "level_2": {
+    "haste_%": 15,
+    "haste_setelah_chain_s": 7,
+    "angkat_%": 33
+   },
+   "level_3": {
+    "haste_%": 20,
+    "haste_setelah_chain_s": 10,
+    "angkat_%": 50
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [
+    "Cold Blooded",
+    "Surge of Power"
+   ],
+   "icon_file": "TheSlasherPerk01.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_brutal_strength",
+   "name": "Brutal Strength",
+   "side": "Killer",
+   "character_requirement": "The Slasher",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "Tendang pallet/generator lebih cepat dan damage generator ekstra.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "pallet",
+    "generator",
+    "kick"
+   ],
+   "activation_condition": "Kick pallet/generator",
+   "effect": "Tendang pallet/generator lebih cepat dan damage generator ekstra.",
+   "effect_values": {
+    "kick_%": [
+     10,
+     20,
+     30
+    ],
+    "damage_gen_%": [
+     1,
+     2,
+     3
+    ]
+   },
+   "level_1": {
+    "kick_%": 10,
+    "damage_gen_%": 1
+   },
+   "level_2": {
+    "kick_%": 20,
+    "damage_gen_%": 2
+   },
+   "level_3": {
+    "kick_%": 30,
+    "damage_gen_%": 3
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [
+    "Dread Harvest",
+    "Trade Off"
+   ],
+   "icon_file": "TheSlasherPerk02.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_offscreen_scare",
+   "name": "Offscreen Scare",
+   "side": "Killer",
+   "character_requirement": "The Slasher",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "Speed di luar chase; saat nonaktif karena survivor dekat, jadi Undetectable.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "speed",
+    "stealth",
+    "patrol"
+   ],
+   "activation_condition": "Di luar chase",
+   "effect": "Speed di luar chase; saat nonaktif karena survivor dekat, jadi Undetectable.",
+   "effect_values": {
+    "speed_%": [
+     8,
+     10,
+     12
+    ],
+    "undetectable_s": [
+     3,
+     5,
+     7
+    ]
+   },
+   "level_1": {
+    "speed_%": 8,
+    "undetectable_s": 3
+   },
+   "level_2": {
+    "speed_%": 10,
+    "undetectable_s": 5
+   },
+   "level_3": {
+    "speed_%": 12,
+    "undetectable_s": 7
+   },
+   "cooldown": 45,
+   "duration": null,
+   "range": 50,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste",
+    "Stealth"
+   ],
+   "related_perks": [
+    "Silent Shadow",
+    "Stage Fright"
+   ],
+   "icon_file": "TheSlasherPerk03.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_predator",
+   "name": "Predator",
+   "side": "Killer",
+   "character_requirement": "The Stalker",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Melihat aura survivor yang lolos chase; membaca aura memberi speed.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "speed",
+    "chase"
+   ],
+   "activation_condition": "Survivor lolos chase / membaca aura",
+   "effect": "Melihat aura survivor yang lolos chase; membaca aura memberi speed.",
+   "effect_values": {
+    "aura_s": 4,
+    "speed_%": 5
+   },
+   "level_1": {
+    "cooldown_s": 40
+   },
+   "level_2": {
+    "cooldown_s": 35
+   },
+   "level_3": {
+    "cooldown_s": 30
+   },
+   "cooldown": [
+    40,
+    35,
+    30
+   ],
+   "duration": null,
+   "range": null,
+   "limitations": "Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu.",
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "Predator.jpg",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_eternal_torment",
+   "name": "Eternal Torment",
+   "side": "Killer",
+   "character_requirement": "The Stalker",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "Di-stun membuat pelaku Vulnerable; tiap pallet drop memperlambat survivor.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "stun",
+    "pallet",
+    "slow",
+    "one_shot"
+   ],
+   "activation_condition": "Di-stun / pallet drop",
+   "effect": "Di-stun membuat pelaku Vulnerable; tiap pallet drop memperlambat survivor.",
+   "effect_values": {
+    "slow_pallet_%": 5,
+    "durasi_slow_s": 4
+   },
+   "level_1": {
+    "duration_s": 20
+   },
+   "level_2": {
+    "duration_s": 25
+   },
+   "level_3": {
+    "duration_s": 30
+   },
+   "cooldown": 40,
+   "duration": [
+    20,
+    25,
+    30
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Vulnerable",
+    "Hindered"
+   ],
+   "related_perks": [],
+   "icon_file": "Eternal Torment.jpg",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_play_with_your_food",
+   "name": "Play With Your Food",
+   "side": "Killer",
+   "character_requirement": "The Stalker",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "Token dari survivor yang lolos chase memberi speed menumpuk; menyerang memakai token.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "token",
+    "speed",
+    "chase"
+   ],
+   "activation_condition": "Survivor lolos chase",
+   "effect": "Token dari survivor yang lolos chase memberi speed menumpuk; menyerang memakai token.",
+   "effect_values": {
+    "speed_per_token_%": [
+     1,
+     2,
+     3
+    ],
+    "token_maks": 3
+   },
+   "level_1": {
+    "speed_per_token_%": 1
+   },
+   "level_2": {
+    "speed_per_token_%": 2
+   },
+   "level_3": {
+    "speed_per_token_%": 3
+   },
+   "cooldown": 10,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "Play With Your Food.jpg",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_terror_spread",
+   "name": "Terror Spread",
+   "side": "Killer",
+   "character_requirement": "The Killer",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Generator selesai membuat survivor Winded.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "anti_speed",
+    "generator"
+   ],
+   "activation_condition": "Generator selesai",
+   "effect": "Generator selesai membuat survivor Winded.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 20
+   },
+   "level_2": {
+    "duration_s": 30
+   },
+   "level_3": {
+    "duration_s": 40
+   },
+   "cooldown": null,
+   "duration": [
+    20,
+    30,
+    40
+   ],
+   "range": null,
+   "limitations": "Wiki: 'Survivors' yang menyelesaikan repair; cakupan persisnya tidak dijelaskan.",
+   "related_status_effects": [
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "TheKillerPerk01.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_sloppy_mess",
+   "name": "Sloppy Mess",
+   "side": "Killer",
+   "character_requirement": "The Killer",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "Basic attack: bleed 2x, heal lebih lambat, progres heal turun jika tidak ada yang heal.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "antiheal",
+    "blood"
+   ],
+   "activation_condition": "Hit basic attack",
+   "effect": "Basic attack: bleed 2x, heal lebih lambat, progres heal turun jika tidak ada yang heal.",
+   "effect_values": {
+    "slow_heal_%": [
+     15,
+     20,
+     25
+    ],
+    "bleed_x": 2,
+    "progres_hilang_per_s_%": 10
+   },
+   "level_1": {
+    "slow_heal_%": 15
+   },
+   "level_2": {
+    "slow_heal_%": 20
+   },
+   "level_3": {
+    "slow_heal_%": 25
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Butchered"
+   ],
+   "related_perks": [],
+   "icon_file": "TheKillerPerk02.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "source_status": "konflik",
+   "source_note": "Halaman Status effects (lama) menyebut 25/30/35%.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_resentment_clinger",
+   "name": "Resentment Clinger",
+   "side": "Killer",
+   "character_requirement": "The Killer",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "Token dari di-stun (+1) dan spike (+2) menambah jarak lunge.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "token",
+    "lunge",
+    "stun",
+    "hook"
+   ],
+   "activation_condition": "Di-stun / spike survivor",
+   "effect": "Token dari di-stun (+1) dan spike (+2) menambah jarak lunge.",
+   "effect_values": {
+    "lunge_%": [
+     30,
+     40,
+     50
+    ],
+    "token_maks": 3
+   },
+   "level_1": {
+    "lunge_%": 30
+   },
+   "level_2": {
+    "lunge_%": 40
+   },
+   "level_3": {
+    "lunge_%": 50
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheKillerPerk03.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_echo_location",
+   "name": "Echo Location",
+   "side": "Killer",
+   "character_requirement": "The Hidden",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Merusak generator membuka survivor di sekitar.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "aura"
+   ],
+   "activation_condition": "Break generator",
+   "effect": "Merusak generator membuka survivor di sekitar.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 3
+   },
+   "level_2": {
+    "duration_s": 4
+   },
+   "level_3": {
+    "duration_s": 5
+   },
+   "cooldown": null,
+   "duration": [
+    3,
+    4,
+    5
+   ],
+   "range": 100,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheHiddenPerk01.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_enhanced_senses",
+   "name": "Enhanced Senses",
+   "side": "Killer",
+   "character_requirement": "The Hidden",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "Melihat survivor yang melakukan rushed action.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "chase"
+   ],
+   "activation_condition": "Survivor rushed action",
+   "effect": "Melihat survivor yang melakukan rushed action.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 4
+   },
+   "level_2": {
+    "duration_s": 5
+   },
+   "level_3": {
+    "duration_s": 6
+   },
+   "cooldown": 30,
+   "duration": [
+    4,
+    5,
+    6
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheHiddenPerk02.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_next_in_line",
+   "name": "Next In Line",
+   "side": "Killer",
+   "character_requirement": "The Hidden",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "Down survivor membuka aura survivor terjauh.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "on_down",
+    "aura"
+   ],
+   "activation_condition": "Down survivor",
+   "effect": "Down survivor membuka aura survivor terjauh.",
+   "effect_values": {},
+   "level_1": {
+    "duration_s": 6
+   },
+   "level_2": {
+    "duration_s": 7
+   },
+   "level_3": {
+    "duration_s": 8
+   },
+   "cooldown": null,
+   "duration": [
+    6,
+    7,
+    8
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheHiddenPerk03.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_hard_swing",
+   "name": "Hard Swing",
+   "side": "Killer",
+   "character_requirement": "The Masked",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Basic attack memberi Winded; recovery setelah hit lebih cepat.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "anti_speed",
+    "on_hit"
+   ],
+   "activation_condition": "Hit basic attack",
+   "effect": "Basic attack memberi Winded; recovery setelah hit lebih cepat.",
+   "effect_values": {
+    "pemulihan_serangan_s": 0.4
+   },
+   "level_1": {
+    "duration_s": 20
+   },
+   "level_2": {
+    "duration_s": 25
+   },
+   "level_3": {
+    "duration_s": 30
+   },
+   "cooldown": null,
+   "duration": [
+    20,
+    25,
+    30
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Winded"
+   ],
+   "related_perks": [],
+   "icon_file": "TheMaskedPerk01.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Masked",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_combo_streak",
+   "name": "Combo Streak",
+   "side": "Killer",
+   "character_requirement": "The Masked",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "Basic attack berhasil memberi speed; special attack 2%.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "speed",
+    "on_hit"
+   ],
+   "activation_condition": "Hit survivor",
+   "effect": "Basic attack berhasil memberi speed; special attack 2%.",
+   "effect_values": {
+    "speed_basic_%": 4,
+    "speed_special_%": 2
+   },
+   "level_1": {
+    "duration_s": 10
+   },
+   "level_2": {
+    "duration_s": 11
+   },
+   "level_3": {
+    "duration_s": 12
+   },
+   "cooldown": null,
+   "duration": [
+    10,
+    11,
+    12
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Haste"
+   ],
+   "related_perks": [],
+   "icon_file": "TheMaskedPerk02.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Masked",
+   "source_status": "konflik",
+   "source_note": "Patch 30 Sep 2025: tidak bekerja dengan special attack; teks perk masih menyebut special 2%.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_crackdown",
+   "name": "Crackdown",
+   "side": "Killer",
+   "character_requirement": "The Masked",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "4 Cursed Chain memberi token; token dipakai saat kick generator untuk damage tambahan.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "cursed_chain",
+    "token",
+    "generator",
+    "kick"
+   ],
+   "activation_condition": "Chain di Cursed Chain, lalu kick generator",
+   "effect": "4 Cursed Chain memberi token; token dipakai saat kick generator untuk damage tambahan.",
+   "effect_values": {
+    "damage_tambahan_%": [
+     4,
+     7,
+     10
+    ],
+    "token_per_chain": 2,
+    "token_maks": 5
+   },
+   "level_1": {
+    "damage_tambahan_%": 4
+   },
+   "level_2": {
+    "damage_tambahan_%": 7
+   },
+   "level_3": {
+    "damage_tambahan_%": 10
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheMaskedPerk03.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Masked",
+   "source_status": "konflik",
+   "source_note": "Patch 17 Jan 2026 menyebut 3/6/9 charge; teks perk 4/7/10%.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_corrupted_path",
+   "name": "Corrupted Path",
+   "side": "Killer",
+   "character_requirement": "The Abysswalker",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Survivor yang kena hit meninggalkan jejak yang memperlambat.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "on_hit",
+    "slow"
+   ],
+   "activation_condition": "Hit survivor",
+   "effect": "Survivor yang kena hit meninggalkan jejak yang memperlambat.",
+   "effect_values": {
+    "slow_%": 7
+   },
+   "level_1": {
+    "duration_s": 20
+   },
+   "level_2": {
+    "duration_s": 25
+   },
+   "level_3": {
+    "duration_s": 30
+   },
+   "cooldown": null,
+   "duration": [
+    20,
+    25,
+    30
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Corrupted",
+    "Hindered"
+   ],
+   "related_perks": [],
+   "icon_file": "TheAbysswalkerPerk01.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_abyssal_covenant",
+   "name": "Abyssal Covenant",
+   "side": "Killer",
+   "character_requirement": "The Abysswalker",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "4 Cursed Chain; chaining di sana meledakkan generator tertinggi.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "cursed_chain",
+    "generator",
+    "regression"
+   ],
+   "activation_condition": "Chain di Cursed Chain",
+   "effect": "4 Cursed Chain; chaining di sana meledakkan generator tertinggi.",
+   "effect_values": {
+    "generator_hilang_%": [
+     5,
+     6,
+     7
+    ],
+    "tambahan_per_repairer_%": [
+     5,
+     6,
+     7
+    ]
+   },
+   "level_1": {
+    "generator_hilang_%": 5,
+    "tambahan_per_repairer_%": 5
+   },
+   "level_2": {
+    "generator_hilang_%": 6,
+    "tambahan_per_repairer_%": 6
+   },
+   "level_3": {
+    "generator_hilang_%": 7,
+    "tambahan_per_repairer_%": 7
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheAbysswalkerPerk02.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_shadow_trace",
+   "name": "Shadow Trace",
+   "side": "Killer",
+   "character_requirement": "The Abysswalker",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "Tanpa intent radius di awal ronde; Undetectable setiap spike.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "stealth",
+    "early_game",
+    "hook"
+   ],
+   "activation_condition": "Awal ronde / spike survivor",
+   "effect": "Tanpa intent radius di awal ronde; Undetectable setiap spike.",
+   "effect_values": {
+    "awal_ronde_s": [
+     30,
+     45,
+     60
+    ],
+    "undetectable_setelah_spike_s": 20
+   },
+   "level_1": {
+    "awal_ronde_s": 30
+   },
+   "level_2": {
+    "awal_ronde_s": 45
+   },
+   "level_3": {
+    "awal_ronde_s": 60
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Stealth"
+   ],
+   "related_perks": [],
+   "icon_file": "TheAbysswalkerPerk03.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_piercing_reverie",
+   "name": "Piercing Reverie",
+   "side": "Killer",
+   "character_requirement": "The Veil",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 15,
+   "description_original": null,
+   "description_indonesian": "Spike pertama tiap survivor memblokir generator tertinggi dan mempercepat regresinya.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "hook",
+    "generator",
+    "block",
+    "regression",
+    "aura"
+   ],
+   "activation_condition": "Survivor di-spike pertama kali",
+   "effect": "Spike pertama tiap survivor memblokir generator tertinggi dan mempercepat regresinya.",
+   "effect_values": {
+    "blokir_s": 18,
+    "tambahan_regresi_%": 50
+   },
+   "level_1": {
+    "duration_s": 60
+   },
+   "level_2": {
+    "duration_s": 70
+   },
+   "level_3": {
+    "duration_s": 80
+   },
+   "cooldown": null,
+   "duration": [
+    60,
+    70,
+    80
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheVeilPerk01.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_blood_between_worlds",
+   "name": "Blood Between Worlds",
+   "side": "Killer",
+   "character_requirement": "The Veil",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 30,
+   "description_original": null,
+   "description_indonesian": "Tiap 2 health state hilang, 2 generator tertinggi regresi.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "generator",
+    "regression",
+    "repair_slow"
+   ],
+   "activation_condition": "Survivor kehilangan 2 health state",
+   "effect": "Tiap 2 health state hilang, 2 generator tertinggi regresi.",
+   "effect_values": {
+    "regresi_kecepatan_%": [
+     125,
+     150,
+     175
+    ],
+    "slow_repair_%": 8
+   },
+   "level_1": {
+    "regresi_kecepatan_%": 125
+   },
+   "level_2": {
+    "regresi_kecepatan_%": 150
+   },
+   "level_3": {
+    "regresi_kecepatan_%": 175
+   },
+   "cooldown": 45,
+   "duration": 16,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheVeilPerk02.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_echo_of_the_void",
+   "name": "Echo Of The Void",
+   "side": "Killer",
+   "character_requirement": "The Veil",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": 45,
+   "description_original": null,
+   "description_indonesian": "Survivor yang menatapmu terbuka auranya dan pandangannya monokrom.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "info"
+   ],
+   "activation_condition": "Survivor menatap dalam 150 studs",
+   "effect": "Survivor yang menatapmu terbuka auranya dan pandangannya monokrom.",
+   "effect_values": {
+    "tatap_s": [
+     1.5,
+     1.2,
+     0.9
+    ],
+    "aura_s": 4
+   },
+   "level_1": {
+    "tatap_s": 1.5
+   },
+   "level_2": {
+    "tatap_s": 1.2
+   },
+   "level_3": {
+    "tatap_s": 0.9
+   },
+   "cooldown": 40,
+   "duration": null,
+   "range": 150,
+   "limitations": "Tidak untuk survivor di spike atau 30 s setelah down.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "TheVeilPerk03.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_foundation_staff",
+   "name": "Foundation Staff",
+   "side": "Killer",
+   "character_requirement": "The Cure",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Setelah unspike, pelaku heal lebih lambat; yang dibebaskan repair lebih lambat sampai sembuh.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "unspike",
+    "antiheal",
+    "repair_slow",
+    "hook"
+   ],
+   "activation_condition": "Unspike",
+   "effect": "Setelah unspike, pelaku heal lebih lambat; yang dibebaskan repair lebih lambat sampai sembuh.",
+   "effect_values": {
+    "slow_heal_%": [
+     10,
+     20,
+     30
+    ],
+    "slow_repair_%": 15
+   },
+   "level_1": {
+    "slow_heal_%": 10
+   },
+   "level_2": {
+    "slow_heal_%": 20
+   },
+   "level_3": {
+    "slow_heal_%": 30
+   },
+   "cooldown": null,
+   "duration": 60,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": "Foundation Staff Perk.png",
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_sustenance",
+   "name": "Sustenance",
+   "side": "Killer",
+   "character_requirement": "The Cure",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Token dari spike; break pallet memperlambat dan Silenced survivor di terror radius.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "token",
+    "pallet",
+    "slow",
+    "item_block"
+   ],
+   "activation_condition": "Break pallet dengan token",
+   "effect": "Token dari spike; break pallet memperlambat dan Silenced survivor di terror radius.",
+   "effect_values": {
+    "slow_%": 15,
+    "durasi_slow_s": [
+     4,
+     5,
+     6
+    ],
+    "silenced_s": [
+     25,
+     30,
+     35
+    ]
+   },
+   "level_1": {
+    "durasi_slow_s": 4,
+    "silenced_s": 25
+   },
+   "level_2": {
+    "durasi_slow_s": 5,
+    "silenced_s": 30
+   },
+   "level_3": {
+    "durasi_slow_s": 6,
+    "silenced_s": 35
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [
+    "Hindered",
+    "Silenced"
+   ],
+   "related_perks": [],
+   "icon_file": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "source_status": "konflik",
+   "source_note": "Patch 24 Okt 2026: slow 2/3/4 s dan aura terbuka; tabel perk masih 4/5/6 s.",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_desire_for_the_living",
+   "name": "Desire For The Living",
+   "side": "Killer",
+   "character_requirement": "The Cure",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "aura",
+    "pallet",
+    "info"
+   ],
+   "activation_condition": "Aura terlihat / speed boost / break pallet",
+   "effect": "Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat.",
+   "effect_values": {
+    "aura_s": 4
+   },
+   "level_1": {
+    "cooldown_s": 40
+   },
+   "level_2": {
+    "cooldown_s": 30
+   },
+   "level_3": {
+    "cooldown_s": 20
+   },
+   "cooldown": [
+    40,
+    30,
+    20
+   ],
+   "duration": null,
+   "range": null,
+   "limitations": "Survivor di Chain tidak dipilih.",
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_split_the_pain",
+   "name": "Split The Pain",
+   "side": "Killer",
+   "character_requirement": "The Butcher",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Di-stun: pelaku ikut stun, survivor di intent radius Silenced dan terbuka.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "stun",
+    "item_block",
+    "aura"
+   ],
+   "activation_condition": "Killer di-stun",
+   "effect": "Di-stun: pelaku ikut stun, survivor di intent radius Silenced dan terbuka.",
+   "effect_values": {
+    "stun_balik_%_durasi": [
+     11,
+     22,
+     33
+    ],
+    "silenced_s": [
+     10,
+     20,
+     30
+    ],
+    "aura_s": [
+     3,
+     4,
+     5
+    ]
+   },
+   "level_1": {
+    "stun_balik_%_durasi": 11,
+    "silenced_s": 10,
+    "aura_s": 3
+   },
+   "level_2": {
+    "stun_balik_%_durasi": 22,
+    "silenced_s": 20,
+    "aura_s": 4
+   },
+   "level_3": {
+    "stun_balik_%_durasi": 33,
+    "silenced_s": 30,
+    "aura_s": 5
+   },
+   "cooldown": 30,
+   "duration": null,
+   "range": null,
+   "limitations": "Silenced juga menjeda recharge item.",
+   "related_status_effects": [
+    "Silenced"
+   ],
+   "related_perks": [],
+   "icon_file": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_bloodhound",
+   "name": "Bloodhound",
+   "side": "Killer",
+   "character_requirement": "The Butcher",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Token untuk melihat survivor injured terjauh; genangan darah menunjukkan pemiliknya.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "token",
+    "aura",
+    "blood",
+    "tracking"
+   ],
+   "activation_condition": "Berkala / injak darah",
+   "effect": "Token untuk melihat survivor injured terjauh; genangan darah menunjukkan pemiliknya.",
+   "effect_values": {
+    "interval_s": [
+     55,
+     50,
+     45
+    ],
+    "token_maks": 5,
+    "aura_s": 5,
+    "aura_darah_s": 2,
+    "cooldown_darah_s": 15
+   },
+   "level_1": {
+    "interval_s": 55
+   },
+   "level_2": {
+    "interval_s": 50
+   },
+   "level_3": {
+    "interval_s": 45
+   },
+   "cooldown": null,
+   "duration": null,
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  },
+  {
+   "perk_id": "K_rotten_stench",
+   "name": "Rotten Stench",
+   "side": "Killer",
+   "character_requirement": "The Butcher",
+   "group": "Killer-unlock perk",
+   "unlock_killer_level": null,
+   "description_original": null,
+   "description_indonesian": "Damage memberi penalti repair; good skill check pertama membuka aura.",
+   "category": "Killer unlock",
+   "subcategory": null,
+   "mechanic_tags": [
+    "repair_slow",
+    "skillcheck",
+    "aura",
+    "on_hit"
+   ],
+   "activation_condition": "Damage survivor",
+   "effect": "Damage memberi penalti repair; good skill check pertama membuka aura.",
+   "effect_values": {
+    "slow_repair_%": 10,
+    "aura_s": 6
+   },
+   "level_1": {
+    "duration_s": 30
+   },
+   "level_2": {
+    "duration_s": 45
+   },
+   "level_3": {
+    "duration_s": 60
+   },
+   "cooldown": null,
+   "duration": [
+    30,
+    45,
+    60
+   ],
+   "range": null,
+   "limitations": null,
+   "related_status_effects": [],
+   "related_perks": [],
+   "icon_file": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "source_status": "sesuai_wiki",
+   "source_note": null,
+   "last_checked": "2026-12-21"
+  }
+ ],
+ "killers": [
+  {
+   "name": "The Slasher",
+   "description_indonesian": "Chase dan patroli tak terlihat.",
+   "price": "Gratis",
+   "base_speed": "112,5% (19,125 studs/s)",
+   "intent_radius_studs": 90,
+   "abilities": [
+    {
+     "name": "Lake of Mist",
+     "description_indonesian": "Menghilang ke kabut: hampir transparan, Haste besar, stealth (bertahan 4 s setelah muncul).",
+     "cooldown_s": 30,
+     "duration_s": 13,
+     "range_studs": null,
+     "status_effects": [
+      "Haste 70,5%",
+      "Stealth",
+      "Translucency"
+     ],
+     "limitations": "Tidak bisa vault, hancurkan, atau serang; endlag 1,9 s.",
+     "source_note": null
+    },
+    {
+     "name": "Pursuit",
+     "description_indonesian": "Walkspeed 125% (+4% 3 s pertama), menghancurkan pallet yang disentuh.",
+     "cooldown_s": 60,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [
+      "Hindered 50% saat hancurkan pallet"
+     ],
+     "limitations": "Kena stun pallet: stun 3 s. Kecepatan vault tidak naik.",
+     "source_note": null
+    }
+   ],
+   "unlock_perks": [
+    "Excitement",
+    "Brutal Strength",
+    "Offscreen Scare"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Stalker",
+   "description_indonesian": "Pengintai yang beralih ke mode berburu.",
+   "price": "7500 Screws",
+   "base_speed": "110% stalker; 120% hunt",
+   "intent_radius_studs": {
+    "stalker": 0,
+    "hunt": 90
+   },
+   "abilities": [
+    {
+     "name": "Stalk",
+     "description_indonesian": "Mengisi gauge dengan mengintai; gerak saat stalking 12 studs/s.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [
+      "Stealth (mode stalker)"
+     ],
+     "limitations": null,
+     "source_note": "Angka 12 studs/s dari patch 7 Nov 2026."
+    },
+    {
+     "name": "Evil's Grasp",
+     "description_indonesian": "Terjang dan banting: Anti-Heal 40 s, masuk Hunt mode.",
+     "cooldown_s": null,
+     "duration_s": 70,
+     "range_studs": null,
+     "status_effects": [
+      "Anti-Heal"
+     ],
+     "limitations": "Satu kali per pengisian; tidak bisa diparry dagger.",
+     "source_note": null
+    }
+   ],
+   "unlock_perks": [
+    "Predator",
+    "Eternal Torment",
+    "Play With Your Food"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Killer",
+   "description_indonesian": "Penekan kelompok.",
+   "price": "8500 Screws",
+   "base_speed": "115% (19,6 studs/s)",
+   "intent_radius_studs": {
+    "normal": 90,
+    "frenzy": 120
+   },
+   "abilities": [
+    {
+     "name": "Frenzy",
+     "description_indonesian": "150% speed (160/170% per hit), bisa vault pallet/window, Killer Instinct; hit ke-4 langsung down.",
+     "cooldown_s": null,
+     "duration_s": 13,
+     "range_studs": 120,
+     "status_effects": [
+      "Killer Instinct",
+      "Fatigue 2,5 s (10 studs/s)"
+     ],
+     "limitations": "Tidak bisa chain korban sama dua kali; stun/whiff menghilangkan chain.",
+     "source_note": "Cooldown tidak ditulis wiki."
+    }
+   ],
+   "unlock_perks": [
+    "Terror Spread",
+    "Sloppy Mess",
+    "Resentment Clinger"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Hidden",
+   "description_indonesian": "Pemburu mobilitas tinggi.",
+   "price": "8000 Screws",
+   "base_speed": "110% (18,7 studs/s)",
+   "intent_radius_studs": 45,
+   "abilities": [
+    {
+     "name": "Passive",
+     "description_indonesian": "Diam = tak terlihat penuh.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [
+      "Translucency"
+     ],
+     "limitations": null,
+     "source_note": null
+    },
+    {
+     "name": "Mark",
+     "description_indonesian": "Terjangan yang menandai korban 10 s untuk memulai hunt; hitbox kecil.",
+     "cooldown_s": 17,
+     "duration_s": 10,
+     "range_studs": 41,
+     "status_effects": [],
+     "limitations": "Windup 0,8 s, endlag 1,8 s.",
+     "source_note": "Cooldown dari patch 24 Jan 2026."
+    },
+    {
+     "name": "Leap",
+     "description_indonesian": "Melompati rintangan, pallet, vault.",
+     "cooldown_s": 25,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": "Cooldown paksa 4 s saat break pallet; tidak bisa aksi saat endlag.",
+     "source_note": "Cooldown dari patch 24 Jan 2026."
+    }
+   ],
+   "unlock_perks": [
+    "Echo Location",
+    "Enhanced Senses",
+    "Next In Line"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Masked",
+   "description_indonesian": "Serba bisa dan acak.",
+   "price": "8000 Screws",
+   "base_speed": "115% (19,6 studs/s)",
+   "intent_radius_studs": {
+    "normal": 90,
+    "Richter": 0
+   },
+   "abilities": [
+    {
+     "name": "Mask Up",
+     "description_indonesian": "Ganti ke mask acak; slow 48% selama 4 s saat ganti.",
+     "cooldown_s": 30,
+     "duration_s": 60,
+     "range_studs": null,
+     "status_effects": [
+      "Hindered saat ganti"
+     ],
+     "limitations": "Tidak bisa dapat mask sama dua kali berturut.",
+     "source_note": "Wiki: 'every 30 seconds for a full minute' ambigu."
+    },
+    {
+     "name": "Richard (Rooster)",
+     "description_indonesian": "Default, tanpa kemampuan.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": null,
+     "source_note": null
+    },
+    {
+     "name": "Tony (Tiger)",
+     "description_indonesian": "Tinju: down instan, lunge pendek (27 studs, 0,2 s).",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": null,
+     "source_note": null
+    },
+    {
+     "name": "Brandon (Panther)",
+     "description_indonesian": "Speed +5%.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": null,
+     "source_note": null
+    },
+    {
+     "name": "Jake (Cobra)",
+     "description_indonesian": "Pisau: lunge 36 studs, 0,6 s.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": null,
+     "source_note": "Catatan wiki bilang Dennis (Wolf) yang memberi pisau."
+    },
+    {
+     "name": "Richter (Rat)",
+     "description_indonesian": "Undetectable; speed 8,6% jika tak ada survivor dalam 80 studs; aura survivor dalam 40 studs 4 s.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [
+      "Stealth"
+     ],
+     "limitations": null,
+     "source_note": null
+    },
+    {
+     "name": "Graham (Rabbit)",
+     "description_indonesian": "Animasi vault 0,75 s.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": null,
+     "source_note": null
+    },
+    {
+     "name": "Alex (Swan)",
+     "description_indonesian": "Gergaji: charge down instan, 3 s di 30 studs/s; hancurkan pallet dalam 1,5 s.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": null,
+     "source_note": "Patch 24 Okt 2026: kecepatan 27 (bukan 30), durasi 3,6 s."
+    }
+   ],
+   "unlock_perks": [
+    "Hard Swing",
+    "Combo Streak",
+    "Crackdown"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Masked",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Abysswalker",
+   "description_indonesian": "Penekan jarak jauh dan multi-hit.",
+   "price": "8500 Screws",
+   "base_speed": "112,5% (19,125 studs/s)",
+   "intent_radius_studs": 100,
+   "abilities": [
+    {
+     "name": "Dark Severance",
+     "description_indonesian": "Tebasan horizontal multi-target; break pallet yang ditabrak jika tidak kena survivor.",
+     "cooldown_s": 25,
+     "duration_s": null,
+     "range_studs": 8,
+     "status_effects": [],
+     "limitations": "Bisa dihindari dengan crouch; endlag 2,8 s.",
+     "source_note": null
+    },
+    {
+     "name": "Abyssal Burst",
+     "description_indonesian": "Gelombang seluruh map: aura dan slow 40% 5 s.",
+     "cooldown_s": 25,
+     "duration_s": 5,
+     "range_studs": "seluruh map",
+     "status_effects": [
+      "Hindered 40%",
+      "Exposure"
+     ],
+     "limitations": "Break pallet menurunkan slow ke 30%; windup panjang.",
+     "source_note": null
+    }
+   ],
+   "unlock_perks": [
+    "Corrupted Path",
+    "Abyssal Covenant",
+    "Shadow Trace"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Veil",
+   "description_indonesian": "Killer jarak jauh.",
+   "price": "8500 Screws",
+   "base_speed": "115% (19,6 studs/s)",
+   "intent_radius_studs": 100,
+   "abilities": [
+    {
+     "name": "Pierced Vow",
+     "description_indonesian": "Lempar tombak; headshot slow 30% 1 s. Maks 2 tombak, isi ulang 15 s.",
+     "cooldown_s": 15,
+     "duration_s": 1,
+     "range_studs": null,
+     "status_effects": [
+      "Hindered"
+     ],
+     "limitations": "Mode tombak tidak bisa interaksi/menggendong; walkspeed turun ke 105%.",
+     "source_note": null
+    },
+    {
+     "name": "Through the Veil",
+     "description_indonesian": "Tombak menembus dinding.",
+     "cooldown_s": 45,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [],
+     "limitations": "Cooldown berkurang 5 s tiap tombak kena.",
+     "source_note": "Bagian Skills menyebut 30 s; patch 24 Okt 2026 menyebut 45 s."
+    }
+   ],
+   "unlock_perks": [
+    "Piercing Reverie",
+    "Blood Between Worlds",
+    "Echo Of The Void"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Cure",
+   "description_indonesian": "Kontrol dan efek bola salju.",
+   "price": "15000 Screws",
+   "base_speed": "112,5% (19,125 studs/s)",
+   "intent_radius_studs": 100,
+   "abilities": [
+    {
+     "name": "Elucidation",
+     "description_indonesian": "Lempar flask: awan Pestilence slow hingga 35%; tiap terinfeksi +5% speed break/vault.",
+     "cooldown_s": 15,
+     "duration_s": 90,
+     "range_studs": null,
+     "status_effects": [
+      "Pestilence",
+      "Hindered"
+     ],
+     "limitations": "Pestilence hilang setelah 90 s.",
+     "source_note": null
+    },
+    {
+     "name": "I Am The Cure",
+     "description_indonesian": "Suntik survivor downed/mayat; membuat SCP-049-2 (maks 4). Suntikan: -4% gerak (sebelum spike 1) atau -6% repair; 2 suntikan bisa mengubah korban.",
+     "cooldown_s": null,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [
+      "Hindered",
+      "Pestilence"
+     ],
+     "limitations": "SCP-049-2 bisa dibunuh dengan stun tertentu.",
+     "source_note": null
+    }
+   ],
+   "unlock_perks": [
+    "Foundation Staff",
+    "Sustenance",
+    "Desire For The Living"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "last_checked": "2026-12-21"
+  },
+  {
+   "name": "The Butcher",
+   "description_indonesian": "Jebakan dan kontrol.",
+   "price": "15000 Screws",
+   "base_speed": "110% (18,7 studs/s)",
+   "intent_radius_studs": 100,
+   "abilities": [
+    {
+     "name": "Your Heart Is Mine",
+     "description_indonesian": "Rantai menjerat dan menarik (hingga 3x).",
+     "cooldown_s": 15,
+     "duration_s": 7,
+     "range_studs": 50,
+     "status_effects": [
+      "Silenced"
+     ],
+     "limitations": "Survivor bebas setelah 7 s; recast setelah 5 s.",
+     "source_note": null
+    },
+    {
+     "name": "Tendons",
+     "description_indonesian": "Jebakan baja: injured, tertahan, terbuka. Maks 2.",
+     "cooldown_s": 45,
+     "duration_s": null,
+     "range_studs": null,
+     "status_effects": [
+      "Exposure"
+     ],
+     "limitations": "Pasang 2,5 s; bisa dilucuti 5 s; lepas sendiri 20 s atau dibantu 7 s.",
+     "source_note": null
+    }
+   ],
+   "unlock_perks": [
+    "Split The Pain",
+    "Bloodhound",
+    "Rotten Stench"
+   ],
+   "source_url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "last_checked": "2026-12-21"
+  }
+ ],
+ "items": [
+  {
+   "name": "Twist of Fate",
+   "price": "7500 Screws",
+   "rarity": "Purple",
+   "description_indonesian": "Pistol: stun Killer. Terisi 60/80/100% (0,75/1,8/3 s), kosong 20/35/50%; macet = injured + Anti-Heal 30 s.",
+   "cooldown_s": null,
+   "duration_s": null,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Twist_of_Fate"
+  },
+  {
+   "name": "Bandage",
+   "price": "3500 Screws",
+   "rarity": "Yellow",
+   "description_indonesian": "Pulihkan 2 health state; 24 s untuk full.",
+   "cooldown_s": null,
+   "duration_s": null,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Bandage"
+  },
+  {
+   "name": "Parrying Dagger",
+   "price": "7000 Screws",
+   "rarity": "Purple",
+   "description_indonesian": "Jendela parry 0,8 s; stun 2,4 s.",
+   "cooldown_s": 60,
+   "duration_s": null,
+   "source_note": "Halaman Updates (lama) menyebut cooldown 50 s.",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Parrying_Dagger"
+  },
+  {
+   "name": "Adrenaline Shot",
+   "price": "5000 Screws",
+   "rarity": "Green",
+   "description_indonesian": "+5% speed 12 s; bisa bangkit dari downed jika recovery >=15%.",
+   "cooldown_s": 60,
+   "duration_s": 12,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Adrenaline_Shot"
+  },
+  {
+   "name": "Flashlight",
+   "price": "5000 Screws",
+   "rarity": "Green",
+   "description_indonesian": "Membutakan Killer, memaksa menjatuhkan survivor; butuh 2-4 s.",
+   "cooldown_s": null,
+   "duration_s": 20,
+   "source_note": "Updates (lama): fuel dinerf 20 -> 15 s.",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Flashlight"
+  },
+  {
+   "name": "Motion Tracker",
+   "price": "3000 Screws",
+   "rarity": "Yellow",
+   "description_indonesian": "Bunyi mendeteksi Killer (menembus stealth); aura tim yang berlari dalam 100 studs.",
+   "cooldown_s": null,
+   "duration_s": null,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Motion_Tracker"
+  },
+  {
+   "name": "Gate",
+   "price": "7500 Screws",
+   "rarity": "Purple",
+   "description_indonesian": "Teleport satu arah ke tempat acak, aktif 7 s; windup 3 s; Killer bisa ikut.",
+   "cooldown_s": 60,
+   "duration_s": 7,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Gate"
+  },
+  {
+   "name": "Shadow Clone",
+   "price": "7500 Screws",
+   "rarity": "Purple",
+   "description_indonesian": "Klon pengecoh; bisa meniru repair 30 s.",
+   "cooldown_s": 60,
+   "duration_s": null,
+   "source_note": "Cooldown 5 s jika terinterupsi.",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Shadow_Clone"
+  },
+  {
+   "name": "WaxBound Candle",
+   "price": "7500 Screws",
+   "rarity": "Purple",
+   "description_indonesian": "6 pemakaian: aura Killer 5 s.",
+   "cooldown_s": 30,
+   "duration_s": 5,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/WaxBound_Candle"
+  },
+  {
+   "name": "Holy Water",
+   "price": null,
+   "rarity": null,
+   "description_indonesian": "Lingkaran api 16 studs: slow Killer sampai 15%; kamu kena separuh.",
+   "cooldown_s": 60,
+   "duration_s": 10,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Holy_Water"
+  },
+  {
+   "name": "Riot Shield",
+   "price": "12000 Screws",
+   "rarity": "Purple",
+   "description_indonesian": "Charge sampai 18 studs/s; stun jika charge >=3 s.",
+   "cooldown_s": 50,
+   "duration_s": 35,
+   "source_note": null,
+   "source_url": "https://violencedistrict.fandom.com/wiki/Riot_Shield"
+  }
+ ],
+ "status_effects": [
+  {
+   "name": "Hindered",
+   "side": "semua",
+   "description_indonesian": "Gerak melambat",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Haste",
+   "side": "semua",
+   "description_indonesian": "Gerak lebih cepat",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Exposure",
+   "side": "semua",
+   "description_indonesian": "Aura terlihat",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Stealth",
+   "side": "Killer",
+   "description_indonesian": "Intent radius dan aura Killer tersembunyi; tidak menembus Eyes of Heaven",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Translucency",
+   "side": "Killer",
+   "description_indonesian": "Transparan / tak terlihat",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Anti-Heal",
+   "side": "Survivor",
+   "description_indonesian": "Tidak bisa di-heal",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Vulnerable",
+   "side": "Survivor",
+   "description_indonesian": "Satu hit langsung down",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": "Tombak Veil tidak bisa one-shot (patch 14 Nov 2025)."
+  },
+  {
+   "name": "Winded",
+   "side": "Survivor",
+   "description_indonesian": "Tidak bisa memakai perk yang memberi Winded",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Butchered",
+   "side": "Survivor",
+   "description_indonesian": "Darah lebih deras, heal lambat",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": "Angka 25/30/35% usang; perk Sloppy Mess 15/20/25%."
+  },
+  {
+   "name": "Corrupted",
+   "side": "Survivor",
+   "description_indonesian": "Meninggalkan jejak korupsi",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Endurance",
+   "side": "Survivor",
+   "description_indonesian": "Kebal serangan Killer",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": null
+  },
+  {
+   "name": "Silenced",
+   "side": "Survivor",
+   "description_indonesian": "Tidak bisa memakai item",
+   "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "source_note": "Wiki hanya menyebut Sustenance; The Butcher juga memberi Silenced."
+  }
+ ],
+ "wiki_builds": [
+  {
+   "source": "https://violencedistrict.fandom.com/wiki/BUILDS_SURV",
+   "name": "Survivor: tracking/solo",
+   "perks": [
+    "Heads Up",
+    "Desperate",
+    "High Karma"
+   ]
+  },
+  {
+   "source": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "name": "Generator Executioner",
+   "perks": [
+    "Brutal Strength",
+    "Dread Harvest",
+    "Trade Off"
+   ]
+  },
+  {
+   "source": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "name": "Chase Breaker",
+   "perks": [
+    "Surge of Power",
+    "Cold Blooded",
+    "Excitement"
+   ]
+  },
+  {
+   "source": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "name": "Silent Stalker",
+   "perks": [
+    "Offscreen Scare",
+    "Silent Shadow",
+    "Stage Fright"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "subject": "Heads Up",
+   "detail": "Halaman BUILDS SURV menyebut Winded 40 s; halaman Perks 50 s."
+  },
+  {
+   "subject": "Born In Blood",
+   "detail": "Halaman Updates (lama) menyebut 30/40/50%."
+  },
+  {
+   "subject": "High Karma",
+   "detail": "Halaman BUILDS SURV menyebut Anti-Heal 90/75/60 s."
+  },
+  {
+   "subject": "Last Stand",
+   "detail": "Halaman Updates (lama): syaratnya survivor terakhir, aura 10/15/20 s."
+  },
+  {
+   "subject": "Desperate",
+   "detail": "Halaman Updates (lama) menyebut wiggle 10/15/20%."
+  },
+  {
+   "subject": "Sloppy Mess",
+   "detail": "Halaman Status effects (lama) menyebut 25/30/35%."
+  },
+  {
+   "subject": "Combo Streak",
+   "detail": "Patch 30 Sep 2025: tidak bekerja dengan special attack; teks perk masih menyebut special 2%."
+  },
+  {
+   "subject": "Crackdown",
+   "detail": "Patch 17 Jan 2026 menyebut 3/6/9 charge; teks perk 4/7/10%."
+  },
+  {
+   "subject": "Sustenance",
+   "detail": "Patch 24 Okt 2026: slow 2/3/4 s dan aura terbuka; tabel perk masih 4/5/6 s."
+  },
+  {
+   "subject": "The Stalker / Stalk",
+   "detail": "Angka 12 studs/s dari patch 7 Nov 2026."
+  },
+  {
+   "subject": "The Killer / Frenzy",
+   "detail": "Cooldown tidak ditulis wiki."
+  },
+  {
+   "subject": "The Hidden / Mark",
+   "detail": "Cooldown dari patch 24 Jan 2026."
+  },
+  {
+   "subject": "The Hidden / Leap",
+   "detail": "Cooldown dari patch 24 Jan 2026."
+  },
+  {
+   "subject": "The Masked / Mask Up",
+   "detail": "Wiki: 'every 30 seconds for a full minute' ambigu."
+  },
+  {
+   "subject": "The Masked / Jake (Cobra)",
+   "detail": "Catatan wiki bilang Dennis (Wolf) yang memberi pisau."
+  },
+  {
+   "subject": "The Masked / Alex (Swan)",
+   "detail": "Patch 24 Okt 2026: kecepatan 27 (bukan 30), durasi 3,6 s."
+  },
+  {
+   "subject": "The Veil / Through the Veil",
+   "detail": "Bagian Skills menyebut 30 s; patch 24 Okt 2026 menyebut 45 s."
+  },
+  {
+   "subject": "Parrying Dagger",
+   "detail": "Halaman Updates (lama) menyebut cooldown 50 s."
+  },
+  {
+   "subject": "Flashlight",
+   "detail": "Updates (lama): fuel dinerf 20 -> 15 s."
+  },
+  {
+   "subject": "Status Butchered",
+   "detail": "Halaman Status effects menyebut 25/30/35%; perk Sloppy Mess 15/20/25%."
+  }
+ ],
+ "page_audit": [
+  {
+   "page": "Adrenaline Shot",
+   "url": "https://violencedistrict.fandom.com/wiki/Adrenaline_Shot",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Announcement",
+   "url": "https://violencedistrict.fandom.com/wiki/Announcement",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "BUILDS SURV",
+   "url": "https://violencedistrict.fandom.com/wiki/BUILDS_SURV",
+   "type": "Lainnya",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": "Hanya 1 build, angka usang"
+  },
+  {
+   "page": "Bandage",
+   "url": "https://violencedistrict.fandom.com/wiki/Bandage",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Builds",
+   "url": "https://violencedistrict.fandom.com/wiki/Builds",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Candies",
+   "url": "https://violencedistrict.fandom.com/wiki/Candies",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Christmas Shop",
+   "url": "https://violencedistrict.fandom.com/wiki/Christmas_Shop",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Cosmetics",
+   "url": "https://violencedistrict.fandom.com/wiki/Cosmetics",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Currency",
+   "url": "https://violencedistrict.fandom.com/wiki/Currency",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Emblems",
+   "url": "https://violencedistrict.fandom.com/wiki/Emblems",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Emotes",
+   "url": "https://violencedistrict.fandom.com/wiki/Emotes",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Flashlight",
+   "url": "https://violencedistrict.fandom.com/wiki/Flashlight",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Gate",
+   "url": "https://violencedistrict.fandom.com/wiki/Gate",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Halloween Shop",
+   "url": "https://violencedistrict.fandom.com/wiki/Halloween_Shop",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Holy Water",
+   "url": "https://violencedistrict.fandom.com/wiki/Holy_Water",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Items",
+   "url": "https://violencedistrict.fandom.com/wiki/Items",
+   "type": "Lainnya",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Killers",
+   "url": "https://violencedistrict.fandom.com/wiki/Killers",
+   "type": "Lainnya",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": "Hanya daftar"
+  },
+  {
+   "page": "Main Page",
+   "url": "https://violencedistrict.fandom.com/wiki/Main_Page",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Motion Tracker",
+   "url": "https://violencedistrict.fandom.com/wiki/Motion_Tracker",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Ornaments",
+   "url": "https://violencedistrict.fandom.com/wiki/Ornaments",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Parrying Dagger",
+   "url": "https://violencedistrict.fandom.com/wiki/Parrying_Dagger",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Perks",
+   "url": "https://violencedistrict.fandom.com/wiki/Perks",
+   "type": "Perk",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "Riot Shield",
+   "url": "https://violencedistrict.fandom.com/wiki/Riot_Shield",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Screws",
+   "url": "https://violencedistrict.fandom.com/wiki/Screws",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Shadow Clone",
+   "url": "https://violencedistrict.fandom.com/wiki/Shadow_Clone",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Shop",
+   "url": "https://violencedistrict.fandom.com/wiki/Shop",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Kosong"
+  },
+  {
+   "page": "Status effects",
+   "url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+   "type": "Lainnya",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": "Sebagian usang"
+  },
+  {
+   "page": "The Abysswalker",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "The Butcher",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": "Strategi sangat singkat; syarat level perk tidak ditulis"
+  },
+  {
+   "page": "The Cure",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": "Syarat level perk tidak ditulis"
+  },
+  {
+   "page": "The Hidden",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "The Killer",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "The Masked",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Masked",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "The Slasher",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "The Stalker",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "The Veil",
+   "url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+   "type": "Killer",
+   "checked": true,
+   "important": true,
+   "has_images": true,
+   "note": null
+  },
+  {
+   "page": "Twist of Fate",
+   "url": "https://violencedistrict.fandom.com/wiki/Twist_of_Fate",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  },
+  {
+   "page": "Updates",
+   "url": "https://violencedistrict.fandom.com/wiki/Updates",
+   "type": "Lainnya",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": "Ditandai tidak aktif"
+  },
+  {
+   "page": "VIP",
+   "url": "https://violencedistrict.fandom.com/wiki/VIP",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "Violence District Wiki",
+   "url": "https://violencedistrict.fandom.com/wiki/Violence_District_Wiki",
+   "type": "Lainnya",
+   "checked": false,
+   "important": false,
+   "has_images": null,
+   "note": "Belum dibuka"
+  },
+  {
+   "page": "WaxBound Candle",
+   "url": "https://violencedistrict.fandom.com/wiki/WaxBound_Candle",
+   "type": "Item",
+   "checked": true,
+   "important": true,
+   "has_images": null,
+   "note": null
+  }
+ ]
+}

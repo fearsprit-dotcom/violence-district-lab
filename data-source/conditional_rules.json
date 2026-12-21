@@ -1,0 +1,699 @@
+[
+ {
+  "rule_id": "R001",
+  "perk_a_id": "K_abyssal_covenant",
+  "perk_b_id": "K_crackdown",
+  "perk_a": "Abyssal Covenant",
+  "perk_b": "Crackdown",
+  "side": "Killer",
+  "relationship_type": "UNKNOWN",
+  "explanation_indonesian": "Sama-sama memakai Cursed Chain; wiki tidak menjelaskan apakah satu chain memicu keduanya atau jumlah chain bertambah.",
+  "mechanical_reason": "mekanik Cursed Chain bersama",
+  "activation_condition": "chain di Cursed Chain",
+  "evidence": [
+   "Abyssal Covenant: 4 Cursed Chain; chaining di sana meledakkan generator tertinggi.",
+   "Crackdown: 4 Cursed Chain memberi token; token dipakai saat kick generator untuk damage tambahan."
+  ],
+  "evidence_level": "UNVERIFIED",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "https://violencedistrict.fandom.com/wiki/The_Masked"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R002",
+  "perk_a_id": "K_abyssal_covenant",
+  "perk_b_id": "K_trade_off",
+  "perk_a": "Abyssal Covenant",
+  "perk_b": "Trade Off",
+  "side": "Killer",
+  "relationship_type": "UNKNOWN",
+  "explanation_indonesian": "Sama-sama memakai Cursed Chain; wiki tidak menjelaskan apakah satu chain memicu keduanya atau jumlah chain bertambah.",
+  "mechanical_reason": "mekanik Cursed Chain bersama",
+  "activation_condition": "chain di Cursed Chain",
+  "evidence": [
+   "Abyssal Covenant: 4 Cursed Chain; chaining di sana meledakkan generator tertinggi.",
+   "Trade Off: 2 Cursed Chain; trap di Cursed Chain membuka generator tertinggi dan memperlambat repair-nya."
+  ],
+  "evidence_level": "UNVERIFIED",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Abysswalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R006",
+  "perk_a_id": "K_brutal_strength",
+  "perk_b_id": "K_visceral_drive",
+  "perk_a": "Brutal Strength",
+  "perk_b": "Visceral Drive",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Visceral Drive aktif, damage tendangan dibatasi 10/13/16%, jadi tambahan damage bisa terpotong. Di luar itu keduanya bekerja.",
+  "mechanical_reason": "batas damage tendangan",
+  "activation_condition": "selama Visceral Drive aktif",
+  "evidence": [
+   "Brutal Strength: Tendang pallet/generator lebih cepat dan damage generator ekstra.",
+   "Visceral Drive: Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured. Damage tendangan tidak bisa melebihi nilai regresi itu."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R011",
+  "perk_a_id": "K_containment",
+  "perk_b_id": "K_touch_of_death",
+  "perk_a": "Containment",
+  "perk_b": "Touch Of Death",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Containment memblokir window yang baru kamu lewati, sehingga survivor tidak bisa memicu Touch Of Death selama 12-16 detik.",
+  "mechanical_reason": "window terblokir menunda pemicu",
+  "activation_condition": "setelah Killer vault window",
+  "evidence": [
+   "Containment: Vault window lebih cepat lalu window diblokir (kamu tetap bisa lewat).",
+   "Touch Of Death: Window yang kamu lewati ditandai; survivor yang melewatinya jadi Vulnerable. Maksimal 2 window."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R012",
+  "perk_a_id": "K_crackdown",
+  "perk_b_id": "K_trade_off",
+  "perk_a": "Crackdown",
+  "perk_b": "Trade Off",
+  "side": "Killer",
+  "relationship_type": "UNKNOWN",
+  "explanation_indonesian": "Sama-sama memakai Cursed Chain; wiki tidak menjelaskan apakah satu chain memicu keduanya atau jumlah chain bertambah.",
+  "mechanical_reason": "mekanik Cursed Chain bersama",
+  "activation_condition": "chain di Cursed Chain",
+  "evidence": [
+   "Crackdown: 4 Cursed Chain memberi token; token dipakai saat kick generator untuk damage tambahan.",
+   "Trade Off: 2 Cursed Chain; trap di Cursed Chain membuka generator tertinggi dan memperlambat repair-nya."
+  ],
+  "evidence_level": "UNVERIFIED",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Masked"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R013",
+  "perk_a_id": "K_crackdown",
+  "perk_b_id": "K_visceral_drive",
+  "perk_a": "Crackdown",
+  "perk_b": "Visceral Drive",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Visceral Drive aktif, damage tendangan dibatasi 10/13/16%, jadi tambahan damage bisa terpotong. Di luar itu keduanya bekerja.",
+  "mechanical_reason": "batas damage tendangan",
+  "activation_condition": "selama Visceral Drive aktif",
+  "evidence": [
+   "Crackdown: 4 Cursed Chain memberi token; token dipakai saat kick generator untuk damage tambahan.",
+   "Visceral Drive: Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured. Damage tendangan tidak bisa melebihi nilai regresi itu."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Masked"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R014",
+  "perk_a_id": "K_deep_wound",
+  "perk_b_id": "K_exposure_therapy",
+  "perk_a": "Deep Wound",
+  "perk_b": "Exposure Therapy",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Menghambat heal menunda pemicu Exposure Therapy (heal harus selesai), tetapi memperpanjang tekanan.",
+  "mechanical_reason": "anti-heal menunda pemicu 'heal selesai'",
+  "activation_condition": "di terror radius",
+  "evidence": [
+   "Deep Wound: 3 Cursed spike muncul; di-unspike dari sana memberi Anti-Heal dan darah lebih banyak.",
+   "Exposure Therapy: Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R015",
+  "perk_a_id": "K_desire_for_the_living",
+  "perk_b_id": "K_offscreen_scare",
+  "perk_a": "Desire For The Living",
+  "perk_b": "Offscreen Scare",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Undetectable aura Killer tersembunyi, sehingga perk yang mengandalkan auramu terlihat bisa tertahan.",
+  "mechanical_reason": "Stealth menyembunyikan aura",
+  "activation_condition": "selama waktu stealth bertumpuk",
+  "evidence": [
+   "Desire For The Living: Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat. Survivor di Chain tidak dipilih.",
+   "Offscreen Scare: Speed di luar chase; saat nonaktif karena survivor dekat, jadi Undetectable."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R017",
+  "perk_a_id": "K_desire_for_the_living",
+  "perk_b_id": "K_shadow_trace",
+  "perk_a": "Desire For The Living",
+  "perk_b": "Shadow Trace",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Undetectable aura Killer tersembunyi, sehingga perk yang mengandalkan auramu terlihat bisa tertahan.",
+  "mechanical_reason": "Stealth menyembunyikan aura",
+  "activation_condition": "selama waktu stealth bertumpuk",
+  "evidence": [
+   "Desire For The Living: Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat. Survivor di Chain tidak dipilih.",
+   "Shadow Trace: Tanpa intent radius di awal ronde; Undetectable setiap spike."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "https://violencedistrict.fandom.com/wiki/The_Cure"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R018",
+  "perk_a_id": "K_desire_for_the_living",
+  "perk_b_id": "K_silent_shadow",
+  "perk_a": "Desire For The Living",
+  "perk_b": "Silent Shadow",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Undetectable aura Killer tersembunyi, sehingga perk yang mengandalkan auramu terlihat bisa tertahan.",
+  "mechanical_reason": "Stealth menyembunyikan aura",
+  "activation_condition": "selama waktu stealth bertumpuk",
+  "evidence": [
+   "Desire For The Living: Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat. Survivor di Chain tidak dipilih.",
+   "Silent Shadow: Keluar chase tanpa down menyiapkan Undetectable; intent radius mengecil permanen."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Cure"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R029",
+  "perk_a_id": "K_excitement",
+  "perk_b_id": "K_shadow_trace",
+  "perk_a": "Excitement",
+  "perk_b": "Shadow Trace",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Excitement memperbesar intent radius saat menggendong, berlawanan dengan tujuan stealth.",
+  "mechanical_reason": "efek intent radius berlawanan",
+  "activation_condition": "saat menggendong",
+  "evidence": [
+   "Excitement: Haste saat menggendong dan setelah chaining; angkat survivor lebih cepat; intent radius membesar.",
+   "Shadow Trace: Tanpa intent radius di awal ronde; Undetectable setiap spike."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R030",
+  "perk_a_id": "K_excitement",
+  "perk_b_id": "K_silent_shadow",
+  "perk_a": "Excitement",
+  "perk_b": "Silent Shadow",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Excitement memperbesar intent radius saat menggendong, berlawanan dengan tujuan stealth.",
+  "mechanical_reason": "efek intent radius berlawanan",
+  "activation_condition": "saat menggendong",
+  "evidence": [
+   "Excitement: Haste saat menggendong dan setelah chaining; angkat survivor lebih cepat; intent radius membesar.",
+   "Silent Shadow: Keluar chase tanpa down menyiapkan Undetectable; intent radius mengecil permanen."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R031",
+  "perk_a_id": "K_exposure_therapy",
+  "perk_b_id": "K_foundation_staff",
+  "perk_a": "Exposure Therapy",
+  "perk_b": "Foundation Staff",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Menghambat heal menunda pemicu Exposure Therapy (heal harus selesai), tetapi memperpanjang tekanan.",
+  "mechanical_reason": "anti-heal menunda pemicu 'heal selesai'",
+  "activation_condition": "di terror radius",
+  "evidence": [
+   "Exposure Therapy: Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable.",
+   "Foundation Staff: Setelah unspike, pelaku heal lebih lambat; yang dibebaskan repair lebih lambat sampai sembuh."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Cure"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R033",
+  "perk_a_id": "K_exposure_therapy",
+  "perk_b_id": "K_sloppy_mess",
+  "perk_a": "Exposure Therapy",
+  "perk_b": "Sloppy Mess",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Menghambat heal menunda pemicu Exposure Therapy (heal harus selesai), tetapi memperpanjang tekanan.",
+  "mechanical_reason": "anti-heal menunda pemicu 'heal selesai'",
+  "activation_condition": "di terror radius",
+  "evidence": [
+   "Exposure Therapy: Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable.",
+   "Sloppy Mess: Basic attack: bleed 2x, heal lebih lambat, progres heal turun jika tidak ada yang heal."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Killer"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R034",
+  "perk_a_id": "K_hard_swing",
+  "perk_b_id": "K_terror_spread",
+  "perk_a": "Hard Swing",
+  "perk_b": "Terror Spread",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Keduanya memberi Winded; tumpang tindih jika waktunya bersamaan, saling mengisi jika tidak.",
+  "mechanical_reason": "status sama",
+  "activation_condition": "generator selesai / basic attack",
+  "evidence": [
+   "Hard Swing: Basic attack memberi Winded; recovery setelah hit lebih cepat.",
+   "Terror Spread: Generator selesai membuat survivor Winded. Wiki: 'Survivors' yang menyelesaikan repair; cakupan persisnya tidak dijelaskan."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "https://violencedistrict.fandom.com/wiki/The_Masked"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R038",
+  "perk_a_id": "K_offscreen_scare",
+  "perk_b_id": "K_stage_fright",
+  "perk_a": "Offscreen Scare",
+  "perk_b": "Stage Fright",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Undetectable aura Killer tersembunyi, sehingga perk yang mengandalkan auramu terlihat bisa tertahan.",
+  "mechanical_reason": "Stealth menyembunyikan aura",
+  "activation_condition": "selama waktu stealth bertumpuk",
+  "evidence": [
+   "Offscreen Scare: Speed di luar chase; saat nonaktif karena survivor dekat, jadi Undetectable.",
+   "Stage Fright: Speed saat auramu terlihat survivor; aura dibuka ke survivor terdekat di awal game."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R045",
+  "perk_a_id": "K_shadow_trace",
+  "perk_b_id": "K_stage_fright",
+  "perk_a": "Shadow Trace",
+  "perk_b": "Stage Fright",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Undetectable aura Killer tersembunyi, sehingga perk yang mengandalkan auramu terlihat bisa tertahan.",
+  "mechanical_reason": "Stealth menyembunyikan aura",
+  "activation_condition": "selama waktu stealth bertumpuk",
+  "evidence": [
+   "Shadow Trace: Tanpa intent radius di awal ronde; Undetectable setiap spike.",
+   "Stage Fright: Speed saat auramu terlihat survivor; aura dibuka ke survivor terdekat di awal game."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Abysswalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R046",
+  "perk_a_id": "K_silent_shadow",
+  "perk_b_id": "K_stage_fright",
+  "perk_a": "Silent Shadow",
+  "perk_b": "Stage Fright",
+  "side": "Killer",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Saat Undetectable aura Killer tersembunyi, sehingga perk yang mengandalkan auramu terlihat bisa tertahan.",
+  "mechanical_reason": "Stealth menyembunyikan aura",
+  "activation_condition": "selama waktu stealth bertumpuk",
+  "evidence": [
+   "Silent Shadow: Keluar chase tanpa down menyiapkan Undetectable; intent radius mengecil permanen.",
+   "Stage Fright: Speed saat auramu terlihat survivor; aura dibuka ke survivor terdekat di awal game."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R059",
+  "perk_a_id": "S_ambitious_medic",
+  "perk_b_id": "S_high_karma",
+  "perk_a": "Ambitious Medic",
+  "perk_b": "High Karma",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Selama Anti-Heal, self-heal kemungkinan tidak bisa.",
+  "mechanical_reason": "Anti-Heal memblokir heal",
+  "activation_condition": "setelah self-unspike",
+  "evidence": [
+   "Ambitious Medic: Saat injured, great skill check memulihkan progres self-heal; skill check lebih sering muncul. Perlambatan hanya jika kedua survivor memakai perk ini. Sekitar 9-10 great check untuk full.",
+   "High Karma: Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R072",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Break Free",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R083",
+  "perk_a_id": "S_desperate",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Desperate",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Pulih sendiri dari downed tumpang tindih; bonus wiggle Desperate tetap berguna.",
+  "mechanical_reason": "redundansi sebagian",
+  "activation_condition": "saat downed/digendong",
+  "evidence": [
+   "Desperate: Jika Killer menjatuhkanmu, dapat progres wiggle; setelah lama downed bisa pulih sendiri.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R090",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R091",
+  "perk_a_id": "S_expensive_decor",
+  "perk_b_id": "S_high_karma",
+  "perk_a": "Expensive Decor",
+  "perk_b": "High Karma",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Anti-Heal dari High Karma membuatmu tidak bisa di-heal selama durasinya.",
+  "mechanical_reason": "Anti-Heal memblokir heal",
+  "activation_condition": "setelah self-unspike",
+  "evidence": [
+   "Expensive Decor: Heal dari survivor lain lebih cepat; tiap kali kena spike, separuh bonus diganti bonus heal 10% yang menumpuk. Kalimat wiki ambigu; perlu cek in-game.",
+   "High Karma: Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R104",
+  "perk_a_id": "S_great_collapse",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Great Collapse",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R111",
+  "perk_a_id": "S_heads_up",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Heads Up",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R115",
+  "perk_a_id": "S_high_karma",
+  "perk_b_id": "S_second_wind",
+  "perk_a": "High Karma",
+  "perk_b": "Second Wind",
+  "side": "Survivor",
+  "relationship_type": "UNKNOWN",
+  "explanation_indonesian": "Wiki tidak menjelaskan apakah self-unspike memicu Second Wind.",
+  "mechanical_reason": "urutan pemicu tidak diketahui",
+  "activation_condition": "saat di spike",
+  "evidence": [
+   "High Karma: Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal.",
+   "Second Wind: Setelah di-unspike, Endurance lebih lama dan Fatigue lebih cepat hilang."
+  ],
+  "evidence_level": "UNVERIFIED",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R116",
+  "perk_a_id": "S_hyperactive",
+  "perk_b_id": "S_last_stand",
+  "perk_a": "Hyperactive",
+  "perk_b": "Last Stand",
+  "side": "Survivor",
+  "relationship_type": "UNKNOWN",
+  "explanation_indonesian": "Winded dari Last Stand tanpa batas waktu; percepatan pemulihan kemungkinan tidak berpengaruh.",
+  "mechanical_reason": "durasi tak terbatas",
+  "activation_condition": "endgame",
+  "evidence": [
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat.",
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded."
+  ],
+  "evidence_level": "UNVERIFIED",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R120",
+  "perk_a_id": "S_iron_tranquility",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Iron Tranquility",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "No Pain No Gain sudah menghentikan genangan darah, jadi pengurangan umur darah mubazir; efek aura di spike tetap berguna.",
+  "mechanical_reason": "redundansi sebagian",
+  "activation_condition": "pasif",
+  "evidence": [
+   "Iron Tranquility: Aura tersembunyi saat di spike; genangan darah lebih cepat hilang.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R124",
+  "perk_a_id": "S_last_stand",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Last Stand",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R130",
+  "perk_a_id": "S_perfect_landing",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Perfect Landing",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R131",
+  "perk_a_id": "S_quick_recovery",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Quick Recovery",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONDITIONAL",
+  "explanation_indonesian": "Winded menghalangi perpanjangan durasi Time To Grow Up (bonus speed-nya tetap), dan Winded dari Time To Grow Up mengunci perk lain.",
+  "mechanical_reason": "berbagi status Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ }
+]

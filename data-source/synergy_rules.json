@@ -1,0 +1,1496 @@
+[
+ {
+  "rule_id": "R003",
+  "perk_a_id": "K_all_seeing_eye",
+  "perk_b_id": "K_kings_scourge",
+  "perk_a": "All Seeing Eye",
+  "perk_b": "King's Scourge",
+  "side": "Killer",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Informasi dan hambatan repair pada tahap generator berbeda.",
+  "mechanical_reason": "cakupan generator",
+  "activation_condition": "saat survivor repair",
+  "evidence": [
+   "All Seeing Eye: Generator yang dikerjakan lebih dari satu survivor bersuara, terbuka, dan melambat.",
+   "King's Scourge: Generator 90% terbuka auranya dan memicu Special Skill Check; gagal membuat survivor Vulnerable dan generator mundur."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R004",
+  "perk_a_id": "K_bloodhound",
+  "perk_b_id": "K_predator",
+  "perk_a": "Bloodhound",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Bloodhound: Token untuk melihat survivor injured terjauh; genangan darah menunjukkan pemiliknya.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R005",
+  "perk_a_id": "K_brutal_strength",
+  "perk_b_id": "K_crackdown",
+  "perk_a": "Brutal Strength",
+  "perk_b": "Crackdown",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Tendangan generator lebih cepat dan lebih sakit.",
+  "mechanical_reason": "sama-sama memperkuat kick",
+  "activation_condition": "kick generator",
+  "evidence": [
+   "Brutal Strength: Tendang pallet/generator lebih cepat dan damage generator ekstra.",
+   "Crackdown: 4 Cursed Chain memberi token; token dipakai saat kick generator untuk damage tambahan."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Masked",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R007",
+  "perk_a_id": "K_cold_blooded",
+  "perk_b_id": "K_next_in_line",
+  "perk_a": "Cold Blooded",
+  "perk_b": "Next In Line",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu down membuka aura survivor dekat dan terjauh.",
+  "mechanical_reason": "pemicu down sama",
+  "activation_condition": "saat down",
+  "evidence": [
+   "Cold Blooded: Menjatuhkan survivor memperlambat dan membuka aura survivor sehat di sekitar. Tidak aktif di AntiCamp range.",
+   "Next In Line: Down survivor membuka aura survivor terjauh."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Hidden"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R008",
+  "perk_a_id": "K_cold_blooded",
+  "perk_b_id": "K_predator",
+  "perk_a": "Cold Blooded",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Cold Blooded: Menjatuhkan survivor memperlambat dan membuka aura survivor sehat di sekitar. Tidak aktif di AntiCamp range.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R009",
+  "perk_a_id": "K_combo_streak",
+  "perk_b_id": "K_hard_swing",
+  "perk_a": "Combo Streak",
+  "perk_b": "Hard Swing",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu basic attack memberi Winded ke korban dan speed ke kamu.",
+  "mechanical_reason": "pemicu basic attack sama",
+  "activation_condition": "hit basic attack",
+  "evidence": [
+   "Combo Streak: Basic attack berhasil memberi speed; special attack 2%.",
+   "Hard Swing: Basic attack memberi Winded; recovery setelah hit lebih cepat."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Masked"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R010",
+  "perk_a_id": "K_containment",
+  "perk_b_id": "K_murderous_acrobatics",
+  "perk_a": "Containment",
+  "perk_b": "Murderous Acrobatics",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Keduanya bekerja pada vault window: satu vault memberi Haste dan memblokir window.",
+  "mechanical_reason": "pemicu sama",
+  "activation_condition": "vault window saat chase",
+  "evidence": [
+   "Containment: Vault window lebih cepat lalu window diblokir (kamu tetap bisa lewat).",
+   "Murderous Acrobatics: Vault window lebih cepat saat chase lalu dapat Haste."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R016",
+  "perk_a_id": "K_desire_for_the_living",
+  "perk_b_id": "K_predator",
+  "perk_a": "Desire For The Living",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Desire For The Living: Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat. Survivor di Chain tidak dipilih.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Cure",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R019",
+  "perk_a_id": "K_desire_for_the_living",
+  "perk_b_id": "K_stage_fright",
+  "perk_a": "Desire For The Living",
+  "perk_b": "Stage Fright",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Desire For The Living membuka auramu ke survivor, dan itu memicu speed Stage Fright.",
+  "mechanical_reason": "aura terungkap adalah pemicu",
+  "activation_condition": "saat speed boost / break pallet",
+  "evidence": [
+   "Desire For The Living: Saling melihat aura; speed boost atau break pallet membuka auramu ke survivor terdekat. Survivor di Chain tidak dipilih.",
+   "Stage Fright: Speed saat auramu terlihat survivor; aura dibuka ke survivor terdekat di awal game."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Cure"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R020",
+  "perk_a_id": "K_diminishing_returns",
+  "perk_b_id": "K_dread_harvest",
+  "perk_a": "Diminishing Returns",
+  "perk_b": "Dread Harvest",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu kali chaining mengaktifkan keduanya.",
+  "mechanical_reason": "pemicu chain sama",
+  "activation_condition": "chain survivor",
+  "evidence": [
+   "Diminishing Returns: Kumpulkan token saat survivor terluka; chaining menghabiskan token untuk memperlambat repair semua. Batas token naik 1 tiap terpicu; pertama kali terpicu menggandakan semua valve (maksud wiki tidak jelas).",
+   "Dread Harvest: Selama ada survivor di Chain: speed per survivor yang repair; generator kosong regresi. Tidak aktif dalam AntiCamp range."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R021",
+  "perk_a_id": "K_diminishing_returns",
+  "perk_b_id": "K_exposure_therapy",
+  "perk_a": "Diminishing Returns",
+  "perk_b": "Exposure Therapy",
+  "side": "Killer",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Satu damage mengisi token keduanya.",
+  "mechanical_reason": "pemicu damage sama",
+  "activation_condition": "saat survivor terluka",
+  "evidence": [
+   "Diminishing Returns: Kumpulkan token saat survivor terluka; chaining menghabiskan token untuk memperlambat repair semua. Batas token naik 1 tiap terpicu; pertama kali terpicu menggandakan semua valve (maksud wiki tidak jelas).",
+   "Exposure Therapy: Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R022",
+  "perk_a_id": "K_diminishing_returns",
+  "perk_b_id": "K_visceral_drive",
+  "perk_a": "Diminishing Returns",
+  "perk_b": "Visceral Drive",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu kali chaining mengaktifkan keduanya.",
+  "mechanical_reason": "pemicu chain sama",
+  "activation_condition": "chain survivor",
+  "evidence": [
+   "Diminishing Returns: Kumpulkan token saat survivor terluka; chaining menghabiskan token untuk memperlambat repair semua. Batas token naik 1 tiap terpicu; pertama kali terpicu menggandakan semua valve (maksud wiki tidak jelas).",
+   "Visceral Drive: Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured. Damage tendangan tidak bisa melebihi nilai regresi itu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R023",
+  "perk_a_id": "K_dread_harvest",
+  "perk_b_id": "K_visceral_drive",
+  "perk_a": "Dread Harvest",
+  "perk_b": "Visceral Drive",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu kali chaining mengaktifkan keduanya.",
+  "mechanical_reason": "pemicu chain sama",
+  "activation_condition": "chain survivor",
+  "evidence": [
+   "Dread Harvest: Selama ada survivor di Chain: speed per survivor yang repair; generator kosong regresi. Tidak aktif dalam AntiCamp range.",
+   "Visceral Drive: Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured. Damage tendangan tidak bisa melebihi nilai regresi itu."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R024",
+  "perk_a_id": "K_echo_location",
+  "perk_b_id": "K_predator",
+  "perk_a": "Echo Location",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Echo Location: Merusak generator membuka survivor di sekitar.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R025",
+  "perk_a_id": "K_echo_of_the_void",
+  "perk_b_id": "K_predator",
+  "perk_a": "Echo Of The Void",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Echo Of The Void: Survivor yang menatapmu terbuka auranya dan pandangannya monokrom. Tidak untuk survivor di spike atau 30 s setelah down.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Stalker",
+   "https://violencedistrict.fandom.com/wiki/The_Veil"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R026",
+  "perk_a_id": "K_enhanced_senses",
+  "perk_b_id": "K_predator",
+  "perk_a": "Enhanced Senses",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Enhanced Senses: Melihat survivor yang melakukan rushed action.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R027",
+  "perk_a_id": "K_eternal_torment",
+  "perk_b_id": "K_resentment_clinger",
+  "perk_a": "Eternal Torment",
+  "perk_b": "Resentment Clinger",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu stun memicu keduanya. Hanya bernilai jika survivor memang men-stun.",
+  "mechanical_reason": "pemicu stun sama",
+  "activation_condition": "saat Killer di-stun",
+  "evidence": [
+   "Eternal Torment: Di-stun membuat pelaku Vulnerable; tiap pallet drop memperlambat survivor.",
+   "Resentment Clinger: Token dari di-stun (+1) dan spike (+2) menambah jarak lunge."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Killer",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R028",
+  "perk_a_id": "K_eternal_torment",
+  "perk_b_id": "K_split_the_pain",
+  "perk_a": "Eternal Torment",
+  "perk_b": "Split The Pain",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu stun memicu keduanya. Hanya bernilai jika survivor memang men-stun.",
+  "mechanical_reason": "pemicu stun sama",
+  "activation_condition": "saat Killer di-stun",
+  "evidence": [
+   "Eternal Torment: Di-stun membuat pelaku Vulnerable; tiap pallet drop memperlambat survivor.",
+   "Split The Pain: Di-stun: pelaku ikut stun, survivor di intent radius Silenced dan terbuka. Silenced juga menjeda recharge item."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R032",
+  "perk_a_id": "K_exposure_therapy",
+  "perk_b_id": "K_predator",
+  "perk_a": "Exposure Therapy",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Exposure Therapy: Token dari damage; heal selesai di terror radius membuat keduanya Vulnerable.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R035",
+  "perk_a_id": "K_murderous_acrobatics",
+  "perk_b_id": "K_touch_of_death",
+  "perk_a": "Murderous Acrobatics",
+  "perk_b": "Touch Of Death",
+  "side": "Killer",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Satu vault window menandai window dan memberi Haste.",
+  "mechanical_reason": "pemicu sama",
+  "activation_condition": "vault window saat chase",
+  "evidence": [
+   "Murderous Acrobatics: Vault window lebih cepat saat chase lalu dapat Haste.",
+   "Touch Of Death: Window yang kamu lewati ditandai; survivor yang melewatinya jadi Vulnerable. Maksimal 2 window."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R036",
+  "perk_a_id": "K_next_in_line",
+  "perk_b_id": "K_predator",
+  "perk_a": "Next In Line",
+  "perk_b": "Predator",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Next In Line: Down survivor membuka aura survivor terjauh.",
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Hidden",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R037",
+  "perk_a_id": "K_offscreen_scare",
+  "perk_b_id": "K_silent_shadow",
+  "perk_a": "Offscreen Scare",
+  "perk_b": "Silent Shadow",
+  "side": "Killer",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Dua sumber Undetectable di luar chase dengan pemicu berbeda.",
+  "mechanical_reason": "cakupan stealth",
+  "activation_condition": "di luar chase",
+  "evidence": [
+   "Offscreen Scare: Speed di luar chase; saat nonaktif karena survivor dekat, jadi Undetectable.",
+   "Silent Shadow: Keluar chase tanpa down menyiapkan Undetectable; intent radius mengecil permanen."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Slasher"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R039",
+  "perk_a_id": "K_predator",
+  "perk_b_id": "K_rotten_stench",
+  "perk_a": "Predator",
+  "perk_b": "Rotten Stench",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu.",
+   "Rotten Stench: Damage memberi penalti repair; good skill check pertama membuka aura."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R040",
+  "perk_a_id": "K_predator",
+  "perk_b_id": "K_split_the_pain",
+  "perk_a": "Predator",
+  "perk_b": "Split The Pain",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu.",
+   "Split The Pain: Di-stun: pelaku ikut stun, survivor di intent radius Silenced dan terbuka. Silenced juga menjeda recharge item."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R041",
+  "perk_a_id": "K_predator",
+  "perk_b_id": "K_touch_of_death",
+  "perk_a": "Predator",
+  "perk_b": "Touch Of Death",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu.",
+   "Touch Of Death: Window yang kamu lewati ditandai; survivor yang melewatinya jadi Vulnerable. Maksimal 2 window."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R042",
+  "perk_a_id": "K_predator",
+  "perk_b_id": "K_visceral_drive",
+  "perk_a": "Predator",
+  "perk_b": "Visceral Drive",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Predator memberi speed saat kamu membaca aura survivor; perk pasangannya menyediakan aura.",
+  "mechanical_reason": "aura sebagai pemicu",
+  "activation_condition": "saat aura survivor terbaca, Predator tidak cooldown",
+  "evidence": [
+   "Predator: Melihat aura survivor yang lolos chase; membaca aura memberi speed. Menurut wiki hanya bekerja saat chase (bertentangan dengan pemicu lolos chase). Survivor di Chain tidak memicu.",
+   "Visceral Drive: Setelah chaining, tendangan generator berikutnya langsung meregresi dan membuka aura survivor injured. Damage tendangan tidak bisa melebihi nilai regresi itu."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks",
+   "https://violencedistrict.fandom.com/wiki/The_Stalker"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R043",
+  "perk_a_id": "K_resentment_clinger",
+  "perk_b_id": "K_split_the_pain",
+  "perk_a": "Resentment Clinger",
+  "perk_b": "Split The Pain",
+  "side": "Killer",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu stun memicu keduanya. Hanya bernilai jika survivor memang men-stun.",
+  "mechanical_reason": "pemicu stun sama",
+  "activation_condition": "saat Killer di-stun",
+  "evidence": [
+   "Resentment Clinger: Token dari di-stun (+1) dan spike (+2) menambah jarak lunge.",
+   "Split The Pain: Di-stun: pelaku ikut stun, survivor di intent radius Silenced dan terbuka. Silenced juga menjeda recharge item."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "https://violencedistrict.fandom.com/wiki/The_Killer"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R044",
+  "perk_a_id": "K_rotten_stench",
+  "perk_b_id": "K_sloppy_mess",
+  "perk_a": "Rotten Stench",
+  "perk_b": "Sloppy Mess",
+  "side": "Killer",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Serangan yang sama menghambat heal dan repair.",
+  "mechanical_reason": "pemicu damage",
+  "activation_condition": "setelah hit",
+  "evidence": [
+   "Rotten Stench: Damage memberi penalti repair; good skill check pertama membuka aura.",
+   "Sloppy Mess: Basic attack: bleed 2x, heal lebih lambat, progres heal turun jika tidak ada yang heal."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/The_Butcher",
+   "https://violencedistrict.fandom.com/wiki/The_Killer"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R048",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_built_different",
+  "perk_a": "Abrasive",
+  "perk_b": "Built Different",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Kena hit saat Endurance bisa menggandakan durasi slow Abrasive.",
+  "mechanical_reason": "Endurance dianggap Invulnerable",
+  "activation_condition": "setelah pulih",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Built Different: Bangkit dari downed memberi Endurance; sekali per ronde bisa bangkit sendiri. Bangkit sendiri hanya sekali per ronde."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R055",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_second_wind",
+  "perk_a": "Abrasive",
+  "perk_b": "Second Wind",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Endurance lebih lama membuka peluang slow ganda Abrasive jika kena hit.",
+  "mechanical_reason": "Endurance dianggap Invulnerable",
+  "activation_condition": "setelah unspike",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Second Wind: Setelah di-unspike, Endurance lebih lama dan Fatigue lebih cepat hilang."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R057",
+  "perk_a_id": "S_against_all_odds",
+  "perk_b_id": "S_pacifist",
+  "perk_a": "Against All Odds",
+  "perk_b": "Pacifist",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Bonus kecepatan heal dari kondisi berbeda; cara penjumlahannya tidak diketahui.",
+  "mechanical_reason": "stack heal tidak diketahui",
+  "activation_condition": "saat heal",
+  "evidence": [
+   "Against All Odds: Heal survivor downed jauh lebih cepat dan melihat aura Killer; bonus heal per survivor injured.",
+   "Pacifist: Heal permanen lebih cepat, bertambah per survivor yang hilang."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R058",
+  "perk_a_id": "S_against_all_odds",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Against All Odds",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Against All Odds: Heal survivor downed jauh lebih cepat dan melihat aura Killer; bonus heal per survivor injured.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R061",
+  "perk_a_id": "S_born_in_blood",
+  "perk_b_id": "S_call_me_back",
+  "perk_a": "Born In Blood",
+  "perk_b": "Call Me Back",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Heal yang selesai memberi bonus langsung dan menandai target untuk Call Me Back.",
+  "mechanical_reason": "rantai dari heal",
+  "activation_condition": "setelah heal",
+  "evidence": [
+   "Born In Blood: Selesai heal survivor lain: kalian berdua dapat speed.",
+   "Call Me Back: Melihat aura survivor injured. Jika survivor yang kamu heal kena hit, kalian saling melihat aura dan heal lebih cepat."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R062",
+  "perk_a_id": "S_born_in_blood",
+  "perk_b_id": "S_enhanced_touch",
+  "perk_a": "Born In Blood",
+  "perk_b": "Enhanced Touch",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu heal yang selesai memicu keduanya.",
+  "mechanical_reason": "pemicu sama",
+  "activation_condition": "heal yang kamu mulai selesai",
+  "evidence": [
+   "Born In Blood: Selesai heal survivor lain: kalian berdua dapat speed.",
+   "Enhanced Touch: Survivor yang selesai kamu heal mendapat boost heal, repair, dan gerak."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R063",
+  "perk_a_id": "S_bounce_back",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Bounce Back",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Bounce Back: Setelah bebas dari Chain: aura generator, Killer, survivor, dan speed.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R067",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_hyperactive",
+  "perk_a": "Break Free",
+  "perk_b": "Hyperactive",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded 5/10/15% lebih cepat, jadi perk pasangannya lebih sering siap.",
+  "mechanical_reason": "pengurangan durasi Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R069",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Break Free",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Syarat injured untuk menyembunyikan darah selalu terpenuhi.",
+  "mechanical_reason": "status injured permanen",
+  "activation_condition": "fast vault",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R073",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Break Free",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R074",
+  "perk_a_id": "S_built_different",
+  "perk_b_id": "S_desperate",
+  "perk_a": "Built Different",
+  "perk_b": "Desperate",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Pulih sendiri lewat Desperate memicu Endurance Built Different.",
+  "mechanical_reason": "self recovery memicu Endurance",
+  "activation_condition": "setelah downed",
+  "evidence": [
+   "Built Different: Bangkit dari downed memberi Endurance; sekali per ronde bisa bangkit sendiri. Bangkit sendiri hanya sekali per ronde.",
+   "Desperate: Jika Killer menjatuhkanmu, dapat progres wiggle; setelah lama downed bisa pulih sendiri."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R075",
+  "perk_a_id": "S_built_different",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Built Different",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Bangkit sendiri lewat No Pain No Gain memicu Endurance dari Built Different ('pulih dengan cara apa pun').",
+  "mechanical_reason": "self recovery memicu Endurance",
+  "activation_condition": "saat downed",
+  "evidence": [
+   "Built Different: Bangkit dari downed memberi Endurance; sekali per ronde bisa bangkit sendiri. Bangkit sendiri hanya sekali per ronde.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R076",
+  "perk_a_id": "S_call_me_back",
+  "perk_b_id": "S_enhanced_touch",
+  "perk_a": "Call Me Back",
+  "perk_b": "Enhanced Touch",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Heal yang selesai memberi bonus langsung dan menandai target untuk Call Me Back.",
+  "mechanical_reason": "rantai dari heal",
+  "activation_condition": "setelah heal",
+  "evidence": [
+   "Call Me Back: Melihat aura survivor injured. Jika survivor yang kamu heal kena hit, kalian saling melihat aura dan heal lebih cepat.",
+   "Enhanced Touch: Survivor yang selesai kamu heal mendapat boost heal, repair, dan gerak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R077",
+  "perk_a_id": "S_call_me_back",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Call Me Back",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Call Me Back: Melihat aura survivor injured. Jika survivor yang kamu heal kena hit, kalian saling melihat aura dan heal lebih cepat.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R078",
+  "perk_a_id": "S_carpenter",
+  "perk_b_id": "S_eyes_of_heaven",
+  "perk_a": "Carpenter",
+  "perk_b": "Eyes of Heaven",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Mengetahui posisi pallet dan bisa memulihkannya.",
+  "mechanical_reason": "informasi + sumber daya",
+  "activation_condition": "chase",
+  "evidence": [
+   "Carpenter: Melihat Killer saat pallet dijatuhkan; bisa menegakkan lagi pallet yang jatuh. Cooldown berlaku untuk efek aura.",
+   "Eyes of Heaven: Melihat aura semua pallet dan window di radius."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R079",
+  "perk_a_id": "S_carpenter",
+  "perk_b_id": "S_great_collapse",
+  "perk_a": "Carpenter",
+  "perk_b": "Great Collapse",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Carpenter menegakkan pallet lagi, memberi peluang stun baru.",
+  "mechanical_reason": "membuat ulang sumber pemicu",
+  "activation_condition": "setelah pallet jatuh",
+  "evidence": [
+   "Carpenter: Melihat Killer saat pallet dijatuhkan; bisa menegakkan lagi pallet yang jatuh. Cooldown berlaku untuk efek aura.",
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R080",
+  "perk_a_id": "S_carpenter",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Carpenter",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Carpenter: Melihat Killer saat pallet dijatuhkan; bisa menegakkan lagi pallet yang jatuh. Cooldown berlaku untuk efek aura.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R081",
+  "perk_a_id": "S_debut_showcase",
+  "perk_b_id": "S_great_collapse",
+  "perk_a": "Debut Showcase",
+  "perk_b": "Great Collapse",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Stun pallet memberi speed dan membuka aura Killer ke tim.",
+  "mechanical_reason": "pemicu stun sama",
+  "activation_condition": "stun dengan pallet",
+  "evidence": [
+   "Debut Showcase: Parry, stun, atau blind membuka aura Killer ke semua survivor.",
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R082",
+  "perk_a_id": "S_debut_showcase",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Debut Showcase",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Debut Showcase: Parry, stun, atau blind membuka aura Killer ke semua survivor.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R086",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_hyperactive",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Hyperactive",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded 5/10/15% lebih cepat, jadi perk pasangannya lebih sering siap.",
+  "mechanical_reason": "pengurangan durasi Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R095",
+  "perk_a_id": "S_flowstate",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Flowstate",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Token Visual Learner dipakai saat fast vault window, pemicu yang sama.",
+  "mechanical_reason": "pemicu fast vault",
+  "activation_condition": "fast vault window",
+  "evidence": [
+   "Flowstate: Fast vault window lebih cepat.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R096",
+  "perk_a_id": "S_grab_my_hand",
+  "perk_b_id": "S_high_karma",
+  "perk_a": "Grab My Hand",
+  "perk_b": "High Karma",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu kali unspike memicu atau mengaktifkan keduanya.",
+  "mechanical_reason": "pemicu unspike sama",
+  "activation_condition": "saat unspike survivor",
+  "evidence": [
+   "Grab My Hand: Boost heal setelah unspike.",
+   "High Karma: Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R097",
+  "perk_a_id": "S_grab_my_hand",
+  "perk_b_id": "S_intense_workout",
+  "perk_a": "Grab My Hand",
+  "perk_b": "Intense Workout",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu kali unspike memicu atau mengaktifkan keduanya.",
+  "mechanical_reason": "pemicu unspike sama",
+  "activation_condition": "saat unspike survivor",
+  "evidence": [
+   "Grab My Hand: Boost heal setelah unspike.",
+   "Intense Workout: Melepas survivor dari spike lebih cepat dan memberinya speed."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R098",
+  "perk_a_id": "S_grab_my_hand",
+  "perk_b_id": "S_pacifist",
+  "perk_a": "Grab My Hand",
+  "perk_b": "Pacifist",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Bonus kecepatan heal dari kondisi berbeda; cara penjumlahannya tidak diketahui.",
+  "mechanical_reason": "stack heal tidak diketahui",
+  "activation_condition": "saat heal",
+  "evidence": [
+   "Grab My Hand: Boost heal setelah unspike.",
+   "Pacifist: Heal permanen lebih cepat, bertambah per survivor yang hilang."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R100",
+  "perk_a_id": "S_great_collapse",
+  "perk_b_id": "S_hyperactive",
+  "perk_a": "Great Collapse",
+  "perk_b": "Hyperactive",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded 5/10/15% lebih cepat, jadi perk pasangannya lebih sering siap.",
+  "mechanical_reason": "pengurangan durasi Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded.",
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R105",
+  "perk_a_id": "S_group_project",
+  "perk_b_id": "S_partners_in_crime",
+  "perk_a": "Group Project",
+  "perk_b": "Partners In Crime",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Keduanya aktif saat repair berdua.",
+  "mechanical_reason": "syarat sama",
+  "activation_condition": "repair bersama",
+  "evidence": [
+   "Group Project: Bonus repair per survivor di generator yang sama, dibagi ke semua yang repair. Tidak stack jika dipakai dua orang atau lebih.",
+   "Partners In Crime: Kerja bareng menjadikan seseorang partner: heal timbal balik lebih cepat dan saling lihat aura; partner di-spike memberi buff repair."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R106",
+  "perk_a_id": "S_group_project",
+  "perk_b_id": "S_perfectionist_planning",
+  "perk_a": "Group Project",
+  "perk_b": "Perfectionist Planning",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Planning menandai generator untuk tim; Group Project mempercepat repair bersama.",
+  "mechanical_reason": "informasi mengundang repair bersama",
+  "activation_condition": "saat repair",
+  "evidence": [
+   "Group Project: Bonus repair per survivor di generator yang sama, dibagi ke semua yang repair. Tidak stack jika dipakai dua orang atau lebih.",
+   "Perfectionist Planning: Melihat 3 generator terdekat yang belum selesai, repair-nya lebih cepat, dan auranya dibagikan."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R107",
+  "perk_a_id": "S_heads_up",
+  "perk_b_id": "S_hyperactive",
+  "perk_a": "Heads Up",
+  "perk_b": "Hyperactive",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded 5/10/15% lebih cepat, jadi perk pasangannya lebih sering siap.",
+  "mechanical_reason": "pengurangan durasi Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded.",
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R112",
+  "perk_a_id": "S_heads_up",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Heads Up",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R113",
+  "perk_a_id": "S_hearing_aid",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Hearing Aid",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Hearing Aid: Aura Killer terlihat saat ia menghancurkan pallet atau merusak generator.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R114",
+  "perk_a_id": "S_high_karma",
+  "perk_b_id": "S_intense_workout",
+  "perk_a": "High Karma",
+  "perk_b": "Intense Workout",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Satu kali unspike memicu atau mengaktifkan keduanya.",
+  "mechanical_reason": "pemicu unspike sama",
+  "activation_condition": "saat unspike survivor",
+  "evidence": [
+   "High Karma: Setelah meng-unspike orang lain, kamu bisa unspike diri sendiri saat pertama kali di-spike, lalu terkena Anti-Heal.",
+   "Intense Workout: Melepas survivor dari spike lebih cepat dan memberinya speed."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R117",
+  "perk_a_id": "S_hyperactive",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Hyperactive",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded 5/10/15% lebih cepat, jadi perk pasangannya lebih sering siap.",
+  "mechanical_reason": "pengurangan durasi Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R118",
+  "perk_a_id": "S_hyperactive",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Hyperactive",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded 5/10/15% lebih cepat, jadi perk pasangannya lebih sering siap.",
+  "mechanical_reason": "pengurangan durasi Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R119",
+  "perk_a_id": "S_hyperactive",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Hyperactive",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Hyperactive memulihkan Winded dari Time To Grow Up lebih cepat.",
+  "mechanical_reason": "pengurangan Winded",
+  "activation_condition": "setelah kena hit",
+  "evidence": [
+   "Hyperactive: Jalan lebih cepat dan pulih lebih cepat dari status negatif. Speed tidak berlaku saat crouch/sprint; status dari Killer tidak dipercepat.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R125",
+  "perk_a_id": "S_last_stand",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Last Stand",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R126",
+  "perk_a_id": "S_no_pain_no_gain",
+  "perk_b_id": "S_perseverance",
+  "perk_a": "No Pain No Gain",
+  "perk_b": "Perseverance",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Perseverance aktif saat injured, dan kamu selalu injured.",
+  "mechanical_reason": "status injured permanen",
+  "activation_condition": "sepanjang match",
+  "evidence": [
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured.",
+   "Perseverance: Saat injured repair dan aksi lain lebih cepat; mengangkat survivor memberi Invulnerability."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R127",
+  "perk_a_id": "S_no_way_back",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "No Way Back",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "No Way Back: Speed dan aura Killer saat ada window terblokir di dekatmu.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R128",
+  "perk_a_id": "S_on_my_own",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "On My Own",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "SYNERGY",
+  "explanation_indonesian": "Visual Learner memperpanjang 3 detik aura yang ditampilkan kepadamu.",
+  "mechanical_reason": "perpanjangan durasi aura",
+  "activation_condition": "saat aura tampil",
+  "evidence": [
+   "On My Own: Sebagai survivor terakhir: aura Killer dan speed awal.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R132",
+  "perk_a_id": "S_quick_recovery",
+  "perk_b_id": "S_visual_learner",
+  "perk_a": "Quick Recovery",
+  "perk_b": "Visual Learner",
+  "side": "Survivor",
+  "relationship_type": "COMPLEMENT",
+  "explanation_indonesian": "Token Visual Learner dipakai saat fast vault window, pemicu yang sama.",
+  "mechanical_reason": "pemicu fast vault",
+  "activation_condition": "fast vault window",
+  "evidence": [
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded.",
+   "Visual Learner: Aura yang ditampilkan padamu bertahan lebih lama; token dari generator selesai dipakai saat fast vault window untuk melihat Killer. Wiki tidak memberi nilai per level."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ }
+]

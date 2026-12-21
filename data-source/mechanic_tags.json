@@ -1,0 +1,387 @@
+{
+ "anti_aura": [
+  "S_snake_step",
+  "S_iron_tranquility"
+ ],
+ "anti_speed": [
+  "K_terror_spread",
+  "K_hard_swing"
+ ],
+ "anti_tunnel": [
+  "S_second_wind"
+ ],
+ "antiheal": [
+  "K_deep_wound",
+  "K_exposure_therapy",
+  "K_sloppy_mess",
+  "K_foundation_staff"
+ ],
+ "aura": [
+  "S_break_free",
+  "S_no_way_back",
+  "S_heads_up",
+  "S_against_all_odds",
+  "S_call_me_back",
+  "S_last_stand",
+  "S_nobody_left_behind",
+  "S_debut_showcase",
+  "S_eyes_of_heaven",
+  "S_hearing_aid",
+  "S_on_my_own",
+  "S_visual_learner",
+  "S_familiar_soul",
+  "S_perfectionist_planning",
+  "S_partners_in_crime",
+  "S_absolute_confidence",
+  "S_abrasive",
+  "S_bounce_back",
+  "S_carpenter",
+  "K_kings_scourge",
+  "K_trade_off",
+  "K_visceral_drive",
+  "K_cold_blooded",
+  "K_touch_of_death",
+  "K_stage_fright",
+  "K_exposure_therapy",
+  "K_all_seeing_eye",
+  "K_eyes_of_hell",
+  "K_predator",
+  "K_echo_location",
+  "K_enhanced_senses",
+  "K_next_in_line",
+  "K_piercing_reverie",
+  "K_echo_of_the_void",
+  "K_desire_for_the_living",
+  "K_split_the_pain",
+  "K_bloodhound",
+  "K_rotten_stench"
+ ],
+ "blind": [
+  "S_debut_showcase"
+ ],
+ "block": [
+  "K_containment",
+  "K_piercing_reverie"
+ ],
+ "blood": [
+  "K_deep_wound",
+  "K_sloppy_mess",
+  "K_bloodhound"
+ ],
+ "carry": [
+  "K_excitement"
+ ],
+ "chase": [
+  "S_absolute_confidence",
+  "K_murderous_acrobatics",
+  "K_silent_shadow",
+  "K_predator",
+  "K_play_with_your_food",
+  "K_enhanced_senses"
+ ],
+ "crouch": [
+  "S_snake_step"
+ ],
+ "cursed_chain": [
+  "K_trade_off",
+  "K_crackdown",
+  "K_abyssal_covenant"
+ ],
+ "early_game": [
+  "K_veiled_corruption",
+  "K_stage_fright",
+  "K_shadow_trace"
+ ],
+ "early_warning": [
+  "S_heads_up"
+ ],
+ "endgame": [
+  "S_left_behind",
+  "S_last_stand",
+  "S_nobody_left_behind",
+  "S_on_my_own"
+ ],
+ "fall": [
+  "S_perfect_landing"
+ ],
+ "generator": [
+  "S_hearing_aid",
+  "K_kings_scourge",
+  "K_trade_off",
+  "K_veiled_corruption",
+  "K_visceral_drive",
+  "K_surge_of_power",
+  "K_all_seeing_eye",
+  "K_dread_harvest",
+  "K_brutal_strength",
+  "K_terror_spread",
+  "K_echo_location",
+  "K_crackdown",
+  "K_abyssal_covenant",
+  "K_piercing_reverie",
+  "K_blood_between_worlds"
+ ],
+ "heal": [
+  "S_against_all_odds",
+  "S_call_me_back",
+  "S_born_in_blood",
+  "S_enhanced_touch",
+  "S_expensive_decor",
+  "S_last_stand",
+  "S_grab_my_hand",
+  "S_nobody_left_behind",
+  "S_pacifist",
+  "S_on_screen_fear",
+  "S_partners_in_crime"
+ ],
+ "hook": [
+  "K_diminishing_returns",
+  "K_visceral_drive",
+  "K_dread_harvest",
+  "K_excitement",
+  "K_resentment_clinger",
+  "K_shadow_trace",
+  "K_piercing_reverie",
+  "K_foundation_staff"
+ ],
+ "info": [
+  "K_echo_of_the_void",
+  "K_desire_for_the_living"
+ ],
+ "injured": [
+  "S_perseverance"
+ ],
+ "item_block": [
+  "K_sustenance",
+  "K_split_the_pain"
+ ],
+ "kick": [
+  "K_visceral_drive",
+  "K_brutal_strength",
+  "K_crackdown"
+ ],
+ "lunge": [
+  "K_resentment_clinger"
+ ],
+ "on_down": [
+  "K_cold_blooded",
+  "K_next_in_line"
+ ],
+ "on_hit": [
+  "S_time_to_grow_up",
+  "S_abrasive",
+  "K_hard_swing",
+  "K_combo_streak",
+  "K_corrupted_path",
+  "K_rotten_stench"
+ ],
+ "one_shot": [
+  "K_touch_of_death",
+  "K_exposure_therapy",
+  "K_eternal_torment"
+ ],
+ "pallet": [
+  "S_great_collapse",
+  "S_break_free",
+  "S_evasive_manoeuvre",
+  "S_eyes_of_heaven",
+  "S_hearing_aid",
+  "S_carpenter",
+  "K_eyes_of_hell",
+  "K_brutal_strength",
+  "K_eternal_torment",
+  "K_sustenance",
+  "K_desire_for_the_living"
+ ],
+ "parry": [
+  "S_debut_showcase"
+ ],
+ "passive": [
+  "S_hyperactive",
+  "S_expensive_decor",
+  "S_pacifist",
+  "S_eyes_of_heaven",
+  "S_familiar_soul",
+  "S_no_pain_no_gain"
+ ],
+ "patrol": [
+  "K_offscreen_scare"
+ ],
+ "regression": [
+  "K_kings_scourge",
+  "K_veiled_corruption",
+  "K_visceral_drive",
+  "K_surge_of_power",
+  "K_dread_harvest",
+  "K_abyssal_covenant",
+  "K_piercing_reverie",
+  "K_blood_between_worlds"
+ ],
+ "repair": [
+  "S_enhanced_touch",
+  "S_group_project",
+  "S_perfectionist_planning",
+  "S_on_screen_fear",
+  "S_partners_in_crime",
+  "S_flawless_execution",
+  "S_perseverance"
+ ],
+ "repair_slow": [
+  "K_diminishing_returns",
+  "K_trade_off",
+  "K_all_seeing_eye",
+  "K_blood_between_worlds",
+  "K_foundation_staff",
+  "K_rotten_stench"
+ ],
+ "self_heal": [
+  "S_ambitious_medic"
+ ],
+ "self_recovery": [
+  "S_built_different",
+  "S_desperate",
+  "S_no_pain_no_gain"
+ ],
+ "self_rescue": [
+  "S_high_karma"
+ ],
+ "skillcheck": [
+  "S_ambitious_medic",
+  "S_flawless_execution",
+  "K_kings_scourge",
+  "K_rotten_stench"
+ ],
+ "slow": [
+  "K_cold_blooded",
+  "K_eyes_of_hell",
+  "K_eternal_torment",
+  "K_corrupted_path",
+  "K_sustenance"
+ ],
+ "slow_killer": [
+  "S_abrasive"
+ ],
+ "solo": [
+  "S_flawless_execution"
+ ],
+ "speed": [
+  "S_time_to_grow_up",
+  "S_great_collapse",
+  "S_intense_workout",
+  "S_break_free",
+  "S_evasive_manoeuvre",
+  "S_no_way_back",
+  "S_left_behind",
+  "S_heads_up",
+  "S_hyperactive",
+  "S_perfect_landing",
+  "S_quick_recovery",
+  "S_were_stronger_together",
+  "S_born_in_blood",
+  "S_enhanced_touch",
+  "S_on_my_own",
+  "S_on_screen_fear",
+  "S_bounce_back",
+  "K_murderous_acrobatics",
+  "K_stage_fright",
+  "K_surge_of_power",
+  "K_dread_harvest",
+  "K_excitement",
+  "K_offscreen_scare",
+  "K_predator",
+  "K_play_with_your_food",
+  "K_combo_streak"
+ ],
+ "spike": [
+  "S_iron_tranquility",
+  "K_deep_wound"
+ ],
+ "status_recovery": [
+  "S_hyperactive"
+ ],
+ "stealth": [
+  "S_break_free",
+  "S_snake_step",
+  "S_no_pain_no_gain",
+  "S_iron_tranquility",
+  "K_silent_shadow",
+  "K_offscreen_scare",
+  "K_shadow_trace"
+ ],
+ "stun": [
+  "S_great_collapse",
+  "S_debut_showcase",
+  "K_eternal_torment",
+  "K_resentment_clinger",
+  "K_split_the_pain"
+ ],
+ "support": [
+  "S_intense_workout",
+  "S_against_all_odds",
+  "S_enhanced_touch",
+  "S_perseverance"
+ ],
+ "team": [
+  "S_were_stronger_together",
+  "S_call_me_back",
+  "S_born_in_blood",
+  "S_debut_showcase",
+  "S_familiar_soul",
+  "S_group_project",
+  "S_perfectionist_planning",
+  "S_partners_in_crime",
+  "S_absolute_confidence"
+ ],
+ "terror_radius": [
+  "S_on_screen_fear",
+  "K_exposure_therapy"
+ ],
+ "token": [
+  "S_visual_learner",
+  "K_diminishing_returns",
+  "K_exposure_therapy",
+  "K_play_with_your_food",
+  "K_resentment_clinger",
+  "K_crackdown",
+  "K_sustenance",
+  "K_bloodhound"
+ ],
+ "tracking": [
+  "K_bloodhound"
+ ],
+ "unspike": [
+  "S_intense_workout",
+  "S_second_wind",
+  "S_high_karma",
+  "S_grab_my_hand",
+  "S_nobody_left_behind",
+  "S_bounce_back",
+  "K_foundation_staff"
+ ],
+ "vault": [
+  "S_break_free",
+  "S_evasive_manoeuvre",
+  "S_quick_recovery",
+  "S_visual_learner",
+  "S_flowstate",
+  "K_containment",
+  "K_touch_of_death",
+  "K_murderous_acrobatics"
+ ],
+ "wiggle": [
+  "S_desperate"
+ ],
+ "window": [
+  "S_break_free",
+  "S_evasive_manoeuvre",
+  "S_no_way_back",
+  "S_quick_recovery",
+  "S_eyes_of_heaven",
+  "S_visual_learner",
+  "S_flowstate",
+  "K_containment",
+  "K_touch_of_death",
+  "K_murderous_acrobatics",
+  "K_eyes_of_hell"
+ ]
+}

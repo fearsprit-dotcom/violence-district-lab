@@ -1,0 +1,350 @@
+[
+ {
+  "killer": "The Slasher",
+  "ability": "Lake of Mist",
+  "effect": "Menghilang ke kabut: hampir transparan, Haste besar, stealth (bertahan 4 s setelah muncul).",
+  "mechanic_tags": [
+   "stealth",
+   "mobility"
+  ],
+  "status_effects": [
+   "Stealth",
+   "Haste"
+  ],
+  "perks_may_enhance": [
+   "K_offscreen_scare",
+   "K_silent_shadow"
+  ],
+  "perks_may_hinder": [],
+  "evidence_level": "THEORY",
+  "reason": "Perk stealth memperpanjang tekanan tak terlihat di luar mist.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Slasher",
+  "ability": "Pursuit",
+  "effect": "Walkspeed 125% (+4% 3 s pertama), menghancurkan pallet yang disentuh.",
+  "mechanic_tags": [
+   "chase",
+   "destruction"
+  ],
+  "status_effects": [
+   "Hindered"
+  ],
+  "perks_may_enhance": [
+   "K_brutal_strength"
+  ],
+  "perks_may_hinder": [],
+  "evidence_level": "UNVERIFIED",
+  "reason": "Pursuit menghancurkan pallet dengan sentuhan; apakah Brutal Strength berpengaruh tidak diketahui.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Slasher",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Stalker",
+  "ability": "Stalk",
+  "effect": "Mengisi gauge dengan mengintai; gerak saat stalking 12 studs/s.",
+  "mechanic_tags": [
+   "stealth",
+   "charge"
+  ],
+  "status_effects": [
+   "Stealth"
+  ],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [
+   "K_desire_for_the_living"
+  ],
+  "evidence_level": "THEORY",
+  "reason": "Membuka aura sendiri merusak mode stalker.",
+  "source_note": "Angka 12 studs/s dari patch 7 Nov 2026.",
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Stalker",
+  "ability": "Evil's Grasp",
+  "effect": "Terjang dan banting: Anti-Heal 40 s, masuk Hunt mode.",
+  "mechanic_tags": [
+   "grab",
+   "anti_heal"
+  ],
+  "status_effects": [
+   "Anti-Heal"
+  ],
+  "perks_may_enhance": [
+   "K_play_with_your_food"
+  ],
+  "perks_may_hinder": [
+   "K_exposure_therapy"
+  ],
+  "evidence_level": "THEORY",
+  "reason": "Grab tidak dihitung basic attack menurut patch; interaksi token perlu diuji.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Stalker",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Killer",
+  "ability": "Frenzy",
+  "effect": "150% speed (160/170% per hit), bisa vault pallet/window, Killer Instinct; hit ke-4 langsung down.",
+  "mechanic_tags": [
+   "chase",
+   "multi_hit"
+  ],
+  "status_effects": [],
+  "perks_may_enhance": [
+   "K_sloppy_mess",
+   "K_resentment_clinger"
+  ],
+  "perks_may_hinder": [
+   "K_combo_streak"
+  ],
+  "evidence_level": "STRONG THEORY",
+  "reason": "Combo Streak tidak bekerja dengan Frenzy (patch 30 Sep 2025).",
+  "source_note": "Cooldown tidak ditulis wiki.",
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Killer",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Hidden",
+  "ability": "Passive",
+  "effect": "Diam = tak terlihat penuh.",
+  "mechanic_tags": [
+   "stealth"
+  ],
+  "status_effects": [
+   "Translucency"
+  ],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [],
+  "evidence_level": "UNVERIFIED",
+  "reason": "Tidak ada bukti interaksi.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Hidden",
+  "ability": "Mark",
+  "effect": "Terjangan yang menandai korban 10 s untuk memulai hunt; hitbox kecil.",
+  "mechanic_tags": [
+   "lunge",
+   "info"
+  ],
+  "status_effects": [],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [
+   "K_combo_streak"
+  ],
+  "evidence_level": "STRONG THEORY",
+  "reason": "Patch 30 Sep 2025 menyebut Combo Streak tidak bekerja dengan lunge Hidden.",
+  "source_note": "Cooldown dari patch 24 Jan 2026.",
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Hidden",
+  "ability": "Leap",
+  "effect": "Melompati rintangan, pallet, vault.",
+  "mechanic_tags": [
+   "mobility"
+  ],
+  "status_effects": [],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [],
+  "evidence_level": "UNVERIFIED",
+  "reason": "Tidak ada bukti interaksi.",
+  "source_note": "Cooldown dari patch 24 Jan 2026.",
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Hidden",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Masked",
+  "ability": "Mask Up",
+  "effect": "Ganti ke mask acak; slow 48% selama 4 s saat ganti.",
+  "mechanic_tags": [
+   "transform",
+   "random"
+  ],
+  "status_effects": [],
+  "perks_may_enhance": [
+   "K_hard_swing",
+   "K_combo_streak"
+  ],
+  "perks_may_hinder": [],
+  "evidence_level": "THEORY",
+  "reason": "Keunggulan mask bersifat acak, jadi efek perk tidak selalu sejalan.",
+  "source_note": "Wiki: 'every 30 seconds for a full minute' ambigu.",
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Masked",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Abysswalker",
+  "ability": "Dark Severance",
+  "effect": "Tebasan horizontal multi-target; break pallet yang ditabrak jika tidak kena survivor.",
+  "mechanic_tags": [
+   "melee_area"
+  ],
+  "status_effects": [],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [
+   "K_combo_streak"
+  ],
+  "evidence_level": "STRONG THEORY",
+  "reason": "Patch 30 Sep 2025 menyebut Combo Streak tidak bekerja dengan slash.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Abysswalker",
+  "ability": "Abyssal Burst",
+  "effect": "Gelombang seluruh map: aura dan slow 40% 5 s.",
+  "mechanic_tags": [
+   "global_slow",
+   "info"
+  ],
+  "status_effects": [
+   "Hindered",
+   "Exposure"
+  ],
+  "perks_may_enhance": [
+   "K_predator"
+  ],
+  "perks_may_hinder": [],
+  "evidence_level": "THEORY",
+  "reason": "Burst membuka aura yang bisa memicu Predator.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Abysswalker",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Veil",
+  "ability": "Pierced Vow",
+  "effect": "Lempar tombak; headshot slow 30% 1 s. Maks 2 tombak, isi ulang 15 s.",
+  "mechanic_tags": [
+   "ranged"
+  ],
+  "status_effects": [
+   "Hindered"
+  ],
+  "perks_may_enhance": [
+   "K_blood_between_worlds"
+  ],
+  "perks_may_hinder": [
+   "K_touch_of_death",
+   "K_exposure_therapy"
+  ],
+  "evidence_level": "STRONG THEORY",
+  "reason": "Tombak tidak bisa one-shot survivor Vulnerable (patch 14 Nov 2025); Blood Between Worlds terpicu damage apa pun.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Veil",
+  "ability": "Through the Veil",
+  "effect": "Tombak menembus dinding.",
+  "mechanic_tags": [
+   "ranged",
+   "wall_bypass"
+  ],
+  "status_effects": [],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [],
+  "evidence_level": "UNVERIFIED",
+  "reason": "Tidak ada bukti interaksi tambahan.",
+  "source_note": "Bagian Skills menyebut 30 s; patch 24 Okt 2026 menyebut 45 s.",
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Veil",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Cure",
+  "ability": "Elucidation",
+  "effect": "Lempar flask: awan Pestilence slow hingga 35%; tiap terinfeksi +5% speed break/vault.",
+  "mechanic_tags": [
+   "zoning",
+   "slow"
+  ],
+  "status_effects": [
+   "Pestilence",
+   "Hindered"
+  ],
+  "perks_may_enhance": [
+   "K_desire_for_the_living"
+  ],
+  "perks_may_hinder": [],
+  "evidence_level": "THEORY",
+  "reason": "Pestilence memberi boost break/vault; apakah dihitung 'speed boost' belum diketahui.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Cure",
+  "ability": "I Am The Cure",
+  "effect": "Suntik survivor downed/mayat; membuat SCP-049-2 (maks 4). Suntikan: -4% gerak (sebelum spike 1) atau -6% repair; 2 suntikan bisa mengubah korban.",
+  "mechanic_tags": [
+   "minion",
+   "hook_alternative"
+  ],
+  "status_effects": [
+   "Hindered",
+   "Pestilence"
+  ],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [
+   "K_sustenance",
+   "K_piercing_reverie"
+  ],
+  "evidence_level": "THEORY",
+  "reason": "Mengubah korban tanpa spike bisa mengurangi pemicu berbasis spike.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Cure",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Butcher",
+  "ability": "Your Heart Is Mine",
+  "effect": "Rantai menjerat dan menarik (hingga 3x).",
+  "mechanic_tags": [
+   "tether",
+   "pull"
+  ],
+  "status_effects": [
+   "Silenced"
+  ],
+  "perks_may_enhance": [],
+  "perks_may_hinder": [],
+  "evidence_level": "UNVERIFIED",
+  "reason": "Tidak ada bukti interaksi tambahan.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+  "requires_in_game_testing": true
+ },
+ {
+  "killer": "The Butcher",
+  "ability": "Tendons",
+  "effect": "Jebakan baja: injured, tertahan, terbuka. Maks 2.",
+  "mechanic_tags": [
+   "trap"
+  ],
+  "status_effects": [
+   "Exposure"
+  ],
+  "perks_may_enhance": [
+   "K_predator",
+   "K_bloodhound"
+  ],
+  "perks_may_hinder": [],
+  "evidence_level": "THEORY",
+  "reason": "Jebakan melukai dan membuka survivor: mengisi target Bloodhound dan bisa memicu Predator.",
+  "source_note": null,
+  "source_url": "https://violencedistrict.fandom.com/wiki/The_Butcher",
+  "requires_in_game_testing": true
+ }
+]

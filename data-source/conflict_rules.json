@@ -1,0 +1,750 @@
+[
+ {
+  "rule_id": "R047",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_break_free",
+  "perk_a": "Abrasive",
+  "perk_b": "Break Free",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R049",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_evasive_manoeuvre",
+  "perk_a": "Abrasive",
+  "perk_b": "Evasive Manoeuvre",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R050",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_great_collapse",
+  "perk_a": "Abrasive",
+  "perk_b": "Great Collapse",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R051",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_heads_up",
+  "perk_a": "Abrasive",
+  "perk_b": "Heads Up",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R052",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_last_stand",
+  "perk_a": "Abrasive",
+  "perk_b": "Last Stand",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R053",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Abrasive",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R054",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Abrasive",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R056",
+  "perk_a_id": "S_abrasive",
+  "perk_b_id": "S_time_to_grow_up",
+  "perk_a": "Abrasive",
+  "perk_b": "Time To Grow Up",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Abrasive tidak bekerja saat Winded, dan perk pasangannya memberi Winded.",
+  "mechanical_reason": "Winded mematikan Abrasive",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Abrasive: Saat kena hit: aura Killer terbuka ke semua dan Killer diperlambat. Tidak aktif saat Winded; slow dua kali lebih lama jika kena hit saat invulnerable.",
+   "Time To Grow Up: Menambah speed boost setelah terkena hit. Saat tidak Winded, durasinya juga bertambah lalu kamu terkena Winded. Tambahan speed tetap berlaku saat Winded; tambahan durasi tidak."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R060",
+  "perk_a_id": "S_ambitious_medic",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Ambitious Medic",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "No Pain No Gain membuatmu permanen injured, sedangkan Ambitious Medic berguna untuk memulihkan injured.",
+  "mechanical_reason": "permanen injured",
+  "activation_condition": "sepanjang match",
+  "evidence": [
+   "Ambitious Medic: Saat injured, great skill check memulihkan progres self-heal; skill check lebih sering muncul. Perlambatan hanya jika kedua survivor memakai perk ini. Sekitar 9-10 great check untuk full.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R064",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_evasive_manoeuvre",
+  "perk_a": "Break Free",
+  "perk_b": "Evasive Manoeuvre",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R065",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_great_collapse",
+  "perk_a": "Break Free",
+  "perk_b": "Great Collapse",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R066",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_heads_up",
+  "perk_a": "Break Free",
+  "perk_b": "Heads Up",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R068",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_last_stand",
+  "perk_a": "Break Free",
+  "perk_b": "Last Stand",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang. Last Stand memberi Winded tanpa batas.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R070",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Break Free",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R071",
+  "perk_a_id": "S_break_free",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Break Free",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Break Free: Menyembunyikan jejak darah setelah fast vault saat injured. Lolos dari chase membuka aura Killer dan semua Survivor serta memberi 10% speed. Tidak bisa aktif saat Winded. Wiki tidak jelas efek mana yang terkena cooldown.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R084",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_great_collapse",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Great Collapse",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R085",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_heads_up",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Heads Up",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R087",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_last_stand",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Last Stand",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang. Last Stand memberi Winded tanpa batas.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R088",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R089",
+  "perk_a_id": "S_evasive_manoeuvre",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Evasive Manoeuvre",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Evasive Manoeuvre: Vault pertama mengaktifkan perk 15 detik; vault berikutnya lebih cepat dan memberi speed.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R092",
+  "perk_a_id": "S_expensive_decor",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Expensive Decor",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Bonus di-heal hampir tidak terpakai jika permanen injured.",
+  "mechanical_reason": "permanen injured",
+  "activation_condition": "sepanjang match",
+  "evidence": [
+   "Expensive Decor: Heal dari survivor lain lebih cepat; tiap kali kena spike, separuh bonus diganti bonus heal 10% yang menumpuk. Kalimat wiki ambigu; perlu cek in-game.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "sedang",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R093",
+  "perk_a_id": "S_flawless_execution",
+  "perk_b_id": "S_group_project",
+  "perk_a": "Flawless Execution",
+  "perk_b": "Group Project",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Flawless butuh repair sendirian; Group Project butuh teman di generator yang sama.",
+  "mechanical_reason": "syarat aktivasi saling meniadakan",
+  "activation_condition": "saat repair",
+  "evidence": [
+   "Flawless Execution: Great skill check beruntun saat repair sendirian menumpuk bonus, tapi skill check makin cepat. Hilang jika miss.",
+   "Group Project: Bonus repair per survivor di generator yang sama, dibagi ke semua yang repair. Tidak stack jika dipakai dua orang atau lebih."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R094",
+  "perk_a_id": "S_flawless_execution",
+  "perk_b_id": "S_partners_in_crime",
+  "perk_a": "Flawless Execution",
+  "perk_b": "Partners In Crime",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Flawless butuh sendirian; Partners butuh repair berdua untuk aktif.",
+  "mechanical_reason": "syarat aktivasi saling meniadakan",
+  "activation_condition": "saat repair",
+  "evidence": [
+   "Flawless Execution: Great skill check beruntun saat repair sendirian menumpuk bonus, tapi skill check makin cepat. Hilang jika miss.",
+   "Partners In Crime: Kerja bareng menjadikan seseorang partner: heal timbal balik lebih cepat dan saling lihat aura; partner di-spike memberi buff repair."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R099",
+  "perk_a_id": "S_great_collapse",
+  "perk_b_id": "S_heads_up",
+  "perk_a": "Great Collapse",
+  "perk_b": "Heads Up",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded.",
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R101",
+  "perk_a_id": "S_great_collapse",
+  "perk_b_id": "S_last_stand",
+  "perk_a": "Great Collapse",
+  "perk_b": "Last Stand",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang. Last Stand memberi Winded tanpa batas.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded.",
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R102",
+  "perk_a_id": "S_great_collapse",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Great Collapse",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R103",
+  "perk_a_id": "S_great_collapse",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Great Collapse",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Great Collapse: Speed boost setelah men-stun Killer dengan pallet. Tidak aktif saat Winded.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R108",
+  "perk_a_id": "S_heads_up",
+  "perk_b_id": "S_last_stand",
+  "perk_a": "Heads Up",
+  "perk_b": "Last Stand",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang. Last Stand memberi Winded tanpa batas.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded.",
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R109",
+  "perk_a_id": "S_heads_up",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Heads Up",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R110",
+  "perk_a_id": "S_heads_up",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Heads Up",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Heads Up: Bunyi peringatan, aura Killer, dan speed saat Killer mendekat. Sekali per chase; tidak aktif saat Winded.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R121",
+  "perk_a_id": "S_last_stand",
+  "perk_b_id": "S_no_pain_no_gain",
+  "perk_a": "Last Stand",
+  "perk_b": "No Pain No Gain",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Last Stand memulihkan health state, No Pain No Gain membuat permanen injured. Prioritas keduanya tidak ditulis.",
+  "mechanical_reason": "dua efek berlawanan",
+  "activation_condition": "endgame",
+  "evidence": [
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded.",
+   "No Pain No Gain: Permanen injured, bisa pulih sendiri dari downed, tanpa genangan darah. Selalu injured."
+  ],
+  "evidence_level": "THEORY",
+  "confidence": "rendah",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R122",
+  "perk_a_id": "S_last_stand",
+  "perk_b_id": "S_perfect_landing",
+  "perk_a": "Last Stand",
+  "perk_b": "Perfect Landing",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang. Last Stand memberi Winded tanpa batas.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded.",
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R123",
+  "perk_a_id": "S_last_stand",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Last Stand",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang. Last Stand memberi Winded tanpa batas.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Last Stand: Saat gate bertenaga, pulih satu health state dan melihat aura Killer. Menyebabkan Winded tanpa batas; bisa gagal aktif jika sudah Winded.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "STRONG THEORY",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ },
+ {
+  "rule_id": "R129",
+  "perk_a_id": "S_perfect_landing",
+  "perk_b_id": "S_quick_recovery",
+  "perk_a": "Perfect Landing",
+  "perk_b": "Quick Recovery",
+  "side": "Survivor",
+  "relationship_type": "CONFLICT",
+  "explanation_indonesian": "Keduanya memakai Winded. Setelah salah satu aktif, yang lain terkunci sampai Winded hilang.",
+  "mechanical_reason": "saling mengunci lewat Winded",
+  "activation_condition": "selama Winded",
+  "evidence": [
+   "Perfect Landing: Setelah jatuh dari ketinggian, pulih lebih cepat dan dapat speed. Tidak aktif saat Winded.",
+   "Quick Recovery: Speed besar setelah fast/medium vault window. Tidak aktif saat Winded."
+  ],
+  "evidence_level": "VERIFIED",
+  "confidence": "tinggi",
+  "source_urls": [
+   "https://violencedistrict.fandom.com/wiki/Perks"
+  ],
+  "requires_in_game_testing": true
+ }
+]

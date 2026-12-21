@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@theme { --color-ink: #000000; --color-panel: #141316; --color-raised: #1e1c21; --font-display: "Inter", system-ui, sans-serif; --font-hand: "Inter", system-ui, sans-serif; --font-sans: "Inter", system-ui, sans-serif; }
+html { background: #0a090a; color: #f1eded; color-scheme: dark; -webkit-text-size-adjust: 100%; }
+/* pseudo-element, karena background-attachment: fixed tidak jalan di iOS Safari */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("/splatter.jpg") center / cover; }
+body { overflow-x: clip; }
+@font-face { font-family: "Inter"; src: url("../assets/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+/* Jarak antarhuruf rapat; teks sangat kecil dibuat sedikit lebih longgar agar tetap terbaca. */
+body { letter-spacing: -0.02em; }
+input, select, button { letter-spacing: inherit; }
+.font-display { font-weight: 800; letter-spacing: -0.035em; }
+.font-hand { font-weight: 700; letter-spacing: -0.02em !important; }
+.tile span, .slot span, .tab, .tag { letter-spacing: -0.01em; }
+@layer components {
+  .win { @apply overflow-hidden rounded-2xl border-[3px] border-ink bg-panel ring-2 ring-[#4a1216]; }
+  .winbar { @apply flex items-center justify-between gap-2 border-b-[3px] border-ink bg-[#33080c] px-3 py-1.5; }
+  .winbar h2 { @apply min-w-0 break-words font-hand text-lg font-bold uppercase; }
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-xl border-[3px] border-ink bg-[#2a2a30] px-4 font-bold ring-1 ring-neutral-600 active:translate-y-0.5 disabled:opacity-40; }
+  .btn-red { background: #8f0f16; }
+  .field { @apply min-h-12 rounded-xl border-[3px] border-ink bg-raised px-3 text-base ring-1 ring-neutral-600; }
+  .field-l { @apply flex flex-col gap-1 text-sm font-bold lg:flex-row lg:items-center lg:gap-2; }
+  .card { @apply flex min-w-0 cursor-pointer flex-col justify-between rounded-2xl border-[3px] border-ink bg-panel p-3 text-left ring-2 ring-[#4a1216] transition-transform hover:-translate-y-1 hover:ring-[#b3141c]; }
+  .card-sm { @apply rounded-xl border-2 p-1.5 ring-1; }
+  .card-sm .portrait { @apply rounded-xl border-2 p-1; }
+  .card-sm .tag { @apply px-1.5 py-0 text-[10px]; }
+  .builder { @apply sticky top-[env(safe-area-inset-top)] z-10 overflow-visible p-2; }
+  .slot { @apply relative min-w-0 rounded-xl border-2 border-dashed border-neutral-600 bg-raised text-center; }
+  .slot-on { @apply border-solid border-[#e0242d]; }
+  .slot-act { @apply absolute top-0 flex size-8 cursor-pointer items-center justify-center text-neutral-300; }
+  .tile { @apply relative flex min-w-0 cursor-pointer flex-col items-center gap-1 rounded-xl border-2 border-ink bg-panel p-1 text-center ring-1 ring-[#4a1216]; }
+  .tile-on { @apply bg-[#6d0a10] ring-2 ring-[#e0242d]; }
+  .tile-mark { @apply absolute right-0.5 top-0.5 flex size-5 items-center justify-center rounded-full text-xs font-bold text-white; }
+  /* Ikon perk Survivor diseragamkan merah; hapus aturan ini untuk warna asli. */
+  .art-red { filter: grayscale(1) brightness(0.9) sepia(1) hue-rotate(-50deg) saturate(6) contrast(1.15); }
+  .card-red { background: linear-gradient(120deg, #7d0b12, #2a0507); }
+  .portrait { @apply inline-flex items-center justify-center rounded-2xl border-[3px] border-ink bg-[#08070a] p-2 ring-1 ring-[#5a161b]; }
+  .art { object-fit: contain; }
+  .tag { @apply inline-block rounded-full border-2 border-ink px-2 py-0.5 text-xs font-bold ring-1 ring-neutral-600; }
+  .glyph { @apply inline-flex shrink-0 items-center justify-center rounded-full; }
+  .facts { @apply mt-4 grid gap-x-4 text-sm sm:grid-cols-[10rem_1fr]; }
+  .facts dt { @apply mt-2 font-bold text-[#ff8a8f]; }
+  .facts dd { @apply min-w-0 break-words sm:mt-2; }
+  .side { @apply flex min-h-12 items-center gap-3 rounded-xl px-3 font-bold text-neutral-200 hover:bg-neutral-800; }
+  .side.active { @apply bg-[#8f0f16] text-white; }
+  .bottom { @apply fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t-[3px] border-[#4a1216] bg-[#0d0c0e] pb-[env(safe-area-inset-bottom)] lg:hidden; }
+  .tab { @apply flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-bold; }
+  .tab.active { @apply bg-[#8f0f16]; }
+  .sheet { @apply m-0 mt-auto w-full max-w-none max-h-[88dvh] overflow-hidden rounded-t-2xl border-[3px] border-[#5a161b] bg-panel p-0 text-neutral-100 backdrop:bg-black/80 sm:m-auto sm:max-w-2xl sm:rounded-2xl; }
+}
+aside { background: #0d0c0ee6; }
+@media (max-height: 640px) { .builder { position: static; } }
+@media (max-height: 500px) { .bottom { position: static; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

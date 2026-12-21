@@ -1,0 +1,294 @@
+[
+ {
+  "name": "Winded",
+  "description_indonesian": "Kelelahan",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Dipakai setelah perk tertentu aktif; Terror Spread dan Hard Swing",
+  "how_removed": "Habis waktu",
+  "duration": "30-70 s; Last Stand tanpa batas",
+  "effect_on_player": "Perk yang memberi Winded tidak bisa dipakai",
+  "perks_applying": [
+   "Great Collapse",
+   "Break Free",
+   "Evasive Manoeuvre",
+   "Heads Up",
+   "Perfect Landing",
+   "Quick Recovery",
+   "Time To Grow Up",
+   "Last Stand",
+   "Terror Spread",
+   "Hard Swing"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": [
+   "Hyperactive"
+  ],
+  "note": "Aturan conflict Winded bertumpu pada definisi halaman Status effects."
+ },
+ {
+  "name": "Haste",
+  "description_indonesian": "Gerak lebih cepat",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Perk, ability, item",
+  "how_removed": "unknown",
+  "duration": "tergantung sumber",
+  "effect_on_player": "Speed naik",
+  "perks_applying": [
+   "Time To Grow Up",
+   "Great Collapse",
+   "Intense Workout",
+   "Break Free",
+   "Evasive Manoeuvre",
+   "No Way Back",
+   "Left Behind",
+   "Heads Up",
+   "Perfect Landing",
+   "Quick Recovery",
+   "We're Stronger Together",
+   "Born In Blood",
+   "Enhanced Touch",
+   "On My Own",
+   "On Screen Fear",
+   "Bounce Back",
+   "Murderous Acrobatics",
+   "Stage Fright",
+   "Surge of Power",
+   "Dread Harvest",
+   "Excitement",
+   "Offscreen Scare",
+   "Predator",
+   "Play With Your Food",
+   "Combo Streak"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Hindered",
+  "description_indonesian": "Gerak melambat",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Perk, ability, Holy Water",
+  "how_removed": "Habis waktu",
+  "duration": "tergantung sumber",
+  "effect_on_player": "Speed turun",
+  "perks_applying": [
+   "Abrasive",
+   "Cold Blooded",
+   "Eyes of Hell",
+   "Eternal Torment",
+   "Corrupted Path",
+   "Sustenance"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": [
+   "Hyperactive (hanya yang bukan dari Killer)"
+  ]
+ },
+ {
+  "name": "Exposure",
+  "description_indonesian": "Aura terlihat",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Perk, ability, item",
+  "how_removed": "Habis waktu / anti-aura",
+  "duration": "tergantung sumber",
+  "effect_on_player": "Posisi diketahui lawan",
+  "perks_applying": [
+   "Break Free",
+   "No Way Back",
+   "Heads Up",
+   "Against All Odds",
+   "Call Me Back",
+   "Last Stand",
+   "Nobody Left Behind",
+   "Debut Showcase",
+   "Eyes of Heaven",
+   "Hearing Aid",
+   "On My Own",
+   "Visual Learner",
+   "Familiar Soul",
+   "Perfectionist Planning",
+   "Partners In Crime",
+   "Absolute Confidence",
+   "Abrasive",
+   "Bounce Back",
+   "Carpenter",
+   "King's Scourge",
+   "Trade Off",
+   "Visceral Drive",
+   "Cold Blooded",
+   "Touch Of Death",
+   "Stage Fright",
+   "Exposure Therapy",
+   "All Seeing Eye",
+   "Eyes of Hell",
+   "Predator",
+   "Echo Location",
+   "Enhanced Senses",
+   "Next In Line",
+   "Piercing Reverie",
+   "Echo Of The Void",
+   "Desire For The Living",
+   "Split The Pain",
+   "Bloodhound",
+   "Rotten Stench"
+  ],
+  "perks_requiring": [
+   "Stage Fright",
+   "Predator",
+   "Desire For The Living"
+  ],
+  "perks_removing_or_modifying": [
+   "Snake Step",
+   "Iron Tranquility",
+   "Visual Learner"
+  ]
+ },
+ {
+  "name": "Stealth",
+  "description_indonesian": "Intent radius dan aura Killer tersembunyi (Undetectable)",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Perk Killer, ability",
+  "how_removed": "unknown",
+  "duration": "tergantung sumber",
+  "effect_on_player": "Killer sulit dideteksi; tidak menembus Eyes of Heaven; Motion Tracker menembusnya",
+  "perks_applying": [
+   "Silent Shadow",
+   "Offscreen Scare",
+   "Shadow Trace"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Translucency",
+  "description_indonesian": "Transparan/tak terlihat",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "The Slasher (Lake of Mist), The Hidden (diam)",
+  "how_removed": "unknown",
+  "duration": "13 s untuk Lake of Mist",
+  "effect_on_player": "Sulit dilihat",
+  "perks_applying": [],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Anti-Heal",
+  "description_indonesian": "Tidak bisa di-heal",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "High Karma, Deep Wound, Evil's Grasp, Twist of Fate macet",
+  "how_removed": "Habis waktu; cara lain unknown",
+  "duration": "20-110 s",
+  "effect_on_player": "Heal tidak bisa",
+  "perks_applying": [
+   "High Karma",
+   "Deep Wound"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Vulnerable",
+  "description_indonesian": "Satu hit langsung down",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "King's Scourge, Touch Of Death, Exposure Therapy, Eternal Torment",
+  "how_removed": "Habis waktu",
+  "duration": "5-30 s, bisa lebih untuk Exposure Therapy",
+  "effect_on_player": "Down dalam satu hit (tombak Veil tidak)",
+  "perks_applying": [
+   "King's Scourge",
+   "Touch Of Death",
+   "Exposure Therapy",
+   "Eternal Torment"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Butchered",
+  "description_indonesian": "Darah lebih deras, heal lambat",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Sloppy Mess",
+  "how_removed": "unknown",
+  "duration": "unknown",
+  "effect_on_player": "Heal lambat 15/20/25% (halaman status: 25/30/35%)",
+  "perks_applying": [
+   "Sloppy Mess"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Corrupted",
+  "description_indonesian": "Meninggalkan jejak korupsi",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Corrupted Path",
+  "how_removed": "unknown",
+  "duration": "20/25/30 s",
+  "effect_on_player": "Jejak memperlambat 7%",
+  "perks_applying": [
+   "Corrupted Path"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Endurance",
+  "description_indonesian": "Kebal serangan Killer",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Built Different",
+  "how_removed": "Habis waktu",
+  "duration": "6/7/8 s; diperpanjang Second Wind",
+  "effect_on_player": "Tidak bisa dilukai",
+  "perks_applying": [
+   "Built Different",
+   "Perseverance"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": [
+   "Second Wind",
+   "Abrasive (slow ganda saat invulnerable)"
+  ],
+  "note": "Menyamakan Endurance, invulnerable, dan Invulnerability (Perseverance) adalah asumsi proyek."
+ },
+ {
+  "name": "Silenced",
+  "description_indonesian": "Tidak bisa memakai item",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Sustenance, Split The Pain, Your Heart Is Mine",
+  "how_removed": "Habis waktu / bebas dari rantai",
+  "duration": "10-35 s",
+  "effect_on_player": "Item terkunci; dengan Split The Pain recharge item berhenti",
+  "perks_applying": [
+   "Sustenance",
+   "Split The Pain"
+  ],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ },
+ {
+  "name": "Fatigue",
+  "description_indonesian": "Lelah setelah aksi (Frenzy, setelah unspike)",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Frenzy; setelah di-unspike",
+  "how_removed": "Habis waktu",
+  "duration": "Frenzy 2,5 s; unspike unknown",
+  "effect_on_player": "Melambat",
+  "perks_applying": [],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": [
+   "Second Wind"
+  ]
+ },
+ {
+  "name": "Pestilence",
+  "description_indonesian": "Infeksi The Cure",
+  "source_url": "https://violencedistrict.fandom.com/wiki/Status_effects",
+  "how_applied": "Elucidation, SCP-049-2",
+  "how_removed": "Otomatis setelah 90 s",
+  "duration": "90 s",
+  "effect_on_player": "Memberi The Cure bonus speed break/vault",
+  "perks_applying": [],
+  "perks_requiring": [],
+  "perks_removing_or_modifying": []
+ }
+]
