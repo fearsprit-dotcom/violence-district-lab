@@ -1,6 +1,6 @@
 # vd-deck-roblox
 
-VD Deck: Violence District Perk Intelligence & Build Analyzer. Situs penggemar tidak resmi.
+VD Lab: Violence District Perk Intelligence & Build Analyzer. Situs penggemar tidak resmi.
 
 ## Menjalankan
     npm ci

@@ -9,7 +9,7 @@ export default defineConfig({
     registerType: 'autoUpdate',
     includeAssets: ['apple-touch-icon.png'],
     manifest: {
-      name: 'VD Deck', short_name: 'VD Deck', lang: 'id',
+      name: 'VD Lab', short_name: 'VD Lab', lang: 'id',
       description: 'Violence District Perk Intelligence & Build Analyzer.',
       display: 'standalone', theme_color: '#111111', background_color: '#111111',
       icons: [

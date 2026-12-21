@@ -15,7 +15,7 @@ export function AppLayout() {
   return (
     <div className="min-h-dvh lg:pl-52">
       <aside className="fixed inset-y-0 left-0 hidden w-52 flex-col gap-2 border-r border-line bg-[#0d0b0cf2] p-3 lg:flex">
-        <div className="mb-3 px-3 py-2 font-display text-2xl text-white">VD <span className="text-accent-soft">Deck</span></div>
+        <div className="mb-3 px-3 py-2 font-display text-2xl text-white">VD <span className="text-accent-soft">Lab</span></div>
         <nav className="flex flex-col gap-1">{NAV.map(n => link(n, 'side'))}</nav>
       </aside>
       <main className="mx-auto max-w-[1600px] px-[max(1rem,env(safe-area-inset-left))] pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(6rem+env(safe-area-inset-bottom))] lg:p-6">

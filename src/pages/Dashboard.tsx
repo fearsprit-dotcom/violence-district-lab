@@ -11,7 +11,7 @@ export function Dashboard() {
   const top = Object.entries(p.reduce<Record<string, number>>((m, x) => ({ ...m, [x.category]: (m[x.category] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]).slice(0, 5)
   const stats = [['Perk', p.length, '/perks'], ['Perk Survivor', side('Survivor'), '/perks'], ['Perk Killer', side('Killer'), '/perks'], ['Aturan pasangan', rules.data.length, '/mechanics']] as const
   return (<>
-    <Title sub="Violence District Perk Intelligence & Build Analyzer.">VD Deck</Title>
+    <Title sub="Violence District Perk Intelligence & Build Analyzer.">VD Lab</Title>
     <Link to="/lab" className="card card-red mb-3"><b className="font-display text-2xl uppercase">Buka Build Lab →</b><span>Cek apakah tiga perk cocok dipakai bersama, beserta alasannya.</span></Link>
     <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">{stats.map(([n, v, to]) =>
       <Link key={n} to={to} className="card"><b className="font-display text-4xl">{v}</b><span className="font-bold">{n}</span></Link>)}</div>

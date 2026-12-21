@@ -56,15 +56,3 @@ export function Radar({ perks, side, extra = [] }: { perks: Perk[]; side: Side; 
     </svg>
   )
 }
-/** Ringkasan bergaya legenda: nama + garis pendek berwarna. */
-export function Stats({ items }: { items: [string, number, number, string][] }) {
-  return (
-    <dl className="grid grid-cols-4 gap-2">
-      {items.map(([name, value, max, color]) => <div key={name}>
-        <dt className="truncate text-xs font-semibold text-neutral-300">{name}</dt>
-        <dd className="font-display text-lg leading-tight tabular-nums">{value}/{max}</dd>
-        <div className="h-1 overflow-hidden rounded-full bg-line"><div className="h-full rounded-full" style={{ width: `${max ? value / max * 100 : 0}%`, background: color }} /></div>
-      </div>)}
-    </dl>
-  )
-}

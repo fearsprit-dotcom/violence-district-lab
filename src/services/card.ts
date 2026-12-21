@@ -36,7 +36,7 @@ export async function shareCard(perks: Perk[], verdict: string, gear?: string): 
     x.fillStyle = '#fff'; x.font = '700 58px "Space Grotesk"'; x.fillText(p.name, 350, y + 150, 640)
   }
   const site = location.host + location.pathname.replace(/\/$/, '')
-  x.fillStyle = '#fff'; x.font = '700 44px "Space Grotesk"'; x.fillText('Racik punyamu di VD Deck', 80, 1250)
+  x.fillStyle = '#fff'; x.font = '700 44px "Space Grotesk"'; x.fillText('Racik punyamu di VD Lab', 80, 1250)
   x.fillStyle = '#b9aeb2'; x.font = '500 30px Inter'; x.fillText(site, 80, 1300, 920)
 
   const blob = await new Promise<Blob | null>(done => c.toBlob(done, 'image/png'))

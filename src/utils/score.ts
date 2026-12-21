@@ -46,3 +46,12 @@ export function score(result: ReturnType<typeof analyze>, chosen: Perk[], gear?:
   const fit = Math.round(links.reduce((s, l) => s + KIND[l.kind][1], 0) / links.length * 100)
   return { links, total: Math.round((coverage + fit) / 2), coverage, fit }
 }
+
+/** Dua penyumbang nilai untuk bar terpotong; masing-masing setengah dari total. */
+export const scoreParts = ({ fit, coverage, total }: { fit: number; coverage: number; total?: number }) => {
+  const first = total === undefined ? 0 : Math.round(fit / 2)
+  return [
+    { name: `Kecocokan ${total === undefined ? '' : fit}`.trim(), value: first, color: '#4fb3ec' },
+    { name: `Cakupan fungsi ${total === undefined ? '' : coverage}`.trim(), value: total === undefined ? 0 : total - first, color: '#8b86f7' },
+  ]
+}

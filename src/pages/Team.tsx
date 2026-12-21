@@ -8,12 +8,14 @@ import { items } from '../utils/gear'
 import { score } from '../utils/score'
 import { ROLES, roleBuild } from '../utils/roles'
 import { share } from '../services/share'
+import { COLOR, ScoreCard, StatRow } from '../components/ScoreCard'
 import { Art } from '../components/Art'
 import { State, Title } from '../components/ui'
 
 // Ranked maks 4 Survivor (4 peran pertama = tim inti), main biasa 5 (orang ke-5 penambah sinergi).
 const DEFAULT = ['repair', 'rescue', 'healer', 'scout', 'runner']
 const CORE = DEFAULT.slice(0, 4), BONUS = 10
+const PLAYER = [COLOR.yellow, COLOR.blue, COLOR.purple, COLOR.green, COLOR.red]
 
 export function Team() {
   const perks = useData<Perk[]>('perks'), rules = useData<Rule[]>('rules'), mech = useData<{ items: Item[] }>('mechanics')
@@ -47,6 +49,11 @@ export function Team() {
   const fifth = !ranked && team[4].perks.length > 0 && !team.slice(0, 4).some(m => m.perks.length && m.role.id === team[4].role.id)
   const average = core.length ? Math.min(100, Math.round(core.reduce((s, v) => s + v!, 0) / core.length) + (fifth ? BONUS : 0)) : 0
   const missing = ROLES.filter(r => CORE.includes(r.id) && !covered.has(r.id))
+  // Potongan bar = sumbangan tiap pemain inti ke rata-rata, ditambah bonus pemain ke-5.
+  const sum = core.reduce((s, v) => s + v!, 0)
+  const base = average - (fifth ? BONUS : 0)
+  const parts = team.slice(0, 4).map((m, i) => ({ name: m.role.name, color: PLAYER[i], value: sum ? (scores[i] ?? 0) / sum * base : 0 }))
+  if (fifth) parts.push({ name: `${team[4].role.name} (ke-5)`, color: PLAYER[4], value: BONUS })
 
   return (<>
     <Title sub="Tiap orang punya peran sendiri. Pilih peran, build-nya langsung dibuat.">Racik tim</Title>
@@ -59,12 +66,8 @@ export function Team() {
       <button className="btn" disabled={!filled.length} onClick={async () => setMsg(await share())}><Link2 size={18} aria-hidden />Bagikan tim</button>
     </div>
     <p className="mb-2 text-sm empty:hidden" role="status">{msg}</p>
-    {!!filled.length && <div className="mb-3 rounded-xl border border-line bg-panel p-3 text-sm">
-      <p><b>{missing.length ? `Tim inti belum lengkap: ${missing.map(r => r.name).join(', ')}.` : 'Tim inti lengkap.'}</b> {fifth ? `Pemain ke-5 (${team[4].role.name}) menambah sinergi +${BONUS}.` : ''}</p>
-      <span className="mt-2 block h-2 overflow-hidden rounded-full bg-line" role="progressbar" aria-label="Sinergi tim" aria-valuemin={0} aria-valuemax={100} aria-valuenow={average}>
-        <span className="block h-full rounded-full bg-accent" style={{ width: `${average}%` }} /></span>
-      <span className="mt-1 flex justify-between text-[11px] text-neutral-400"><span>Kurang bersinergi</span><span>Sangat bersinergi</span></span>
-    </div>}
+    {!!filled.length && <ScoreCard className="mb-3" label="Sinergi tim" total={average} delta={fifth ? BONUS : 0} deltaNote="pemain ke-5"
+      title={missing.length ? `Tim inti belum lengkap: ${missing.map(r => r.name).join(', ')}` : 'Tim inti lengkap'} parts={parts} />}
     <ol className="grid gap-3 md:grid-cols-2 2xl:grid-cols-3">
       {team.map((m, i) => (
         <li key={i} className="rounded-2xl border border-line bg-panel p-3">
@@ -78,6 +81,7 @@ export function Team() {
               .map(x => x && <div key={x.key} className="min-w-0"><div className="flex justify-center"><Art image={x.image} category="endgame" size={48} red={x.red} /></div>
                 <span className="line-clamp-2 break-words text-[11px] font-semibold leading-tight">{x.name}</span></div>)}
           </div> : null}
+          {scores[i] !== undefined && <div className="mt-2"><StatRow value={scores[i]} name="Sinergi build" tone={scores[i]! >= 50 ? 'good' : 'bad'} /></div>}
           <div className="mt-2 flex gap-2">
             <button className="btn min-w-0 flex-1" onClick={() => save(team.map((x, j) => j === i ? make(m.role) : x))}><Dices size={18} aria-hidden />{m.perks.length ? 'Acak lagi' : 'Buat build'}</button>
             {!!m.perks.length && <Link className="btn" to={`/?p=${m.perks.map(p => p.id).join(',')}&g=${m.gear?.id ?? ''}`}>Detail</Link>}

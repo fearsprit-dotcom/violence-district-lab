@@ -7,7 +7,7 @@ import { useData } from '../hooks/useData'
 import { useBuild } from '../hooks/useBuild'
 import { analyze, indexRules, pairKey } from '../utils/analyze'
 import { fill } from '../utils/suggest'
-import { score } from '../utils/score'
+import { score, scoreParts } from '../utils/score'
 import { ROLES, roleBuild, roleOf } from '../utils/roles'
 import { Score } from '../components/Score'
 import { label } from '../utils/ui'
@@ -15,7 +15,8 @@ import { share } from '../services/share'
 import { shareCard } from '../services/card'
 import { PerkDetail } from '../components/PerkDetail'
 import { Art } from '../components/Art'
-import { Radar, Stats } from '../components/Radar'
+import { Radar } from '../components/Radar'
+import { ScoreCard } from '../components/ScoreCard'
 import { Sheet, State } from '../components/ui'
 
 const MARK = { bad: ['!', '#b3141c', 'konflik'], good: ['+', '#1f7a3a', 'cocok'], cond: ['?', '#8a570a', 'bersyarat'] } as const
@@ -29,6 +30,8 @@ export function BuildLab() {
   const [filter, setFilter] = useState('all'), [q, setQ] = useState('')
   const [info, setInfo] = useState<Perk>(), [why, setWhy] = useState(false), [msg, setMsg] = useState('')
   const index = useMemo(() => indexRules(rules.data ?? []), [rules.data])
+  // [nilai sebelumnya, nilai sekarang] untuk lencana naik/turun.
+  const [history, setHistory] = useState<(number | undefined)[]>([])
   if (!perks.data || !rules.data || !mech.data || !kill.data) return <State error={perks.error ?? rules.error ?? mech.error ?? kill.error} />
 
   const side = chosen[0]?.side ?? picked
@@ -42,6 +45,8 @@ export function BuildLab() {
   const rating = score(result, chosen, gear)
   const verdict = rating.total === undefined ? '' : `Nilai ${rating.total}/100`
   const full = chosen.length === 3 && !!gear
+  if (history[1] !== rating.total) setHistory([history[1], rating.total])
+  const delta = history[0] !== undefined && rating.total !== undefined ? rating.total - history[0] : 0
   // Hubungan sebuah perk dengan perk yang sudah dipilih, hanya dari data aturan.
   const mark = (p: Perk): keyof typeof MARK | undefined => {
     const types = chosen.filter(c => c.id !== p.id).map(c => index.get(pairKey(c.id, p.id))?.relationship_type)
@@ -75,13 +80,6 @@ export function BuildLab() {
   }
   const changeSide = (s: Side) => { if (s === side) return; clear(); setPicked(s); setFilter('all'); setMsg('') }
   const next = slots.findIndex(s => !s)
-
-  const stats = <Stats items={[
-    ['Cocok', result.count('SYNERGY') + result.count('COMPLEMENT') + gearGood, 3 + (gear ? 3 : 0), '#3fbf6a'],
-    ['Konflik', result.count('CONFLICT') + gearBad, 3 + (gear ? 3 : 0), '#ff5a63'],
-    ['Bersyarat', result.count('CONDITIONAL'), 3, '#ffc53d'],
-    ['Fungsi inti', result.core.length - result.weaknesses.length, result.core.length || 5, '#8ab4ff'],
-  ]} />
 
   const radar = <><Radar perks={chosen} side={side} extra={gear?.functions} />
     <p className="-mt-1 mb-2 text-center text-xs text-neutral-400">Tiap lingkar = 1 sumber (perk atau {gearName(side).toLowerCase()}) pada fungsi itu.</p></>
@@ -152,11 +150,10 @@ export function BuildLab() {
           ))}
         </div>
 
-        {some && <button className="mt-2 block w-full cursor-pointer text-left text-sm lg:mt-3" onClick={() => setWhy(true)} aria-label={`${verdict || 'Belum ada nilai'}. Lihat alasan`}>
-          <span className="flex items-baseline justify-between gap-2"><b className="text-accent-soft">{verdict || 'Pilih 1 perk lagi'}{side === 'Survivor' && roleOf(chosen) ? ` · ${roleOf(chosen)!.name}` : ''}</b><span className="text-xs underline underline-offset-4">Lihat alasan</span></span>
-          <span className="mt-1 block h-2 overflow-hidden rounded-full bg-line" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={rating.total ?? 0}>
-            <span className="block h-full rounded-full bg-accent" style={{ width: `${rating.total === undefined ? 0 : Math.max(4, rating.total)}%` }} /></span>
-          <span className="mt-1 flex justify-between text-[11px] text-neutral-400"><span>Kurang bersinergi</span><span>Sangat bersinergi</span></span>
+        {some && <button className="mt-2 block w-full cursor-pointer text-left lg:mt-3" onClick={() => setWhy(true)} aria-label={`${verdict || 'Belum ada nilai'}. Lihat alasan`}>
+          <ScoreCard compact label="Sinergi build" total={rating.total} parts={scoreParts(rating)} delta={delta} deltaNote="dari sebelumnya"
+            title={rating.total === undefined ? 'Pilih 1 perk lagi' : `Sinergi${side === 'Survivor' && roleOf(chosen) ? ` · ${roleOf(chosen)!.name}` : ''}`}
+            action={<span className="shrink-0 text-xs font-normal underline underline-offset-4">Lihat alasan</span>} />
         </button>}
 
         <div className="mt-2 flex gap-2">
@@ -169,9 +166,8 @@ export function BuildLab() {
       </aside>
 
       {why && some && <Sheet title="Nilai & alasan" onClose={() => setWhy(false)}>
-        {stats}
-        {radar}
         <Score data={rating} />
+        {radar}
         {chosen.length >= 2 && <Link className="btn btn-red mt-1 w-full" to={`/check?${query}`}>Build Check lengkap</Link>}
       </Sheet>}
       {picking && <Sheet title={`Pilih ${gearName(side).toLowerCase()}`} onClose={() => setPicking(false)}>
