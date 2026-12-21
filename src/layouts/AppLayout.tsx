@@ -20,7 +20,7 @@ export function AppLayout() {
       </aside>
       <main className="mx-auto max-w-[1600px] px-[max(1rem,env(safe-area-inset-left))] pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(6rem+env(safe-area-inset-bottom))] lg:p-6">
         <Outlet />
-        <footer className={`mt-10 border-t border-line pt-4 text-xs text-neutral-400 ${lab ? 'max-lg:mb-40' : ''}`}>
+        <footer className={`mt-10 border-t border-line pt-4 text-xs text-neutral-400 ${lab ? 'max-lg:mb-60' : ''}`}>
           Situs penggemar tidak resmi, tidak berafiliasi dengan Roblox atau pembuat Violence District. Data dari Violence District Wiki (Fandom), CC BY-SA; belum diuji di dalam game.
         </footer>
       </main>

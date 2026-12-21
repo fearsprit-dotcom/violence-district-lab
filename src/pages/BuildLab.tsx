@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Dices, ImageDown, Info, Link2, Search, Trash2, X } from 'lucide-react'
-import type { Perk, Rule, Side, Sources } from '../types'
+import type { Interaction, Item, Killer, Perk, Rule, Side, Sources } from '../types'
+import { gearName, items, killers, type Gear } from '../utils/gear'
 import { useData } from '../hooks/useData'
 import { useBuild } from '../hooks/useBuild'
 import { analyze, indexRules, pairKey } from '../utils/analyze'
@@ -23,25 +24,34 @@ const MARK = { bad: ['!', '#b3141c', 'konflik'], good: ['+', '#1f7a3a', 'cocok']
 
 export function BuildLab() {
   const perks = useData<Perk[]>('perks'), rules = useData<Rule[]>('rules'), sources = useData<Sources>('sources')
-  const { slots, chosen, set, setAll, clear, query } = useBuild(perks.data)
+  const mech = useData<{ items: Item[] }>('mechanics'), kill = useData<{ killers: Killer[]; interactions: Interaction[] }>('killers')
+  const { slots, chosen, gear: gearId, set, setAll, setGear, clear, query } = useBuild(perks.data)
+  const [picking, setPicking] = useState(false)
   const [picked, setPicked] = useState<Side>('Survivor')
   const [filter, setFilter] = useState('all'), [q, setQ] = useState('')
   const [info, setInfo] = useState<Perk>(), [why, setWhy] = useState(false), [msg, setMsg] = useState('')
   const index = useMemo(() => indexRules(rules.data ?? []), [rules.data])
-  if (!perks.data || !rules.data) return <State error={perks.error ?? rules.error} />
+  if (!perks.data || !rules.data || !mech.data || !kill.data) return <State error={perks.error ?? rules.error ?? mech.error ?? kill.error} />
 
   const side = chosen[0]?.side ?? picked
   const all = perks.data.filter(p => p.side === side)
   const result = analyze(chosen, index)
-  const full = chosen.length === 3
+  const gears: Gear[] = side === 'Survivor' ? items(mech.data.items) : killers(kill.data.killers, kill.data.interactions, new Map(perks.data.map(p => [p.id, p.name])))
+  const gear = gears.find(g => g.id === gearId)
+  const linksOf = (p: Perk) => gear?.links.filter(l => l.perk === p.name) ?? []
+  const gearLinks = chosen.flatMap(linksOf)
+  const gearBad = gearLinks.filter(l => !l.good).length, gearGood = gearLinks.length - gearBad
+  const verdict = gearBad ? 'Berkonflik' : result.label === 'NETRAL' && gearGood ? 'Cocok' : VERDICT[result.label]
+  const full = chosen.length === 3 && !!gear
   // Hubungan sebuah perk dengan perk yang sudah dipilih, hanya dari data aturan.
   const mark = (p: Perk): keyof typeof MARK | undefined => {
     const types = chosen.filter(c => c.id !== p.id).map(c => index.get(pairKey(c.id, p.id))?.relationship_type)
-    if (types.includes('CONFLICT')) return 'bad'
-    if (types.includes('SYNERGY') || types.includes('COMPLEMENT')) return 'good'
+    if (types.includes('CONFLICT') || linksOf(p).some(l => !l.good)) return 'bad'
+    if (types.includes('SYNERGY') || types.includes('COMPLEMENT') || linksOf(p).length) return 'good'
     if (types.includes('CONDITIONAL')) return 'cond'
   }
-  const active = chosen.length ? filter : filter === 'good' ? 'all' : filter
+  const some = chosen.length > 0 || !!gear
+  const active = some ? filter : filter === 'good' ? 'all' : filter
   const categories = [...new Set(all.map(p => p.category))].sort((a, b) => label(a).localeCompare(label(b)))
   const needle = q.trim().toLowerCase()
   const pool = all.filter(p => (active === 'all' || (active === 'good' ? mark(p) === 'good' : p.category === active)) &&
@@ -58,16 +68,29 @@ export function BuildLab() {
     const free = slots.findIndex(s => !s)
     set(free >= 0 ? free : 2, p)
   }
-  const roll = () => { setMsg(''); setAll(fill(full ? [] : chosen, all, index)) }
+  const roll = () => {
+    setMsg('')
+    const g = full || !gear ? gears[Math.floor(Math.random() * gears.length)] : gear
+    const usable = all.filter(p => !g.links.some(l => !l.good && l.perk === p.name))
+    setAll(fill(full ? [] : chosen, usable, index), g.id)
+  }
   const changeSide = (s: Side) => { if (s === side) return; clear(); setPicked(s); setFilter('all'); setMsg('') }
   const next = slots.findIndex(s => !s)
 
   const stats = <Stats items={[
-    ['Cocok', result.count('SYNERGY') + result.count('COMPLEMENT'), 3, '#3fbf6a'],
-    ['Konflik', result.count('CONFLICT'), 3, '#ff5a63'],
+    ['Cocok', result.count('SYNERGY') + result.count('COMPLEMENT') + gearGood, 3 + (gear ? 3 : 0), '#3fbf6a'],
+    ['Konflik', result.count('CONFLICT') + gearBad, 3 + (gear ? 3 : 0), '#ff5a63'],
     ['Bersyarat', result.count('CONDITIONAL'), 3, '#ffc53d'],
     ['Fungsi inti', result.core.length - result.weaknesses.length, result.core.length || 5, '#8ab4ff'],
   ]} />
+
+  const radar = <><Radar perks={chosen} side={side} extra={gear?.functions} />
+    <p className="-mt-1 mb-2 text-center text-xs text-neutral-400">Tiap lingkar = 1 sumber (perk atau {gearName(side).toLowerCase()}) pada fungsi itu.</p></>
+  const relation = gear && <div className="mb-2 rounded-xl border border-line p-2 text-xs">
+    <b>{gear.name}</b> <span className="text-neutral-300">{gear.desc}</span>
+    {gearLinks.map((l, i) => <p key={i} className="mt-1"><b className={l.good ? 'text-[#3fbf6a]' : 'text-accent-soft'}>{l.good ? 'Cocok' : 'Konflik'} · {l.perk}</b> {l.why} <span className="text-neutral-400">({l.level})</span></p>)}
+    {!gearLinks.length && !!chosen.length && <p className="mt-1 text-neutral-400">Belum ada data hubungan dengan perk yang dipilih.</p>}
+  </div>
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-6">
@@ -80,7 +103,7 @@ export function BuildLab() {
           </div>
         </div>
 
-        {!chosen.length && !!presets.length && <div className="rail mt-3" aria-label="Contoh build dari wiki">
+        {!some && !!presets.length && <div className="rail mt-3" aria-label="Contoh build dari wiki">
           {presets.map(b => <button key={b.name} className="btn !h-auto shrink-0 !flex-col !items-start !gap-1 py-2 text-left" onClick={() => setAll(b.list)}>
             <span className="flex gap-1">{b.list.map(p => <Art key={p.id} image={p.image} category={p.category} size={32} red={p.side === 'Survivor'} />)}</span>
             <span className="text-xs">{b.name.replace(/^(Survivor|Killer):\s*/, '')} · contoh wiki</span>
@@ -90,7 +113,7 @@ export function BuildLab() {
         <label className="relative mt-3 block"><Search className="absolute left-3 top-3 text-neutral-400" size={20} aria-hidden />
           <input className="field w-full !pl-10" type="search" enterKeyHint="search" placeholder="Cari nama atau efek perk" aria-label="Cari perk" value={q} onChange={e => setQ(e.target.value)} /></label>
         <div className="rail mt-2">
-          {[['all', 'Semua'], ...(chosen.length ? [['good', 'Cocok']] : []), ...categories.map(c => [c, label(c)])].map(([id, name]) =>
+          {[['all', 'Semua'], ...(some ? [['good', 'Cocok']] : []), ...categories.map(c => [c, label(c)])].map(([id, name]) =>
             <button key={id} className={`chip ${active === id ? 'chip-on' : ''}`} aria-pressed={active === id} onClick={() => setFilter(id)}>{name}</button>)}
         </div>
 
@@ -110,7 +133,12 @@ export function BuildLab() {
         </div>
       </div>
 
-      <aside className="tray" aria-label="Build kamu">
+      <aside className="tray lg:flex lg:flex-col" aria-label="Build kamu">
+        <button className={`slot mb-2 flex min-h-12 w-full cursor-pointer items-center gap-2 px-2 !text-left ${gear ? 'slot-full' : ''}`} onClick={() => setPicking(true)}>
+          {gear && <Art image={gear.image} category="endgame" size={36} />}
+          <span className="min-w-0 flex-1"><span className="block text-[11px] text-neutral-400">{gearName(side)}</span><b className="block truncate text-sm">{gear?.name ?? `Pilih ${gearName(side).toLowerCase()}`}</b></span>
+          <span className="text-xs underline underline-offset-4">{gear ? 'Ganti' : 'Pilih'}</span>
+        </button>
         <div className="grid grid-cols-3 gap-2">
           {slots.map((p, i) => (
             <div key={i} className={`slot ${p ? 'slot-full' : i === next ? 'slot-on' : ''}`}>
@@ -126,31 +154,39 @@ export function BuildLab() {
           ))}
         </div>
 
-        <div className="mt-3 hidden lg:block">
+        <div className="mt-3 hidden lg:order-last lg:block">
           {stats}
-          <Radar perks={chosen} side={side} />
-          <p className="-mt-1 text-center text-xs text-neutral-400">Tiap lingkar segi enam = 1 perk pada fungsi itu.</p>
+          {radar}
+          {relation}
         </div>
 
-        {!!chosen.length && <button className="mt-1 flex min-h-9 w-full cursor-pointer items-center justify-between gap-2 text-left text-sm lg:mt-2" onClick={() => setWhy(true)}>
-          <b className="text-accent-soft">{chosen.length >= 2 ? VERDICT[result.label] : 'Pilih 1 perk lagi'}</b><span className="underline underline-offset-4">Lihat grafik & alasan</span>
+        {some && <button className="mt-1 flex min-h-9 w-full cursor-pointer items-center justify-between gap-2 text-left text-sm lg:mt-2" onClick={() => setWhy(true)}>
+          <b className="text-accent-soft">{chosen.length >= 2 || gearLinks.length ? verdict : chosen.length ? 'Pilih 1 perk lagi' : 'Pilih perk'}</b><span className="underline underline-offset-4">Lihat grafik & alasan</span>
         </button>}
 
         <div className="mt-2 flex gap-2">
-          <button className="btn btn-red min-w-0 flex-1 !px-2" onClick={roll}><Dices size={18} aria-hidden />{full ? 'Acak lagi' : chosen.length ? 'Lengkapi' : 'Acak build'}</button>
-          <button className="btn !px-3" aria-label="Bagikan sebagai gambar" disabled={!chosen.length} onClick={async () => setMsg(await shareCard(chosen, VERDICT[result.label]))}><ImageDown size={18} /></button>
+          <button className="btn btn-red min-w-0 flex-1 !px-2" onClick={roll}><Dices size={18} aria-hidden />{full ? 'Acak lagi' : some ? 'Lengkapi' : 'Acak build'}</button>
+          <button className="btn !px-3" aria-label="Bagikan sebagai gambar" disabled={!chosen.length} onClick={async () => setMsg(await shareCard(chosen, verdict, gear?.name))}><ImageDown size={18} /></button>
           <button className="btn !px-3" aria-label="Bagikan link" disabled={!chosen.length} onClick={async () => setMsg(await share())}><Link2 size={18} /></button>
-          <button className="btn !px-3" aria-label="Kosongkan semua" disabled={!chosen.length} onClick={() => { clear(); setMsg('') }}><Trash2 size={18} /></button>
+          <button className="btn !px-3" aria-label="Kosongkan semua" disabled={!some} onClick={() => { clear(); setMsg('') }}><Trash2 size={18} /></button>
         </div>
         <p className="mt-1 text-xs empty:hidden" role="status">{msg}</p>
       </aside>
 
-      {why && !!chosen.length && <Sheet title="Grafik & alasan" onClose={() => setWhy(false)}>
+      {why && some && <Sheet title="Grafik & alasan" onClose={() => setWhy(false)}>
         {stats}
-        <Radar perks={chosen} side={side} />
-        <p className="mb-3 text-center text-xs text-neutral-400">Tiap lingkar segi enam = 1 perk pada fungsi itu.</p>
-        {chosen.length >= 2 && <><Result result={result} />
+        {radar}
+        {relation}
+        {chosen.length >= 2 && <><h3 className="mb-2 mt-3 font-display text-base">Hubungan antar perk</h3><Result result={result} />
         <Link className="btn btn-red mt-3 w-full" to={`/check?${query}`}>Build Check lengkap</Link></>}
+      </Sheet>}
+      {picking && <Sheet title={`Pilih ${gearName(side).toLowerCase()}`} onClose={() => setPicking(false)}>
+        <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+          {gears.map(g => <button key={g.id} className={`tile ${g.id === gear?.id ? 'tile-on' : ''}`} aria-pressed={g.id === gear?.id} onClick={() => { setMsg(''); setGear(g.id === gear?.id ? '' : g.id); setPicking(false) }}>
+            <Art image={g.image} category="endgame" size={64} />
+            <span className="text-xs font-semibold leading-tight">{g.name}</span>
+          </button>)}
+        </div>
       </Sheet>}
       {info && <PerkDetail perk={info} onClose={() => setInfo(undefined)} />}
     </div>

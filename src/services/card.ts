@@ -19,7 +19,7 @@ function icon(img: HTMLImageElement, size: number, red: boolean) {
   return c
 }
 /** Gambar kartu build 1080x1350 untuk dibagikan ke story atau chat. */
-export async function shareCard(perks: Perk[], verdict: string): Promise<string> {
+export async function shareCard(perks: Perk[], verdict: string, gear?: string): Promise<string> {
   await Promise.all([document.fonts.load('700 80px "Space Grotesk"'), document.fonts.load('600 40px Inter')])
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1350
   const x = c.getContext('2d')!, base = import.meta.env.BASE_URL
@@ -27,7 +27,7 @@ export async function shareCard(perks: Perk[], verdict: string): Promise<string>
   const bg = await load(`${base}splatter.jpg`)
   if (bg) { const k = Math.max(1080 / bg.width, 1350 / bg.height); x.globalAlpha = .6; x.drawImage(bg, 0, 0, bg.width * k, bg.height * k); x.globalAlpha = 1 }
   x.fillStyle = '#fff'; x.font = '700 96px "Space Grotesk"'; x.fillText('Build ' + perks[0].side, 80, 170)
-  x.fillStyle = '#ff5a63'; x.font = '600 40px Inter'; x.fillText(verdict, 80, 240)
+  x.fillStyle = '#ff5a63'; x.font = '600 40px Inter'; x.fillText(gear ? `${gear} · ${verdict}` : verdict, 80, 240, 920)
   for (const [i, p] of perks.entries()) {
     const y = 300 + i * 300
     x.fillStyle = '#201b1e'; x.beginPath(); x.roundRect?.(60, y, 960, 270, 36); x.fill()
