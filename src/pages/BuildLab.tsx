@@ -7,19 +7,16 @@ import { useData } from '../hooks/useData'
 import { useBuild } from '../hooks/useBuild'
 import { analyze, indexRules, pairKey } from '../utils/analyze'
 import { fill } from '../utils/suggest'
+import { score } from '../utils/score'
+import { Score } from '../components/Score'
 import { label } from '../utils/ui'
 import { share } from '../services/share'
 import { shareCard } from '../services/card'
 import { PerkDetail } from '../components/PerkDetail'
-import { Result } from '../components/Result'
 import { Art } from '../components/Art'
 import { Radar, Stats } from '../components/Radar'
 import { Sheet, State } from '../components/ui'
 
-const VERDICT: Record<string, string> = {
-  BERKONFLIK: 'Berkonflik', 'BELUM DIKETAHUI': 'Belum diketahui', BERSYARAT: 'Bersyarat',
-  SINERGI: 'Sinergi', 'SALING MELENGKAPI': 'Saling melengkapi', NETRAL: 'Belum ada data',
-}
 const MARK = { bad: ['!', '#b3141c', 'konflik'], good: ['+', '#1f7a3a', 'cocok'], cond: ['?', '#8a570a', 'bersyarat'] } as const
 
 export function BuildLab() {
@@ -41,7 +38,8 @@ export function BuildLab() {
   const linksOf = (p: Perk) => gear?.links.filter(l => l.perk === p.name) ?? []
   const gearLinks = chosen.flatMap(linksOf)
   const gearBad = gearLinks.filter(l => !l.good).length, gearGood = gearLinks.length - gearBad
-  const verdict = gearBad ? 'Berkonflik' : result.label === 'NETRAL' && gearGood ? 'Cocok' : VERDICT[result.label]
+  const rating = score(result, chosen, gear)
+  const verdict = rating.total === undefined ? '' : `Nilai ${rating.total}/100`
   const full = chosen.length === 3 && !!gear
   // Hubungan sebuah perk dengan perk yang sudah dipilih, hanya dari data aturan.
   const mark = (p: Perk): keyof typeof MARK | undefined => {
@@ -86,12 +84,6 @@ export function BuildLab() {
 
   const radar = <><Radar perks={chosen} side={side} extra={gear?.functions} />
     <p className="-mt-1 mb-2 text-center text-xs text-neutral-400">Tiap lingkar = 1 sumber (perk atau {gearName(side).toLowerCase()}) pada fungsi itu.</p></>
-  const relation = gear && <div className="mb-2 rounded-xl border border-line p-2 text-xs">
-    <b>{gear.name}</b> <span className="text-neutral-300">{gear.desc}</span>
-    {gearLinks.map((l, i) => <p key={i} className="mt-1"><b className={l.good ? 'text-[#3fbf6a]' : 'text-accent-soft'}>{l.good ? 'Cocok' : 'Konflik'} · {l.perk}</b> {l.why} <span className="text-neutral-400">({l.level})</span></p>)}
-    {!gearLinks.length && !!chosen.length && <p className="mt-1 text-neutral-400">Belum ada data hubungan dengan perk yang dipilih.</p>}
-  </div>
-
   return (
     <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-6">
       <div className="min-w-0">
@@ -157,11 +149,10 @@ export function BuildLab() {
         <div className="mt-3 hidden lg:order-last lg:block">
           {stats}
           {radar}
-          {relation}
         </div>
 
         {some && <button className="mt-1 flex min-h-9 w-full cursor-pointer items-center justify-between gap-2 text-left text-sm lg:mt-2" onClick={() => setWhy(true)}>
-          <b className="text-accent-soft">{chosen.length >= 2 || gearLinks.length ? verdict : chosen.length ? 'Pilih 1 perk lagi' : 'Pilih perk'}</b><span className="underline underline-offset-4">Lihat grafik & alasan</span>
+          <b className="text-accent-soft">{verdict || 'Pilih 1 perk lagi'}</b><span className="underline underline-offset-4">Lihat nilai & alasan</span>
         </button>}
 
         <div className="mt-2 flex gap-2">
@@ -173,12 +164,11 @@ export function BuildLab() {
         <p className="mt-1 text-xs empty:hidden" role="status">{msg}</p>
       </aside>
 
-      {why && some && <Sheet title="Grafik & alasan" onClose={() => setWhy(false)}>
+      {why && some && <Sheet title="Nilai & alasan" onClose={() => setWhy(false)}>
         {stats}
         {radar}
-        {relation}
-        {chosen.length >= 2 && <><h3 className="mb-2 mt-3 font-display text-base">Hubungan antar perk</h3><Result result={result} />
-        <Link className="btn btn-red mt-3 w-full" to={`/check?${query}`}>Build Check lengkap</Link></>}
+        <Score data={rating} />
+        {chosen.length >= 2 && <Link className="btn btn-red mt-1 w-full" to={`/check?${query}`}>Build Check lengkap</Link>}
       </Sheet>}
       {picking && <Sheet title={`Pilih ${gearName(side).toLowerCase()}`} onClose={() => setPicking(false)}>
         <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
