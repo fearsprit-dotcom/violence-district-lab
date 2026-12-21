@@ -13,6 +13,7 @@ export function useBuild(perks: Perk[] = []) {
     const ids = next.map(s => s?.id ?? '')
     setParams(ids.some(Boolean) ? { p: ids.join(',') } : {}, { replace: true })
   }
+  const setAll = (list: Perk[]) => setParams(list.length ? { p: [0, 1, 2].map(i => list[i]?.id ?? '').join(',') } : {}, { replace: true })
   const chosen = slots.filter((s): s is Perk => !!s)
-  return { slots, chosen, set, clear: () => setParams({}, { replace: true }), query: params.toString() }
+  return { slots, chosen, set, setAll, clear: () => setParams({}, { replace: true }), query: params.toString() }
 }

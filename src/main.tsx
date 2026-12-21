@@ -15,7 +15,8 @@ import { warmOffline } from './services/data'
 warmOffline()
 createRoot(document.getElementById('root')!).render(
   <StrictMode><HashRouter><Routes><Route element={<AppLayout />}>
-    <Route path="/" element={<Dashboard />} />
+    <Route path="/" element={<BuildLab />} />
+    <Route path="/dashboard" element={<Dashboard />} />
     <Route path="/perks" element={<Perks />} />
     <Route path="/lab" element={<BuildLab />} />
     <Route path="/check" element={<BuildCheck />} />

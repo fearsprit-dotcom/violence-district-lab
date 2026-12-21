@@ -6,21 +6,21 @@ import { label } from '../utils/ui'
 export function Win({ title, children, className = '' }: { title: string; children: ReactNode; className?: string }) {
   return (
     <section className={`win ${className}`}>
-      <header className="winbar"><h2>{title}</h2><span aria-hidden>– □ ✕</span></header>
+      <header className="winbar"><h2>{title}</h2></header>
       <div className="p-3 sm:p-4">{children}</div>
     </section>
   )
 }
 export const Title = ({ children, sub }: { children: ReactNode; sub?: string }) => (
-  <div className="mb-4"><h1 className="font-display text-3xl uppercase leading-none text-white sm:text-4xl">{children}</h1>
+  <div className="mb-4"><h1 className="font-display text-3xl leading-none text-white sm:text-4xl">{children}</h1>
     {sub && <p className="mt-1 text-sm text-neutral-300">{sub}</p>}</div>
 )
 export const Tag = ({ children, bg = '#2a2a30' }: { children: ReactNode; bg?: string }) => <span className="tag" style={{ background: bg }}>{children}</span>
 export const Meter = ({ name, value, max }: { name: string; value: number; max: number }) => (
   <div>
-    <div className="mb-1 flex justify-between font-hand text-lg leading-none"><span className="uppercase">{name}</span><span>{value}/{max}</span></div>
-    <div className="flex h-6 overflow-hidden rounded-md border-[3px] border-ink bg-[#0c0c0e]">
-      {Array.from({ length: max }, (_, i) => <i key={i} className={`flex-1 border-r-2 border-ink last:border-0 ${i < value ? 'bg-[#a3121a]' : ''}`} />)}
+    <div className="mb-1 flex justify-between text-sm font-semibold leading-none"><span>{name}</span><span className="tabular-nums">{value}/{max}</span></div>
+    <div className="flex h-2 gap-0.5">
+      {Array.from({ length: max }, (_, i) => <i key={i} className={`flex-1 rounded-full ${i < value ? 'bg-accent' : 'bg-line'}`} />)}
     </div>
   </div>
 )
