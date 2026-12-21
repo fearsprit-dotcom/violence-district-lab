@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
-  base: '/violence-district-lab/',
+  // Vercel melayani dari akar domain; GitHub Pages dari subfolder repo.
+  base: process.env.VERCEL ? '/' : '/violence-district-lab/',
   plugins: [react(), tailwindcss(), VitePWA({
     registerType: 'autoUpdate',
     includeAssets: ['apple-touch-icon.png'],
