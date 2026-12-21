@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Dices, ImageDown, Info, Link2, Search, Trash2, X } from 'lucide-react'
-import type { Interaction, Item, Killer, Perk, Rule, Side, Sources } from '../types'
+import type { Interaction, Item, Killer, Perk, Rule, Side } from '../types'
 import { gearName, items, killers, type Gear } from '../utils/gear'
 import { useData } from '../hooks/useData'
 import { useBuild } from '../hooks/useBuild'
@@ -22,7 +22,7 @@ import { Sheet, State } from '../components/ui'
 const MARK = { bad: ['!', '#b3141c', 'konflik'], good: ['+', '#1f7a3a', 'cocok'], cond: ['?', '#8a570a', 'bersyarat'] } as const
 
 export function BuildLab() {
-  const perks = useData<Perk[]>('perks'), rules = useData<Rule[]>('rules'), sources = useData<Sources>('sources')
+  const perks = useData<Perk[]>('perks'), rules = useData<Rule[]>('rules')
   const mech = useData<{ items: Item[] }>('mechanics'), kill = useData<{ killers: Killer[]; interactions: Interaction[] }>('killers')
   const { slots, chosen, gear: gearId, set, setAll, setGear, clear, query } = useBuild(perks.data)
   const [picking, setPicking] = useState(false)
@@ -74,8 +74,6 @@ export function BuildLab() {
   const place = (p: Perk) => { const i = slots.findIndex(s => s?.id === p.id); return i < 0 ? 3 : i }
   pool.sort((a, b) => place(a) - place(b) || (forecast.get(b.id) ?? 0) - (forecast.get(a.id) ?? 0) || a.name.localeCompare(b.name))
   const top = new Set(some ? pool.filter(p => place(p) === 3 && (forecast.get(p.id) ?? 0) > 0).slice(0, 3).map(p => p.id) : [])
-  const presets = (sources.data?.builds ?? []).map(b => ({ name: b.name, list: b.perks.map(n => all.find(p => p.name === n)) }))
-    .filter(b => b.list.every(Boolean)) as { name: string; list: Perk[] }[]
 
   // Ketuk sekali: masuk ke slot kosong pertama. Jika penuh, ganti slot terakhir.
   const pick = (p: Perk) => {
@@ -110,20 +108,13 @@ export function BuildLab() {
           </div>
         </div>
 
-        {!some && !!presets.length && <div className="rail mt-3" aria-label="Contoh build dari wiki">
-          {presets.map(b => <button key={b.name} className="btn !h-auto shrink-0 !flex-col !items-start !gap-1 py-2 text-left" onClick={() => setAll(b.list)}>
-            <span className="flex gap-1">{b.list.map(p => <Art key={p.id} image={p.image} category={p.category} size={32} red={p.side === 'Survivor'} />)}</span>
-            <span className="text-xs">{b.name.replace(/^(Survivor|Killer):\s*/, '')} · contoh wiki</span>
-          </button>)}
-        </div>}
-
         {side === 'Survivor' && <div className="rail mt-3" role="group" aria-label="Buat build sesuai peran">
           <span className="shrink-0 self-center text-sm text-neutral-400">Aku mau jadi</span>
           {ROLES.map(r => <button key={r.id} className={`chip ${roleOf(chosen) === r ? 'chip-on' : ''}`} aria-pressed={roleOf(chosen) === r}
             onClick={() => { const b = roleBuild(r, perks.data!, index); setMsg(''); setAll(b.perks, b.gear) }}>{r.name}</button>)}
         </div>}
         <label className="relative mt-3 block"><Search className="absolute left-3 top-3 text-neutral-400" size={20} aria-hidden />
-          <input className="field w-full !pl-10" type="search" enterKeyHint="search" placeholder="Cari nama atau efek perk" aria-label="Cari perk" value={q} onChange={e => setQ(e.target.value)} /></label>
+          <input className="field w-full !pl-10" type="search" enterKeyHint="search" placeholder="Cari" aria-label="Cari perk" value={q} onChange={e => setQ(e.target.value)} /></label>
         <div className="rail mt-2">
           {[['all', 'Semua'], ...(some ? [['good', 'Cocok']] : []), ...categories.map(c => [c, label(c)])].map(([id, name]) =>
             <button key={id} className={`chip ${active === id ? 'chip-on' : ''}`} aria-pressed={active === id} onClick={() => setFilter(id)}>{name}</button>)}

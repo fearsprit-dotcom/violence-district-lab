@@ -4,27 +4,31 @@ import { useData } from '../hooks/useData'
 import { show } from '../utils/ui'
 import { Art } from '../components/Art'
 import { PerkDetail } from '../components/PerkDetail'
-import { State, Tag, Title, Win } from '../components/ui'
+import { Sheet, State, Tag, Title } from '../components/ui'
 
 export function Killers() {
   const { data, error } = useData<{ killers: Killer[]; interactions: Interaction[] }>('killers'), perks = useData<Perk[]>('perks')
-  const [open, setOpen] = useState<Perk>()
+  const [open, setOpen] = useState<Perk>(), [picked, setPicked] = useState<string>()
   const chip = (ref: string) => {
     const p = perks.data?.find(x => x.id === ref || x.name === ref)
     return <button key={ref} className="btn !min-h-11 !px-3 text-sm" disabled={!p} onClick={() => setOpen(p)}>{p?.name ?? ref}</button>
   }
   return (<>
-    <Title sub="Kemampuan dan perk yang mungkin terbantu. Hubungan perk bersifat teori.">Killer</Title>
-    {!data ? <State error={error} /> : <div className="grid items-start gap-3 xl:grid-cols-2">{data.killers.map(k => (
-      <Win key={k.name} title={k.name}>
-        <div className="mb-2 flex justify-center"><span className="portrait"><Art image={k.image} category="one_shot" size={140} alt={k.name} /></span></div>
+    <Title sub="Ketuk Killer untuk lihat info.">Killer</Title>
+    {!data ? <State error={error} /> : <div className="grid grid-cols-3 gap-2 sm:grid-cols-5 xl:grid-cols-7">{data.killers.map(k =>
+      <button key={k.name} className="tile" onClick={() => setPicked(k.name)}>
+        <Art image={k.image} category="one_shot" size={72} />
+        <span className="text-xs font-semibold leading-tight">{k.name}</span>
+      </button>)}</div>}
+    {data?.killers.filter(k => k.name === picked).map(k => (
+      <Sheet key={k.name} title={k.name} onClose={() => setPicked(undefined)}>
         <p>{k.description_indonesian}</p>
         <p className="mt-1 text-sm"><b>Harga:</b> {show(k.price)} · <b>Kecepatan:</b> {show(k.base_speed)}</p>
         {k.abilities.map(a => {
           const x = data.interactions.find(i => i.killer === k.name && i.ability === a.name)
           return (
-            <details key={a.name} className="mt-2 rounded-xl border-[3px] border-ink bg-raised">
-              <summary className="min-h-12 cursor-pointer p-3 font-bold">{a.image && <span className="mr-2 inline-block align-middle"><Art image={a.image} category="one_shot" size={48} /></span>}{a.name}</summary>
+            <details key={a.name} className="mt-2 rounded-xl border border-line bg-raised">
+              <summary className="min-h-12 cursor-pointer p-3 font-bold">{a.image && <span className="mr-2 inline-block align-middle"><Art image={a.image} category="one_shot" size={32} /></span>}{a.name}</summary>
               <div className="px-3 pb-3 text-sm">
                 <p>{a.description_indonesian}</p>
                 <p className="mt-1">Cooldown: {show(a.cooldown_s)} s · Durasi: {show(a.duration_s)} s</p>
@@ -39,7 +43,7 @@ export function Killers() {
         })}
         <div className="mt-3 flex flex-wrap items-center gap-2 text-sm font-bold">Perk unlock: {k.unlock_perks.map(chip)}</div>
         <a className="mt-2 inline-block py-2 text-sm underline" href={k.source_url} target="_blank" rel="noreferrer">Sumber wiki</a>
-      </Win>))}</div>}
+      </Sheet>))}
     {open && <PerkDetail perk={open} onClose={() => setOpen(undefined)} />}
   </>)
 }

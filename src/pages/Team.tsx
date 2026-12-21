@@ -8,13 +8,15 @@ import { items } from '../utils/gear'
 import { score } from '../utils/score'
 import { ROLES, roleBuild } from '../utils/roles'
 import { share } from '../services/share'
-import { COLOR, ScoreCard, StatRow } from '../components/ScoreCard'
+import { COLOR, ScoreCard, StatRow, scoreColor } from '../components/ScoreCard'
 import { Art } from '../components/Art'
 import { State, Title } from '../components/ui'
 
-// Ranked maks 4 Survivor (4 peran pertama = tim inti), main biasa 5 (orang ke-5 penambah sinergi).
-const DEFAULT = ['repair', 'rescue', 'healer', 'scout', 'runner']
-const CORE = DEFAULT.slice(0, 4), BONUS = 10
+// Ranked maks 4 Survivor (4 pertama = tim inti), main biasa 5 (orang ke-5 penambah sinergi).
+// Susunan yang disarankan adalah pilihan desain, belum diuji di game.
+const DEFAULT = ['repair', 'repair', 'rescue', 'healer', 'scout']
+const TARGET: Record<string, number> = { repair: 2, rescue: 1, healer: 1 }, BONUS = 10
+const verdictOf = (n: number) => (n < 60 ? 'Kurang bersinergi' : n < 75 ? 'Cukup bersinergi' : 'Sangat bersinergi')
 const PLAYER = [COLOR.yellow, COLOR.blue, COLOR.purple, COLOR.green, COLOR.red]
 
 export function Team() {
@@ -45,15 +47,39 @@ export function Team() {
   const filled = scores.filter(v => v !== undefined)
   // Nilai tim = rata-rata 4 pemain inti, ditambah bonus jika pemain ke-5 membawa peran baru.
   const core = scores.slice(0, 4).filter(v => v !== undefined)
-  const covered = new Set(team.filter(m => m.perks.length).map(m => m.role.id))
   const fifth = !ranked && team[4].perks.length > 0 && !team.slice(0, 4).some(m => m.perks.length && m.role.id === team[4].role.id)
   const average = core.length ? Math.min(100, Math.round(core.reduce((s, v) => s + v!, 0) / core.length) + (fifth ? BONUS : 0)) : 0
-  const missing = ROLES.filter(r => CORE.includes(r.id) && !covered.has(r.id))
   // Potongan bar = sumbangan tiap pemain inti ke rata-rata, ditambah bonus pemain ke-5.
   const sum = core.reduce((s, v) => s + v!, 0)
   const base = average - (fifth ? BONUS : 0)
-  const parts = team.slice(0, 4).map((m, i) => ({ name: m.role.name, color: PLAYER[i], value: sum ? (scores[i] ?? 0) / sum * base : 0 }))
-  if (fifth) parts.push({ name: `${team[4].role.name} (ke-5)`, color: PLAYER[4], value: BONUS })
+  const parts = team.slice(0, 4).map((m, i) => ({ name: `${i + 1}. ${m.role.name}`, color: PLAYER[i], value: sum ? (scores[i] ?? 0) / sum * base : 0 }))
+  if (fifth) parts.push({ name: `5. ${team[4].role.name}`, color: PLAYER[4], value: BONUS })
+
+  // Rekomendasi: susunan peran dulu, lalu pemain ke-5, lalu build terlemah.
+  const count = (id: string) => team.slice(0, 4).filter(m => m.role.id === id).length
+  const roleById = (id: string) => ROLES.find(r => r.id === id)!
+  const spare = team.slice(0, 4).map((m, i) => ({ m, i })).reverse()
+  const surplus = spare.filter(x => count(x.m.role.id) > (TARGET[x.m.role.id] ?? 0))
+    // satu pemain per kelebihan, agar peran yang sudah pas tidak ikut diganti
+    .filter((x, n, all) => all.slice(0, n).filter(y => y.m.role.id === x.m.role.id).length < count(x.m.role.id) - (TARGET[x.m.role.id] ?? 0))
+  const lacking = Object.entries(TARGET).flatMap(([id, n]) => Array<string>(Math.max(0, n - count(id))).fill(id))
+  const tips: { text: string; apply: () => void }[] = lacking.map((id, n) => {
+    const { m, i } = surplus[n]
+    return { text: `Ganti Pemain ${i + 1} (${m.role.name}) jadi ${roleById(id).name}.`, apply: () => save(team.map((x, j) => j === i ? make(roleById(id)) : x)) }
+  })
+  if (!ranked && !fifth) {
+    const free = ['scout', 'runner', 'stealth'].find(id => !count(id))!
+    tips.push({ text: `Pemain 5 jadikan ${roleById(free).name} supaya dapat +${BONUS}.`, apply: () => save(team.map((x, j) => j === 4 ? make(roleById(free)) : x)) })
+  }
+  const weak = core.length ? scores.slice(0, 4).indexOf(Math.min(...core as number[])) : -1
+  if (!tips.length && weak >= 0 && scores[weak]! < 60) tips.push({
+    text: `Build Pemain ${weak + 1} (${team[weak].role.name}) paling lemah: ${scores[weak]}. Cari yang lebih kuat.`,
+    apply: () => {
+      const best = Array.from({ length: 40 }, () => make(team[weak].role)).map(m => ({ m, v: score(analyze(m.perks, index), m.perks, m.gear).total ?? 0 })).sort((a, b) => b.v - a.v)[0]
+      if (best.v > scores[weak]!) save(team.map((x, j) => j === weak ? best.m : x))
+      else setMsg(`Belum ada build ${team[weak].role.name} yang lebih kuat.`)
+    },
+  })
 
   return (<>
     <Title sub="Tiap orang punya peran sendiri. Pilih peran, build-nya langsung dibuat.">Racik tim</Title>
@@ -67,7 +93,14 @@ export function Team() {
     </div>
     <p className="mb-2 text-sm empty:hidden" role="status">{msg}</p>
     {!!filled.length && <ScoreCard className="mb-3" label="Sinergi tim" total={average} delta={fifth ? BONUS : 0} deltaNote="pemain ke-5"
-      title={missing.length ? `Tim inti belum lengkap: ${missing.map(r => r.name).join(', ')}` : 'Tim inti lengkap'} parts={parts} />}
+      title={lacking.length ? 'Susunan belum pas' : 'Susunan pas'} parts={parts}
+      action={<span className="shrink-0" style={{ color: scoreColor(average) }}>{verdictOf(average)}</span>} />}
+    {!!filled.length && !!tips.length && <section className="mb-3 rounded-2xl border border-line bg-panel p-3" aria-label="Rekomendasi">
+      <p className="text-sm font-semibold">Rekomendasi</p>
+      <ul className="mt-2 space-y-2">{tips.map(t => <li key={t.text} className="flex items-center gap-2 rounded-xl bg-raised px-3 py-2 text-sm">
+        <span className="min-w-0 flex-1">{t.text}</span><button className="btn !min-h-11 !px-3" onClick={t.apply}>Pakai</button></li>)}</ul>
+    </section>}
+    <p className="mb-3 text-xs text-neutral-400">Saran susunan: 2 Tukang repair, 1 Penyelamat, 1 Healer.</p>
     <ol className="grid gap-3 md:grid-cols-2 2xl:grid-cols-3">
       {team.map((m, i) => (
         <li key={i} className="rounded-2xl border border-line bg-panel p-3">
