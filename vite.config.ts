@@ -10,7 +10,7 @@ export default defineConfig({
     includeAssets: ['apple-touch-icon.png'],
     manifest: {
       name: 'VD Lab', short_name: 'VD Lab', lang: 'id',
-      description: 'Violence District Perk Intelligence & Build Analyzer.',
+      description: 'Racik build Violence District: pilih perk Survivor atau Killer, lihat kombinasi yang disarankan, nilai sinergi, dan susun peran tim. Build maker gratis untuk Roblox.',
       display: 'standalone', theme_color: '#111111', background_color: '#111111',
       icons: [
         { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },

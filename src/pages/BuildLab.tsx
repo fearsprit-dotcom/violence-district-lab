@@ -102,7 +102,8 @@ export function BuildLab() {
     <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-6">
       <div className="min-w-0">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h1 className="font-display text-[1.75rem] leading-none text-white sm:text-4xl">Racik build</h1>
+          <div><h1 className="font-display text-[1.75rem] leading-none text-white sm:text-4xl">Racik build</h1>
+            <p className="mt-1 text-xs text-neutral-400">Perk Violence District · Roblox</p></div>
           <div className="flex rounded-full border border-line bg-panel p-1" role="group" aria-label="Pihak">
             {(['Survivor', 'Killer'] as const).map(s => <button key={s} aria-pressed={s === side} onClick={() => changeSide(s)}
               className={`min-h-10 cursor-pointer rounded-full px-4 text-sm font-semibold ${s === side ? 'bg-accent text-white' : 'text-neutral-300'}`}>{s}</button>)}
